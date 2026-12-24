@@ -1,81 +1,60 @@
 [
 {
-"id": "c1-1-1",
+"id": "la-2-1",
 "kind": "video",
-"sig": "1ebdcae2",
-"json": "beyond/audio/films/c1-1-1.json",
-"mp3": "beyond/audio/films2/c1-1-1.mp3",
+"sig": "1d9d30ce",
+"json": "beyond/audio/films/la-2-1.json",
+"mp3": "beyond/audio/films2/la-2-1.mp3",
 "scenes": [
 {
 "say": [
-"Type a number into a calculator and press the square root key.",
-"One number goes in, one comes out.",
-"That's all a function is.",
-"So why does the calculator sometimes say error?",
-"That question is where we'll start."
+"Four numbers in a box.",
+"That's how most people meet a matrix, and honestly, it looks like the most boring thing in mathematics.",
+"But watch what happens when you let those four numbers loose on the plane."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"You need four things.",
-"First, a domain, which is the set of inputs you're allowed to use.",
-"Then a rule that gives each input exactly one output.",
-"A codomain, which is where the outputs could live.",
-"And the range, which is the outputs you actually get."
+"Start with an ordinary grid.",
+"The green arrow is one step to the right, and the rose arrow is one step up.",
+"Every point is just some amount of green plus some amount of rose.",
+"This gold one is three greens and two roses."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Look at how this curve just stops at minus two and at two.",
-"Try putting in three.",
-"Four minus nine is negative, and there's no real square root of that.",
-"So the inputs from minus two to two are all we've got.",
-"We call that the natural domain."
+"Here's the trick.",
+"Pick up the green arrow and drop it somewhere new.",
+"Then do the same with the rose one.",
+"Now ask the whole grid to follow, so that three greens and two roses is still three greens and two roses.",
+"The gold arrow has no choice.",
+"It has to land right there."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Here's the ordinary parabola.",
-"Add two on the outside, and the whole curve goes up by two.",
-"Now change x to x minus one on the inside, and it moves right.",
-"Most people expect left.",
-"But you now need x to be one bigger to get the same height, so right it goes."
+"Write the two landing places side by side, as columns, and you have built a matrix.",
+"Multiplying it by a vector means exactly what we just did.",
+"Take three of the first column and two of the second.",
+"Three minus two is one, and three plus four is seven."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Start with the V of absolute x.",
-"Shift it right by one, stretch it to twice the height, then drop it by three.",
-"The tip lands at one, minus three.",
-"And it crosses the axis at minus a half and at two and a half, which you can check by solving."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Now let's put one function inside another. f takes a square root, and g is one minus x squared.",
-"So f of g of x is the root of one minus x squared.",
-"That's only allowed when one minus x squared isn't negative.",
-"So x stays between minus one and one."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Swap the order and you get a different function.",
-"With g first, you get a semicircle, from minus one to one.",
-"With f first, the root gets squared away, and you're left with one minus x.",
-"But careful, x still can't be negative, because f had to take its root before anything else."
+"So here is the only sentence you need to remember.",
+"The columns of a matrix tell you where the two basic arrows land.",
+"Look at this one.",
+"The first column says that green stays put.",
+"The second says that rose leans over to the right.",
+"That is a shear."
 ],
 "min": 0,
 "title": false
@@ -83,62 +62,79 @@
 {
 "say": [
 "Your turn.",
-"Let f of x be the square root of x, and let g of x be x minus three.",
-"What is the domain of f after g?",
-"Pause the video and work it out."
+"Which matrix turns the plane by ninety degrees, anticlockwise?",
+"Pause the video and choose your answer."
 ],
 "min": 7,
 "title": false
 },
 {
 "say": [
-"It's every x from three upwards. g goes first, so we end up with the root of x minus three.",
-"For that to make sense, x minus three can't be negative."
+"It's the second one.",
+"The arrow that pointed right swings up, so the first column is zero, one.",
+"The arrow that pointed up swings to the left, so the second column is minus one, zero."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Fold the parabola along the vertical axis and the two halves match.",
-"That's an even function.",
-"The cubic doesn't do that.",
-"But turn it half a turn about the origin and it lands on itself.",
-"That's odd."
+"The same question works for every angle.",
+"Turn the green arrow and its tip is at cosine, sine.",
+"The rose arrow is a quarter turn ahead, so it lands at minus sine, cosine.",
+"Nobody has to memorise the rotation matrix.",
+"You just ask where the arrows go."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Later on you'll need to take a function apart, so let's practise.",
-"We've got sine squared of three x plus one.",
-"Ask what happens to x first.",
-"It becomes three x plus one.",
-"Then you take the sine.",
-"Then you square.",
-"Three layers, read from the inside out."
+"Not every movement is a matrix.",
+"The grid lines have to stay straight, parallel and evenly spaced, and the origin has to stay where it is.",
+"If you bend the grid, or slide the whole thing sideways, no matrix can do that."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Here's a nice one.",
-"We don't know f, we only know this equation.",
-"So put one over x wherever you see x.",
-"That gives a second equation with the same two unknowns.",
-"Double it, subtract the first, and f of one over x drops out.",
-"Then f is two minus x squared, over three x."
+"Some matrices do something drastic.",
+"Here both columns point along the same line.",
+"So the green arrow and the rose arrow end up on top of each other, and the whole plane is squashed flat.",
+"Once that happens you can't undo it.",
+"Remember this one, because it comes back in every topic."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"So for a domain, find every restriction and keep what survives them all.",
-"Inside changes move the graph sideways, outside changes move it up or down. f circle g means g goes first.",
-"And any function on a symmetric domain is an even part plus an odd part."
+"Your turn.",
+"A matrix sends one, zero to two, one.",
+"It sends one, one to one, three.",
+"Where does it send zero, one?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Up is the same as one, one take away one, zero.",
+"The map respects that, so take the two landing places away as well.",
+"One minus two is minus one, and three minus one is two."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Okay, let's put it all together.",
+"A matrix is a movement.",
+"Its columns are where the basic arrows land.",
+"And multiplying by a vector means following the same recipe with the new arrows.",
+"Next time you see four numbers in a box, try to see the grid move."
 ],
 "min": 0,
 "title": false
@@ -146,55 +142,31 @@
 ]
 },
 {
-"id": "ofm-21-1",
+"id": "ps-2-2",
 "kind": "video",
-"sig": "f3000628",
-"json": "beyond/audio/films/ofm-21-1.json",
-"mp3": "beyond/audio/films2/ofm-21-1.mp3",
+"sig": "1ade4e99",
+"json": "beyond/audio/films/ps-2-2.json",
+"mp3": "beyond/audio/films2/ps-2-2.mp3",
 "scenes": [
 {
 "say": [
-"Do a wave in a stadium.",
-"It goes all the way round.",
-"But did you go anywhere?",
-"No.",
-"You stood up, and you sat down.",
-"That's what a wave is.",
-"The pattern travels, and the stuff stays put."
+"Seven to the power two thousand and twenty-six.",
+"That number has more than a thousand seven hundred digits.",
+"And I'll tell you the last one in ten seconds.",
+"You will too, in about five minutes."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"There are two kinds.",
-"In one, you wobble across the way that it's going.",
-"That's a string, or light.",
-"In the other, you wobble along it, like a slinky being shoved.",
-"That's sound.",
-"And only the first kind can be polarised."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Here's a wave, and here's the same wave a moment later.",
-"It's moved to the right.",
-"But choose one point, and watch it.",
-"It's only gone up or down.",
-"No bit of the string has gone sideways."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"So here's how you write one.",
-"Omega t for the time, and k x for the place.",
-"If there's a minus between them, it's going to the right.",
-"A plus, and it goes to the left.",
-"Speed is frequency times wavelength, and you know that one already."
+"You only need the last digit to work out the next one.",
+"Start with seven.",
+"Seven sevens are forty-nine, so nine.",
+"Then three.",
+"Then one.",
+"And one times seven is seven, so you're back where you started.",
+"It goes round for ever, in fours."
 ],
 "min": 0,
 "title": false
@@ -202,8 +174,728 @@
 {
 "say": [
 "Your turn.",
-"A wave has a frequency of fifty hertz, and a wavelength of six metres.",
-"How fast is it?",
+"So what's the last digit of seven to the power two thousand and twenty-six?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Nine.",
+"Two thousand and twenty-six leaves two when you divide by four.",
+"So go to the second place in the circle.",
+"You've just said something true about a number that nobody will ever write by hand."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now remainders when you divide by seven.",
+"Start at one, and keep multiplying by three.",
+"Three.",
+"Then nine, which leaves two.",
+"Six.",
+"Four.",
+"Five.",
+"And back to one.",
+"You visited everybody except nought, and it took six steps."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Is that luck?",
+"No.",
+"Take any prime p, and any number that p doesn't divide.",
+"Raise it to the power p minus one, and you're always back at one.",
+"Pierre de Fermat wrote that in a letter, in sixteen forty."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Take the numbers one to six, and multiply each of them by three.",
+"Look at the remainders.",
+"They're the same six numbers, in another order.",
+"So both rows have the same product.",
+"But the lower one has six extra threes in it.",
+"So six threes multiplied must count as one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"What does five to the power two thousand and twenty-six leave, when you divide by thirteen?",
+"Every twelve fives count as one.",
+"So throw them away.",
+"Ten fives are left.",
+"And five squared is twenty-five, which is minus one.",
+"The answer is minus one, so twelve."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"What's the remainder when two to the power a hundred is divided by eleven?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"One.",
+"Eleven is prime, so two to the tenth counts as one.",
+"And a hundred is ten of those tens.",
+"One to the power ten is still one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"What if you don't divide by a prime?",
+"Then count the numbers that share no factor with yours.",
+"Euler showed that this number does the same job.",
+"For a hundred it's forty.",
+"So for odd numbers that don't end in five, the last two digits come round again after forty steps.",
+"Sometimes even sooner."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's a puzzle from an old Chinese book.",
+"In rows of three, two soldiers are left over.",
+"In rows of five, three.",
+"In rows of seven, two.",
+"How many are there?",
+"Threes and sevens both leave two, so jump in steps of twenty-one from two.",
+"You land on twenty-three, and that leaves three by five."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And what's it good for?",
+"Take two huge primes, and tell everybody their product.",
+"Anyone can lock a message with one power.",
+"To unlock it, you need another power, and to find that, you must know the two primes.",
+"Nobody can work them out.",
+"For three hundred years this was pure play.",
+"Now it guards your money."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"One last check.",
+"You're working modulo a prime p.",
+"What may you do with the exponent?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Reduce it modulo p minus one.",
+"The base goes modulo p.",
+"The exponent goes modulo the length of the circle.",
+"Mixing those two up is the most common mistake in this whole topic."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So when you see a monster of a power, don't be afraid of it.",
+"Find out how long the circle is.",
+"Divide the exponent by that, and keep the remainder.",
+"Then you've got a small power, and you can do that one in your head."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "ofm-15-1",
+"kind": "video",
+"sig": "1302e9fc",
+"json": "beyond/audio/vl/ofm-15-1.json",
+"mp3": "beyond/audio/vl2/ofm-15-1.mp3",
+"scenes": [
+{
+"say": [
+"Chapter 1.",
+"Slower than a snail."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Close the switch: the lamp lights at once, even with a hundred metres of wire.",
+"So the electrons must race round?",
+"Zoom in: they drift at about a tenth of a millimetre per second, slower than a snail.",
+"One takes over two hours to drift a metre.",
+"By the end, you'll explain this, and calculate that speed yourself."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 2.",
+"What a current is."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Current is the rate at which charge passes a point: I equals d Q by d t.",
+"One ampere is one coulomb per second.",
+"For a steady current, Q equals I t."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here is a metal wire, full of free electrons.",
+"Make the left end positive, and a field points along the wire, from plus to minus.",
+"The electrons are negative, so they drift against the field.",
+"Conventional current is the flow of positive charge: along the field."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 1.",
+"In an electrolyte, each second positive ions carry nought point six coulombs to the right, and negative ions carry nought point four coulombs to the left.",
+"What is the current?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"One point nought amps, to the right.",
+"Negative charge moving left is the same as positive charge moving right, so the two flows add.",
+"Nought point two subtracts them, and nought point six ignores the negative ions."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 3.",
+"Drift velocity."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Take a wire of cross-section A, with n carriers per unit volume, each of charge q, drifting at speed v.",
+"Watch one cross-section for a time delta t.",
+"The carriers that cross are those within v delta t of it: this slice.",
+"Its volume is A v delta t, holding charge n A v delta t q."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Dividing by delta t, I equals n A v q, or n A v e for electrons.",
+"Per unit area, the current density J is n q v.",
+"And v is the slow drift speed, not the random speed."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Worked example 1.",
+"A copper wire, one point six millimetres in diameter, carries five amps.",
+"Copper has eight point five times ten to the twenty eight free electrons per cubic metre.",
+"Find the drift velocity, and the time to drift one metre.",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"Use the radius, nought point eight millimetres: A is pi r squared, two point nought one times ten to the minus six square metres."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Rearrange I equals n A v e for v: the drift velocity is one point eight three times ten to the minus four metres per second."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"To drift one metre takes about five and a half thousand seconds: an hour and a half."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Three speeds are easily confused.",
+"The random speed, around a million metres per second, points every way, so it carries no current.",
+"The drift speed, about a ten-thousandth of a metre per second, carries all the current.",
+"And the signal: the field spreads round the circuit at nearly the speed of light, so electrons everywhere start drifting together."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So strike this out: electrons don't race round at nearly the speed of light.",
+"The signal does.",
+"The electrons only drift."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 2.",
+"A wire carries a steady current.",
+"At a narrow neck, its diameter is half the normal diameter.",
+"What is the drift velocity in the neck?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Four times as large.",
+"The same current passes every section, and v equals I over n A e.",
+"Half the diameter means a quarter of the area, so four times the drift.",
+"Twice as large forgets the square."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 4.",
+"Resistance and resistivity."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Resistance is the potential difference across a conductor divided by the current through it, in ohms.",
+"It is a definition, true for any component."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Take a block with resistance R.",
+"Two end to end: the charge must push through both, so twice the length, twice the resistance.",
+"Two side by side: two paths, twice the current, so twice the area, half the resistance.",
+"So R is proportional to L over A, and the constant is the resistivity, rho."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Rho equals R A over L, so its unit is the ohm metre, and its reciprocal, sigma, is the conductivity.",
+"Copper is about ten to the minus eight ohm metres, and glass up to ten to the fourteen: over twenty powers of ten."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Worked example 2.",
+"A constantan wire, of resistivity four point nine times ten to the minus seven ohm metres, is one point five metres long and nought point five millimetres in diameter.",
+"Find its resistance, and its resistance after it is drawn out to three times its length.",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"With radius nought point two five millimetres, the area is one point nine six times ten to the minus seven square metres."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Rho L over A gives three point seven four ohms."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now the stretch.",
+"The volume is fixed, so tripling the length cuts the area to a third.",
+"Each change triples R, so the new resistance is nine times as big: thirty three point seven ohms."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 3.",
+"A wire is replaced by one of the same material with three times the length and half the diameter.",
+"What does its resistance become?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Twelve R.",
+"Three times the length gives three.",
+"Half the diameter gives a quarter of the area, so four.",
+"Six R forgets that area goes as diameter squared, and three quarters R puts the area on the wrong side."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 5.",
+"Inside the metal."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Why is the drift proportional to the field?",
+"Between collisions, the field accelerates an electron steadily.",
+"Then it hits a vibrating ion, and on average starts again from zero.",
+"So its velocity saws up and down around a steady average: the drift velocity, proportional to the field."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"With a mean free time tau, the drift velocity is e E tau over m.",
+"Then J equals n e v becomes J equals sigma E, Ohm's law at a point, with rho equal to m over n e squared tau.",
+"Heat a metal: tau falls, so rho rises.",
+"Heat a semiconductor: n rises steeply, so rho falls."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Worked example 3.",
+"Silver has resistivity one point six times ten to the minus eight ohm metres, and five point eight six times ten to the twenty eight free electrons per cubic metre.",
+"Find the mean free time, and the drift velocity in a field of nought point nought five volts per metre.",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"Rearrange the Drude result: tau equals m over n e squared rho."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"That's three point eight times ten to the minus fourteen seconds between collisions."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The drift velocity, e E tau over m, is three point three times ten to the minus four metres per second."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Check with J equals E over rho, divided by n e: the same answer.",
+"The model hangs together."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 6.",
+"Ohm's law and I–V graphs."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Plot current against potential difference.",
+"A metal wire at constant temperature gives a straight line through the origin: it's ohmic.",
+"A filament lamp bends over: the filament heats, the ions vibrate more, and the resistance rises.",
+"Reversed, the lamp does the same."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"A diode is more dramatic.",
+"In reverse, it passes almost no current.",
+"Forward, almost nothing flows until about nought point six volts for silicon, then the current shoots up."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's one for the exam.",
+"State Ohm's law with its condition: current is proportional to potential difference, provided the temperature and other physical conditions stay constant.",
+"R equals V over I alone only defines resistance."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 4.",
+"A filament lamp draws two amps at twelve volts.",
+"At six volts, what is its current?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"More than one amp.",
+"At twelve volts the resistance is six ohms.",
+"At six volts the filament is cooler, so its resistance is lower, and the current exceeds one amp.",
+"One amp assumes the lamp is ohmic."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 7.",
+"Electrical power."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"When charge d Q passes through a potential difference V, the field does work V d Q on it.",
+"In a resistor, the electrons hand that energy to the lattice in collisions, as heat.",
+"Per second, that is V times d Q by d t: P equals I V.",
+"For a resistor, it's also I squared R, or V squared over R."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 5.",
+"Lamps rated sixty watts and one hundred watts, both for two hundred and forty volts, are joined in series across that supply.",
+"With fixed resistances, which is brighter?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"The sixty watt lamp.",
+"R equals V squared over P gives nine hundred and sixty ohms against five hundred and seventy six.",
+"In series they share one current, so the bigger resistance takes more power: twenty three watts against fourteen.",
+"The hundred watt answer reads the label, not the circuit."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"An Olympiad corner.",
+"Why does a fuse wire twice as thick not melt at twice the current?",
+"In the steady state, the heating, I squared R, equals the heat lost through the surface, proportional to its area and the temperature rise.",
+"So the rise goes as I squared over r cubed, and the melting current as r to the three halves: two point eight three times for twice the diameter.",
+"Comparing what is made inside with what escapes through the surface is a habit worth keeping."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 8.",
+"Exam practice."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Exam-style question, 8 marks.",
+"A nichrome heating element is four metres long and nought point five millimetres in diameter, with resistivity one point one times ten to the minus six ohm metres.",
+"It runs on two hundred and thirty volts.",
+"Part a, 1 mark.",
+"Define resistivity.",
+"Part b, 3 marks.",
+"Calculate the resistance of the element.",
+"Part c, 2 marks.",
+"Calculate the power of the heater.",
+"Part d, 2 marks.",
+"The wire is shortened to three metres and used on the same supply.",
+"Find the new power.",
+"Pause the video and write full answers, as you would in the exam."
+],
+"min": 14,
+"title": false
+},
+{
+"say": [
+"Part a.",
+"B one: rho equals R A over L, with each symbol named."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Part b.",
+"B one for the area, using the radius.",
+"M one for rho L over A, and A one for twenty two point four ohms."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Part c.",
+"M one for V squared over R, and A one for two point three six kilowatts."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Part d.",
+"B one: R is proportional to L, so it falls to sixteen point eight ohms.",
+"B one: at fixed voltage, V squared over R rises to three point one five kilowatts."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"OK, let's put it all together.",
+"Current is charge per second, opposite to the electron drift.",
+"I equals n A v q, and the drift is far slower than the signal.",
+"R is V over I, or rho L over A, and rho is m over n e squared tau.",
+"Wires are ohmic, lamps bend over, and diodes conduct one way.",
+"And power is I V."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "ofm-17-2",
+"kind": "video",
+"sig": "6761d867",
+"json": "beyond/audio/vl/ofm-17-2.json",
+"mp3": "beyond/audio/vl2/ofm-17-2.mp3",
+"scenes": [
+{
+"say": [
+"Chapter 1.",
+"Two wires that pull together."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Two long wires carry currents out of the screen.",
+"There are no magnets anywhere.",
+"Yet each wire wraps itself in a magnetic field.",
+"And the wires pull together.",
+"Like currents attract, the opposite of like charges.",
+"Until 2019, this pull, two times ten to the minus seven newtons per metre, defined the ampere."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"By the end, you'll build these fields from small pieces, get them in two lines with Ampère's law, and explain this pull."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 2.",
+"The field round a straight wire."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"A long wire carries current into the screen.",
+"Its field lines are circles round it.",
+"Grip it with your right hand, thumb along the current: your fingers curl clockwise, like the field.",
+"Reverse the current, and the field turns anticlockwise.",
+"It weakens as one over r."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 1.",
+"The field three centimetres from a long straight wire is sixty microtesla.",
+"What is it nine centimetres from the wire?",
 "Pause the video and work it out."
 ],
 "min": 7,
@@ -211,95 +903,447 @@
 },
 {
 "say": [
-"Three hundred metres a second.",
-"Fifty waves go past each second, and each of them is six metres long."
+"Twenty microtesla.",
+"The field falls as one over r, so three times as far gives a third.",
+"Six point seven would be inverse square, for point charges."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"How fast does it go along a string?",
-"Take a tiny piece.",
-"The tension pulls a bit differently at each end, and that's what moves it.",
-"Work it through, and it's the root of tension over mass per metre.",
-"So tighten a guitar string, and the waves go quicker."
+"Chapter 3.",
+"The Biot–Savart law."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Here is the idea behind the field of every current.",
+"Cut the wire into tiny elements, d l.",
+"Each makes a small field d B at P, a distance r away.",
+"Its size goes as I d l sine phi over r squared.",
+"Its direction is d l cross r: out of the screen here.",
+"Add every element, and you have the whole field."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Walk away from a speaker, and it gets quieter.",
-"Go twice as far, and the energy's spread over four times the area.",
-"So the intensity's a quarter.",
-"But the amplitude's only a half, because intensity goes with amplitude squared."
+"So d B equals mu nought over four pi, times I d l cross r hat, over r squared.",
+"For a straight segment a distance d away, measure alpha from the perpendicular.",
+"Every element points the same way, so the sizes add.",
+"Integrating gives mu nought I over four pi d, times sine alpha two minus sine alpha one.",
+"An infinite wire gives mu nought I over two pi d."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"What happens when two waves meet?",
-"They just add.",
-"At every place, you add up the two heights.",
-"Here, they're a third of a cycle apart.",
-"And the total comes out exactly as tall as each of them.",
-"Two waves, and it's no bigger than one."
+"Chapter 4.",
+"Loops and coils."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Bend the wire into a loop, and slice it through the middle.",
+"Current comes out at the top, and goes in at the bottom.",
+"Each side's field circles its own wire.",
+"Inside the loop both push the same way, along the axis.",
+"Curl your fingers along the current: your thumb gives the field."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"It all depends on how far out of step they are.",
-"In step, and you get twice the height.",
-"Half a cycle out, and you get nothing at all.",
-"That's how your headphones can cancel out the noise of a plane."
+"At the centre, every element is R away and adds along the axis: mu nought over four pi, times I two pi R, over R squared.",
+"That's mu nought I over two R, times N for N turns.",
+"An arc gives its share.",
+"On the axis, sideways parts cancel, leaving this formula."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Now send the same wave both ways.",
-"Add them, and something funny happens.",
-"The place and the time come apart.",
-"So it isn't going anywhere any more.",
-"There are places where it's always nought.",
-"Those are nodes."
+"A common slip: mu nought I over two pi R for the centre of a loop.",
+"That's wrong; it's the straight wire.",
+"The loop gives mu nought I over two R, pi times bigger."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Here it is at a few different moments.",
-"Look at the nodes.",
-"They never move.",
-"In between, it just grows and shrinks.",
-"In each loop, they all go up together, and in the next one, they're all going down."
+"Question 2.",
+"A loop is a semicircle of radius R, closed by its diameter, carrying current I.",
+"What is the field at P, the centre of the semicircle?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Mu nought I over four R.",
+"The arc is half a circle, so it gives half of mu nought I over two R.",
+"The diameter passes through P, so it adds nothing.",
+"A is the full loop, C counts the straight wire, and D forgets the arc."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"So a travelling wave carries energy along, and every point goes just as high.",
-"A standing wave doesn't take the energy anywhere.",
-"Some points go high, and some don't move at all.",
-"Shake a skipping rope that's tied to a door, and you can see both."
+"Worked example 1.",
+"A square loop of side eight centimetres carries four amps.",
+"Find the field at its centre, and compare it with a circular loop through its corners.",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"Each side is a segment half a side from the centre, with its ends at plus and minus forty five degrees."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"A minus sign means that it's going to the right.",
-"On a string, it's the root of tension over mass per metre.",
-"Energy goes with the amplitude squared.",
-"And nodes are half a wavelength apart, not a whole one.",
-"People lose a mark on that every time."
+"The segment formula gives mu nought I over four pi d, times sine forty five plus sine forty five."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"All four sides point the same way, out of the page here, so multiply by four: five point six six times ten to the minus five tesla."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The circle through the corners gives only four point four four times ten to the minus five.",
+"The square's sides come closer."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 5.",
+"Ampère's law."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"With symmetry, there is a shortcut.",
+"Draw a closed path round the current: a circle round a wire.",
+"Along it, B is tangent, and the same size everywhere.",
+"So B dot d l, added round the path, is B times two pi r.",
+"Ampère's law says this equals mu nought times the current enclosed."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"For a wire, that gives mu nought I over two pi r.",
+"Inside a thick wire of radius a, with even current, a circle of radius r encloses r squared over a squared of it.",
+"So B equals mu nought I r over two pi a squared."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Exam tip: state the law in full.",
+"The line integral of B round any closed path equals mu nought times the net current through it.",
+"Then name your path, and say why B is constant on it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here is the field of a thick wire, against distance from its axis.",
+"Inside, B rises in a straight line from zero.",
+"It peaks at the surface.",
+"Outside, it falls as one over r."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 3.",
+"A thick wire of radius a carries current spread evenly.",
+"What is the field at half the radius, as a fraction of the field at the surface?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"One half.",
+"The circle at half the radius encloses a quarter of the current, but its length is halved too.",
+"A quarter over a half is a half.",
+"One quarter forgets the shorter circle, and zero is only on the axis."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"A long solenoid has n turns per metre.",
+"Inside, the field is strong, uniform and along the axis.",
+"Outside, it's almost zero.",
+"Take a rectangle with one side, length L, inside.",
+"Only that side counts, enclosing n L turns.",
+"So B L equals mu nought n L I, and B equals mu nought n I.",
+"At either end, it's half that."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 6.",
+"Forces between currents."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Now the hook.",
+"Wire one makes a field at wire two, pointing up the screen.",
+"Wire two's current, out of the page, crossed with it, gives a force towards wire one.",
+"Likewise, wire one is pulled towards wire two.",
+"Same direction currents attract; opposite ones repel."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Wire one's field at wire two is mu nought I one over two pi d.",
+"So a length L of wire two feels B one I two L.",
+"The force per metre is mu nought I one I two over two pi d, equal on both wires."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Worked example 2.",
+"Two long parallel wires, six centimetres apart, carry ten amps and twenty amps in the same direction.",
+"Find the force per metre on each, and where between them the field is zero.",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"Put the numbers into mu nought I one I two over two pi d.",
+"That gives six point seven times ten to the minus four newtons per metre, attractive."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Between the wires the fields point opposite ways, so they cancel where ten over x equals twenty over six centimetres minus x."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"That gives two centimetres from the ten amp wire, nearer the smaller current, as it should be."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 4.",
+"Two long parallel wires, a distance d apart, carry equal currents I in opposite directions.",
+"What is the field midway between them?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Two mu nought I over pi d.",
+"Each wire, half of d away, gives mu nought I over pi d.",
+"Between opposite currents the two fields add.",
+"Zero is for same direction currents, C forgets one wire, and B uses d, not half of d."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 5.",
+"Two long parallel wires carry currents I and two I in the same direction.",
+"How do the forces on them compare?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Equal and attractive.",
+"Each feels mu nought times I times two I, over two pi d, as Newton's third law demands."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Worked example 3.",
+"A vertical wire carries eight amps upwards, where the Earth's horizontal field is four times ten to the minus five tesla, due north.",
+"Where is the neutral point?",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"Look down from above.",
+"The current comes towards you, so its field circles anticlockwise."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"On the west side of the wire, anticlockwise means south.",
+"Only there can it cancel the Earth's northward field."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Set the sizes equal: mu nought I over two pi r equals B H.",
+"So the neutral point is four centimetres due west of the wire."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 7.",
+"Olympiad corner and exam practice."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Here is an Olympiad gem.",
+"A long rod carries current out of the screen, spread evenly through it.",
+"A hole is drilled along it, off centre by a distance d.",
+"What's the field inside the hole?",
+"The surprise: it's perfectly uniform."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The trick is superposition.",
+"The hole is a full rod carrying J, plus a small rod carrying minus J.",
+"Inside a full rod, Ampère gives B equals a half mu nought J cross r.",
+"Add the two, and only d is left.",
+"So B is a half mu nought J cross d: uniform."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Exam-style question, 8 marks.",
+"A long solenoid, zero point five metres long, has fifteen hundred turns and carries one point two amps.",
+"Part a, 3 marks.",
+"Use Ampère's law with a rectangular path to show that B equals mu nought n I.",
+"Part b, 2 marks.",
+"Calculate the field near the centre.",
+"Part c, 1 mark.",
+"State the field on the axis at one end.",
+"Part d, 2 marks.",
+"The solenoid is stretched to zero point seven five metres, with the same turns and current.",
+"Find the new field near the centre.",
+"Pause the video and write full answers, as you would in the exam."
+],
+"min": 14,
+"title": false
+},
+{
+"say": [
+"Part a.",
+"One mark for the rectangle, one side inside along the axis.",
+"One for saying only that side counts, as the field outside is negligible.",
+"One for the enclosed current, n L I, giving mu nought n I."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Part b.",
+"The method mark for n, turns per metre: three thousand.",
+"Then B is four point five two times ten to the minus three tesla."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Part c.",
+"Half the centre value: two point two six times ten to the minus three tesla."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Part d.",
+"What matters is turns per metre, now two thousand.",
+"So B falls to three point zero two times ten to the minus three tesla."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Currents make fields that circle them, by the grip rule.",
+"Biot–Savart builds any field from pieces.",
+"A wire gives mu nought I over two pi r, a loop mu nought N I over two R, and a solenoid mu nought n I.",
+"Ampère's law gets them fast with symmetry.",
+"And parallel currents attract."
 ],
 "min": 0,
 "title": false

@@ -1,6 +1,6 @@
 """Records one share of plan.json: python record.py <Ming's code> <model> <plan.json> <out folder> <share> <shares>
 
-Each scene's sentences are spoken together, up to about 380 letters at a time. Every take is checked: the words are lined
+Each scene's sentences are spoken together, up to about 300 letters at a time. Every take is checked: the words are lined
 up with the sound, Whisper writes down what it hears, and a take that drops, adds or garbles words is spoken again (four
 goes, the best is kept and listed in the report). Then the scenes are laid out, evened to -16 LUFS and saved as one
 MP3 per video, with <id>.json beside it: how long each scene lasts and when each sentence is said.
@@ -11,7 +11,7 @@ from faster_whisper import WhisperModel
 from jiwer import cer
 from voice import Voice, RATE, words, letters
 VOICE, PLAN, OUT, ME, N = os.environ['VOICE'], json.load(open(sys.argv[3])), sys.argv[4], int(sys.argv[5]), int(sys.argv[6])
-LIMIT, GOES, MAX_GAP = 380, 4, .85
+LIMIT, GOES, MAX_GAP = 300, 5, .85
 KIND = {'video': dict(lead=.30, gap=.34, tail=.55, title=.85), 'film': dict(lead=.6, gap=.55, tail=.9, line=2.6), 'intro': dict(lead=.6, gap=.85, tail=1.4, line=2.6)}
 size = lambda v: sum(len(s) for c in v['scenes'] for s in c['say'])
 shares = [[0, []] for _ in range(N)]
