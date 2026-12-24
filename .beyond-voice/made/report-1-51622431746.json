@@ -1,0 +1,211 @@
+[
+{
+"video": "cx-4-2",
+"text": "Tiles in a bathroom. Bricks in a wall. The Alhambra in Spain. Your grandmother's curtains. There must be millions of patterns. But if you only ask how they repeat, there are seventeen. Nobody'll ever find another one. It's proved.",
+"heard": " Tiles in a bathroom, bricks in a wall, the Alhambra in Spain, your grandmother's curtains,  there must be millions of patterns, but if you only ask how they repeat, there are 17,  nobody will ever find another one. It's proved.",
+"off": 0.01,
+"sure": 0.95,
+"rate": 16.7,
+"extra": 0.1,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "cx-4-2",
+"text": "What can you do to a sheet of paper without stretching it? You can shift it. You can turn it. You can flip it in a mirror.",
+"heard": " What can you do to a sheet of paper without stretching it?  You can shift it, you can turn it, you can flip it in a mirror.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 17.7,
+"extra": 0.34,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "And then there's a fourth one that everybody forgets. Look at your footprints in the snow. Left, right, left, right. Each one's the mirror image of the last, one step on.",
+"heard": " And then there's a fourth one that everybody forgets.  Look at your footprints in the snow.  Left, right, left, right.  Each one's the mirror image of the last, one step on.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 18.2,
+"extra": 0.14,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "That's a glide.",
+"heard": " That's a glide.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 18.7,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "Your turn. Two mirrors stand at an angle of sixty degrees. You're reflected in one, and then in the other. What happens to you? Pause the video and choose your answer.",
+"heard": " Your turn. Two mirrors stand at an angle of 60 degrees.  You're reflected in one and then in the other.  What happens to you? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.9,
+"rate": 16.4,
+"extra": 0.1,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "You're turned by a hundred and twenty degrees. Twice the angle between them. And if you go on like that, you get a pretty flower with six petals. That's all there is in a kaleidoscope. Two mirrors and some rubbish.",
+"heard": " You're turned by 120 degrees, twice the angle between them, and if you go on like that,  you get a pretty flower with six petals, that's all there is in a kaleidoscope, two mirrors  and some rubbish.",
+"off": 0.02,
+"sure": 0.94,
+"rate": 18.0,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.02
+},
+{
+"video": "cx-4-2",
+"text": "Now look for the points that you can turn the pattern about. Half turns, you find everywhere. Thirds, in the honeycomb. Quarters, on squared paper. And sixths. But never fifths. No wallpaper in the world lets you turn it by a fifth. Isn't that odd? What's wrong with five?",
+"heard": " Now look for the points that you can turn the pattern about.  Half turns you find everywhere.  Thirds in the honeycomb, quarters on squared paper,  and sixth but never fifths.  No wallpaper in the world lets you turn it by a fifth.  Isn't that odd? What's wrong with five?",
+"off": 0.0,
+"sure": 0.93,
+"rate": 16.2,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "Here's the reason, in three lines. Measure in steps of the pattern. Then a turn's a little table of whole numbers. Add up its diagonal, and you get a whole number too. But for a turn, that sum's twice the cosine of the angle. And for a fifth of a turn, that's nought point six one eight. Not whole.",
+"heard": " Here's the reason.  In three lines, measure in steps of the pattern.  Then it turns a little table of whole numbers.  Add up its diagonal and you get a whole number two, but for a turn that sums twice the cosine  of the angle, and for a fifth of a turn that's 0.618, not whole.",
+"off": 0.01,
+"sure": 0.9,
+"rate": 17.8,
+"extra": 0.1,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "cx-4-2",
+"text": "So, no.",
+"heard": " So, no.",
+"off": 0.0,
+"sure": 0.75,
+"rate": 7.3,
+"extra": 0.03,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "Your turn. So which of these turns passes the test? Pause the video and choose your answer.",
+"heard": " Your turn. So which of these turns passes the test? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 16.3,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "Sixty degrees. Twice its cosine's exactly one. Forty-five doesn't work, so there's no pattern with eighths either. Only five angles in the whole world pass this test. And from these few, you can build only seventeen patterns.",
+"heard": " 60 degrees, twice its cosine is exactly 1.  45 doesn't work, so there's no pattern with eights either,  only 5 angles in the whole world pass this test.  And from these few, you can build only 17 patterns.",
+"off": 0.01,
+"sure": 0.89,
+"rate": 15.8,
+"extra": 0.27,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "cx-4-2",
+"text": "If you see a pattern, ask three questions. What's the biggest turn? Are there mirrors? And are there glides that don't lie on a mirror? That's enough. It's like finding out the name of a flower. Look at these four. They're all made of the same little figure. Only the rules are different.",
+"heard": " If you see a pattern, ask three questions. What's the biggest turn?  Are there mirrors and are there glides that don't lie on a mirror?  That's enough. It's like finding out the name of a flower.  Look at these four, they're all made of the same little figure, only the rules are different.",
+"off": 0.0,
+"sure": 0.91,
+"rate": 18.2,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "Your turn. Go outside, and look at a brick wall. What's the biggest turn that it allows? Pause the video and choose your answer.",
+"heard": " Your turn. Go outside and look at a brick wall.  What's the biggest turn that it allows?  Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 16.9,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "Half a turn. After a quarter turn, all the bricks would stand on end. It has mirrors as well, upright ones and level ones. And in between, there are points where you can turn, but no mirror runs through them. So it's called cmm. Now you can greet it by its name.",
+"heard": " Half a turn, after a quarter turn, all the bricks would stand on end.  It has mirrors as well, upright ones and level ones.  And in between there are points where you can turn, but no mirror runs through them.  So it's called CMM, now you can greet it by its name.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 17.7,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "John Conway found a proof that a child can play with. Every symmetry has a price. A turn by a sixth costs five sixths. By a third, two thirds. By a half, one half. A mirror costs one. And every pattern costs exactly two euros. Not a cent more. So how many ways are there to spend two euros?",
+"heard": " John Conway found a proof that a child can play with.  Every symmetry has a price.  A turn by a sixth costs five-sixths,  by a third, two-thirds,  by a half, one-half, a mirror costs one,  and every pattern costs exactly two euros,  not a cent more.  So how many ways are there to spend two euros?",
+"off": 0.0,
+"sure": 0.91,
+"rate": 15.6,
+"extra": 0.4,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "Seventeen.",
+"heard": " 17.",
+"off": 0.0,
+"sure": 0.89,
+"rate": 15.2,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "In nineteen eighty-two, Dan Shechtman saw a crystal with a fivefold pattern. Impossible, said everyone. He was asked to leave his group. But the theorem only speaks about patterns that repeat. His never did. It was ordered, and it never came back to itself.",
+"heard": " In 1982, Dan Scheckman saw a crystal with a five-fold pattern.  Impossible, said everyone.  He was asked to leave his group but the theorem only speaks about patterns that repeat.  His never did, it was ordered and it never came back to itself.",
+"off": 0.01,
+"sure": 0.95,
+"rate": 17.5,
+"extra": 0.38,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "cx-4-2",
+"text": "In twenty eleven, he got the Nobel prize for it.",
+"heard": " In 2011, he got the Nobel Prize for it.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 16.0,
+"extra": 0.05,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-2",
+"text": "From now on, you'll see them everywhere. On floors, on fences, on the bus. Ask for the biggest turn, look for the mirrors, and you'll know its name. There's a lab in the notes where you can paint your own. Just don't try it with five.",
+"heard": " From now on you'll see them everywhere.  On floors, on fences, on the bus.  Ask for the biggest turn, look for the mirrors and you'll know its name.  There's a lab in the notes where you can paint your own.  Just don't try it with five.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 18.5,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.0
+}
+]
