@@ -1,0 +1,309 @@
+[
+{
+"id": "c1-1-1",
+"kind": "video",
+"sig": "1ebdcae2",
+"json": "beyond/audio/films/c1-1-1.json",
+"mp3": "beyond/audio/films2/c1-1-1.mp3",
+"scenes": [
+{
+"say": [
+"Type a number into a calculator and press the square root key.",
+"One number goes in, one comes out.",
+"That's all a function is.",
+"So why does the calculator sometimes say error?",
+"That question is where we'll start."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"You need four things.",
+"First, a domain, which is the set of inputs you're allowed to use.",
+"Then a rule that gives each input exactly one output.",
+"A codomain, which is where the outputs could live.",
+"And the range, which is the outputs you actually get."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Look at how this curve just stops at minus two and at two.",
+"Try putting in three.",
+"Four minus nine is negative, and there's no real square root of that.",
+"So the inputs from minus two to two are all we've got.",
+"We call that the natural domain."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's the ordinary parabola.",
+"Add two on the outside, and the whole curve goes up by two.",
+"Now change x to x minus one on the inside, and it moves right.",
+"Most people expect left.",
+"But you now need x to be one bigger to get the same height, so right it goes."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Start with the V of absolute x.",
+"Shift it right by one, stretch it to twice the height, then drop it by three.",
+"The tip lands at one, minus three.",
+"And it crosses the axis at minus a half and at two and a half, which you can check by solving."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now let's put one function inside another. f takes a square root, and g is one minus x squared.",
+"So f of g of x is the root of one minus x squared.",
+"That's only allowed when one minus x squared isn't negative.",
+"So x stays between minus one and one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Swap the order and you get a different function.",
+"With g first, you get a semicircle, from minus one to one.",
+"With f first, the root gets squared away, and you're left with one minus x.",
+"But careful, x still can't be negative, because f had to take its root before anything else."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Let f of x be the square root of x, and let g of x be x minus three.",
+"What is the domain of f after g?",
+"Pause the video and work it out."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"It's every x from three upwards. g goes first, so we end up with the root of x minus three.",
+"For that to make sense, x minus three can't be negative."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Fold the parabola along the vertical axis and the two halves match.",
+"That's an even function.",
+"The cubic doesn't do that.",
+"But turn it half a turn about the origin and it lands on itself.",
+"That's odd."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Later on you'll need to take a function apart, so let's practise.",
+"We've got sine squared of three x plus one.",
+"Ask what happens to x first.",
+"It becomes three x plus one.",
+"Then you take the sine.",
+"Then you square.",
+"Three layers, read from the inside out."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's a nice one.",
+"We don't know f, we only know this equation.",
+"So put one over x wherever you see x.",
+"That gives a second equation with the same two unknowns.",
+"Double it, subtract the first, and f of one over x drops out.",
+"Then f is two minus x squared, over three x."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So for a domain, find every restriction and keep what survives them all.",
+"Inside changes move the graph sideways, outside changes move it up or down. f circle g means g goes first.",
+"And any function on a symmetric domain is an even part plus an odd part."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "ofm-21-1",
+"kind": "video",
+"sig": "f3000628",
+"json": "beyond/audio/films/ofm-21-1.json",
+"mp3": "beyond/audio/films2/ofm-21-1.mp3",
+"scenes": [
+{
+"say": [
+"Do a wave in a stadium.",
+"It goes all the way round.",
+"But did you go anywhere?",
+"No.",
+"You stood up, and you sat down.",
+"That's what a wave is.",
+"The pattern travels, and the stuff stays put."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"There are two kinds.",
+"In one, you wobble across the way that it's going.",
+"That's a string, or light.",
+"In the other, you wobble along it, like a slinky being shoved.",
+"That's sound.",
+"And only the first kind can be polarised."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's a wave, and here's the same wave a moment later.",
+"It's moved to the right.",
+"But choose one point, and watch it.",
+"It's only gone up or down.",
+"No bit of the string has gone sideways."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So here's how you write one.",
+"Omega t for the time, and k x for the place.",
+"If there's a minus between them, it's going to the right.",
+"A plus, and it goes to the left.",
+"Speed is frequency times wavelength, and you know that one already."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"A wave has a frequency of fifty hertz, and a wavelength of six metres.",
+"How fast is it?",
+"Pause the video and work it out."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Three hundred metres a second.",
+"Fifty waves go past each second, and each of them is six metres long."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"How fast does it go along a string?",
+"Take a tiny piece.",
+"The tension pulls a bit differently at each end, and that's what moves it.",
+"Work it through, and it's the root of tension over mass per metre.",
+"So tighten a guitar string, and the waves go quicker."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Walk away from a speaker, and it gets quieter.",
+"Go twice as far, and the energy's spread over four times the area.",
+"So the intensity's a quarter.",
+"But the amplitude's only a half, because intensity goes with amplitude squared."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"What happens when two waves meet?",
+"They just add.",
+"At every place, you add up the two heights.",
+"Here, they're a third of a cycle apart.",
+"And the total comes out exactly as tall as each of them.",
+"Two waves, and it's no bigger than one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"It all depends on how far out of step they are.",
+"In step, and you get twice the height.",
+"Half a cycle out, and you get nothing at all.",
+"That's how your headphones can cancel out the noise of a plane."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now send the same wave both ways.",
+"Add them, and something funny happens.",
+"The place and the time come apart.",
+"So it isn't going anywhere any more.",
+"There are places where it's always nought.",
+"Those are nodes."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here it is at a few different moments.",
+"Look at the nodes.",
+"They never move.",
+"In between, it just grows and shrinks.",
+"In each loop, they all go up together, and in the next one, they're all going down."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So a travelling wave carries energy along, and every point goes just as high.",
+"A standing wave doesn't take the energy anywhere.",
+"Some points go high, and some don't move at all.",
+"Shake a skipping rope that's tied to a door, and you can see both."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"A minus sign means that it's going to the right.",
+"On a string, it's the root of tension over mass per metre.",
+"Energy goes with the amplitude squared.",
+"And nodes are half a wavelength apart, not a whole one.",
+"People lose a mark on that every time."
+],
+"min": 0,
+"title": false
+}
+]
+}
+]
