@@ -1,0 +1,156 @@
+[
+{
+"video": "la-6-3",
+"text": "In nineteen ninety-eight, two students had an idea for ranking every page on the web. Imagine somebody clicking links at random, for ever. Which pages do they visit most? That question is an eigenvector, and it became Google.",
+"heard": " In 1998, two students had an idea for ranking every page on the web.  Imagine somebody clicking links at random.  Forever, which pages do they visit most?  That question is an eigenvector, and it became Google.",
+"off": 0.01,
+"sure": 0.86,
+"rate": 17.1,
+"extra": 0.35,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "la-6-3",
+"text": "Let's start small. After a sunny day, it's sunny again eight times out of ten. After a rainy day, there's a forty per cent chance of sun. Start with rain, and follow the chances from day to day. Watch them settle.",
+"heard": " Let's start small.  After a sunny day, it's sunny again eight times out of ten.  After a rainy day, there's a 40% chance of sun.  Start with rain and follow the chances from day to day.  Watch them settle.",
+"off": 0.0,
+"sure": 0.91,
+"rate": 16.1,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-3",
+"text": "Write the chances into a matrix. The first column says what can follow a sunny day, and the second says what can follow rain. Each column adds up to one, because something has to happen. Then tomorrow is the matrix times today.",
+"heard": " Write the chances into a matrix.  The first column says what can follow a sunny day  and the second says what can follow rain.  Each column adds up to one because something has to happen.  Then tomorrow is the matrix times today.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 16.7,
+"extra": 0.41,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-3",
+"text": "Start with certain rain. After one day the chance of sun is nought point four. Then nought point five six, and then nought point six two four. The steps get smaller each time. So it's heading somewhere. But where?",
+"heard": " Start with certain rain. After one day, the chance of sun is 0.4, then 0.56 and then 0.624.  The steps get smaller each time, so it's heading somewhere, but where-",
+"off": 0.0,
+"sure": 0.83,
+"rate": 16.4,
+"extra": 0.05,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-3",
+"text": "It stops at a vector that the matrix doesn't change any more. You know what that is. It's an eigenvector with eigenvalue one. Solve it, and make the entries add up to one. Two thirds sun, and one third rain.",
+"heard": " It stops at a vector that the matrix doesn't change anymore.  You know what that is.  It's an eigenvector with eigenvalue 1.  Solve it and make the entries add up to 1.  Two-thirds sun and one-third rain.",
+"off": 0.0,
+"sure": 0.83,
+"rate": 16.2,
+"extra": 0.41,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-3",
+"text": "Your turn. The matrix is nought point nine, nought point three, nought point one, nought point seven. What does it settle to? Pause the video and choose your answer.",
+"heard": " Your turn. The matrix is 0.9, 0.3, 0.1, 0.7.  What does it settle to? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.78,
+"rate": 16.8,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-3",
+"text": "Three quarters and one quarter. What leaves the first has to equal what comes in. So nought point one of the first equals nought point three of the second. The first is three times as big.",
+"heard": " Three quarters and one quarter. What leaves the first has to equal what comes in.  So 0.1 of the first equals 0.3 of the second. The first is three times as big.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 16.7,
+"extra": 0.15,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-3",
+"text": "Does it matter that we started with rain? No. The start only appears in the part with the second eigenvalue. Here that's nought point four. After five days it has shrunk to one hundredth. The weather has forgotten what day it began on.",
+"heard": " Does it matter that we started with rain?  No.  The start only appears in the part with the second eigenvalue.  Here that's 0.4.  After five days it has shrunk to one hundredth.  The weather has forgotten what day it began on.",
+"off": 0.0,
+"sure": 0.89,
+"rate": 17.4,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-3",
+"text": "Is it always like that? Not quite. If the chain just swaps two places, it goes back and forth for ever. If it falls into two separate parts, the start does matter. But if some power of the matrix has only positive entries, it always settles.",
+"heard": " Is it always like that? Not quite. If the chain just swaps two places, it goes back and forth forever.  If it falls into two separate parts, the start does matter.  But if some power of the matrix has only positive entries, it always settles.",
+"off": 0.01,
+"sure": 0.97,
+"rate": 17.1,
+"extra": 0.42,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "la-6-3",
+"text": "Now let every web page be a circle, and every link an arrow. A bored surfer clicks a random link, again and again. The bigger the circle, the more time they spend there. A page is important if important pages link to it.",
+"heard": " Now let every web page be a circle and every link an arrow.  A board surfer clicks a random link again and again.  The bigger the circle, the more time they spend there.  A page is important if important pages link to it.",
+"off": 0.01,
+"sure": 0.9,
+"rate": 15.8,
+"extra": 0.04,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "la-6-3",
+"text": "There's one problem. The surfer could get stuck in a corner of the web. So, fifteen per cent of the time, they get bored and jump to any page at all. Now all the entries are positive, and it's certain to settle. Each click multiplies the error by nought point eight five at most.",
+"heard": " There's one problem, the surfer could get stuck in a corner of the web,  so 15% of the time they get bored and jump to any page at all.  Now all the entries are positive and it's certain to settle,  each click multiplies the error by 0.85 at most.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 17.5,
+"extra": 0.68,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-3",
+"text": "Your turn. The second eigenvalue is a half. About how many steps until its part is below one thousandth? Pause the video and choose your answer.",
+"heard": " Your turn. The second eigenvalue is a half. About how many steps until its part is below one thousandth?  Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.9,
+"rate": 15.7,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-3",
+"text": "About ten. A half to the tenth power is one over a thousand and twenty-four. The smaller the second eigenvalue, the faster the start is forgotten.",
+"heard": " About 10, a half to the tenth power is 1 over 1024.  The smaller the second eigenvalue, the faster the start is forgotten.",
+"off": 0.03,
+"sure": 0.94,
+"rate": 16.8,
+"extra": 0.06,
+"goes": 1,
+"bad": 0.03
+},
+{
+"video": "la-6-3",
+"text": "So let's put it all together. Chances flow round, and in the end they settle on an eigenvector. It works for weather, for board games, and for billions of web pages. One for the comments. Which square on a Monopoly board do people land on most?",
+"heard": " So let's put it all together. Chances flow round and in the end they settle on an eigenvector.  It works for weather, for board games and for billions of web pages.  One for the comments, which square on a monopoly board do people land on most.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 16.9,
+"extra": 0.22,
+"goes": 1,
+"bad": 0.0
+}
+]

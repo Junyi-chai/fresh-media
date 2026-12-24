@@ -1,0 +1,22 @@
+# Commits the recordings of a finished run to this branch: put the run's number in .beyond-voice/save.txt.
+name: Beyond voice save
+on:
+  push:
+    branches: [claude/project-thread-nya30t]
+    paths: ['.beyond-voice/save.txt']
+permissions: { contents: write, actions: read }
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .beyond-voice, filter: 'blob:none' }
+      - run: echo "run=$(tr -cd 0-9 < .beyond-voice/save.txt)" >> "$GITHUB_ENV"
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/got, merge-multiple: true, run-id: '${{ env.run }}', github-token: '${{ github.token }}' }
+      - run: |
+          cp -r /tmp/got/mp3/. .; mkdir -p .beyond-voice/made; cp -r /tmp/got/json .beyond-voice/made/
+          for f in /tmp/got/report-*.json; do cp "$f" ".beyond-voice/made/$(basename "$f" .json)-$run.json"; done
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for d in beyond riemann .beyond-voice/made; do if [ -e "$d" ]; then git add --sparse "$d"; fi; done
+          git commit -qm "Beyond: narration from run $run"; git pull -q --rebase; git push origin HEAD:claude/project-thread-nya30t

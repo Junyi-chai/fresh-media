@@ -1,0 +1,134 @@
+[
+{
+"video": "c1-4-10",
+"text": "Zero times infinity. Is it zero, because anything times zero is zero? Or infinity, because anything times infinity is huge? It could be either, or anything between. Here's how to settle it each time.",
+"heard": " 0 times infinity. Is it 0 because anything times 0 is 0?  Or infinity because anything times infinity is huge.  It could be either or anything between.  Here's how to settle it each time.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 14.5,
+"extra": 0.19,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c1-4-10",
+"text": "There are five of these besides the fractions. Zero times infinity. Infinity minus infinity. And three with powers, one to the infinity, zero to the zero, and infinity to the zero. When you see one, don't guess.",
+"heard": " There are five of these besides the fractions.  0 times infinity, infinity minus infinity,  and three with powers 1 to the infinity, 0 to the 0, and infinity to the 0.  When you see one, don't guess.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 15.1,
+"extra": 0.51,
+"goes": 5,
+"bad": 0.0
+},
+{
+"video": "c1-4-10",
+"text": "Here's x log x near zero. x is trying to pull it down to zero. The log is trying to drag it off to minus infinity. On the graph, it dips, then comes back up, and x wins. But how do you prove it?",
+"heard": " Here's x, log x, near zero.  X is trying to pull it down to zero.  The log is trying to drag it off to minus infinity.  On the graph it dips, then comes back up, and x wins.  But how do you prove it?",
+"off": 0.0,
+"sure": 0.93,
+"rate": 14.9,
+"extra": 0.42,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c1-4-10",
+"text": "Move the x underneath, as one over x. Now it's infinity over infinity, and we have a rule for that. Differentiate the top and bottom, tidy up, and you're left with minus x. That goes to zero.",
+"heard": " Move the x underneath as 1 over x.  Now it's infinity over infinity and we have a rule for that.  Differentiate the top and bottom, tidy up and you're left with minus x, that goes to zero.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 15.4,
+"extra": 0.19,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c1-4-10",
+"text": "With a power, take logs, because that brings the power down. This one becomes a fraction that heads for three. But that's the log of the answer. So the answer is e cubed. Don't forget to go back.",
+"heard": " With a power, take logs because that brings the power down.  This one becomes a fraction that heads for 3, but that's the log of the answer.  So the answer is E cubed. Don't forget to go back.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 16.2,
+"extra": 0.12,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c1-4-10",
+"text": "Your turn. Find the limit, as x goes to infinity, of one plus two over x, all to the power x. Pause the video and work it out.",
+"heard": " Your turn, find the limit as x goes to infinity of 1 plus 2 over x all to the power x, pause the video and work it out.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 14.2,
+"extra": 0.39,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c1-4-10",
+"text": "It's e squared. Take logs, and you get x times log of one plus two over x, which goes to two. Then undo the log.",
+"heard": " It's e squared, take logs and you get x times log of 1 plus 2 over x which goes to 2, then undo the log.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 13.8,
+"extra": 0.14,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c1-4-10",
+"text": "People expect this one to be one. The bracket is heading for one, after all. But the power is growing at the same time, and the two pull against each other. They settle at e, about two point seven one eight.",
+"heard": " People expect this one to be one. The bracket is heading for one after all, but the power is growing at the same time and the two pull against each other, they settle at E, about 2.718.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 17.0,
+"extra": 0.16,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c1-4-10",
+"text": "Two things blowing up, one taken from the other. Put them over the same bottom. Then split it into limits you already know. A sixth, times two, times one. So the answer is a third.",
+"heard": " Two things blowing up, one taken from the other, put them over the same bottom, then split it into limits you already know.  A sixth times two times one. So the answer is a third.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 15.3,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c1-4-10",
+"text": "Which grows faster, x cubed or e to the x? If you only looked between two and four, you'd say x cubed, and by a lot. But a bit after four and a half, the exponential goes past for good. It always will, whatever the power.",
+"heard": " Which grows faster? X cubed or e to the x?  If you only looked between 2 and 4, you'd say x cubed and buy a lot,  but a bit after 4 and a half, the exponential goes past for good.  It always will, whatever the power.",
+"off": 0.01,
+"sure": 0.94,
+"rate": 15.4,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "c1-4-10",
+"text": "Now log x against root x. They both get as big as you like. But the log is so slow. At a hundred, the root is ten and the log is under five. And the gap keeps growing. Any positive power beats a log in the end.",
+"heard": " Now log X against root X. They both get as big as you like, but the log is so slow.  At 100, the root is 10 and the log is under 5, and the gap keeps growing.  Any positive power beats a log in the end.",
+"off": 0.02,
+"sure": 0.88,
+"rate": 15.5,
+"extra": 0.43,
+"goes": 1,
+"bad": 0.02
+},
+{
+"video": "c1-4-10",
+"text": "So here's the order, slowest first. Logs, powers, exponentials, then x to the x. If you know that, you can answer a lot of these at a glance. And if you took logs to get there, remember to undo them at the end.",
+"heard": " So here's the order, slowest first, logs, powers, exponentials, then x to the x.  If you know that, you can answer a lot of these at a glance.  And if you took logs to get there, remember to undo them at the end.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 16.1,
+"extra": 0.34,
+"goes": 1,
+"bad": 0.0
+}
+]

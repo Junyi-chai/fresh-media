@@ -1,0 +1,673 @@
+[
+{
+"id": "la-6-3",
+"kind": "video",
+"sig": "0aedecfe",
+"json": "beyond/audio/films/la-6-3.json",
+"mp3": "beyond/audio/films2/la-6-3.mp3",
+"scenes": [
+{
+"say": [
+"In nineteen ninety-eight, two students had an idea for ranking every page on the web.",
+"Imagine somebody clicking links at random, for ever.",
+"Which pages do they visit most?",
+"That question is an eigenvector, and it became Google."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Let's start small.",
+"After a sunny day, it's sunny again eight times out of ten.",
+"After a rainy day, there's a forty per cent chance of sun.",
+"Start with rain, and follow the chances from day to day.",
+"Watch them settle."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Write the chances into a matrix.",
+"The first column says what can follow a sunny day, and the second says what can follow rain.",
+"Each column adds up to one, because something has to happen.",
+"Then tomorrow is the matrix times today."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Start with certain rain.",
+"After one day the chance of sun is nought point four.",
+"Then nought point five six, and then nought point six two four.",
+"The steps get smaller each time.",
+"So it's heading somewhere.",
+"But where?"
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"It stops at a vector that the matrix doesn't change any more.",
+"You know what that is.",
+"It's an eigenvector with eigenvalue one.",
+"Solve it, and make the entries add up to one.",
+"Two thirds sun, and one third rain."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"The matrix is nought point nine, nought point three, nought point one, nought point seven.",
+"What does it settle to?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Three quarters and one quarter.",
+"What leaves the first has to equal what comes in.",
+"So nought point one of the first equals nought point three of the second.",
+"The first is three times as big."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Does it matter that we started with rain?",
+"No.",
+"The start only appears in the part with the second eigenvalue.",
+"Here that's nought point four.",
+"After five days it has shrunk to one hundredth.",
+"The weather has forgotten what day it began on."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Is it always like that?",
+"Not quite.",
+"If the chain just swaps two places, it goes back and forth for ever.",
+"If it falls into two separate parts, the start does matter.",
+"But if some power of the matrix has only positive entries, it always settles."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now let every web page be a circle, and every link an arrow.",
+"A bored surfer clicks a random link, again and again.",
+"The bigger the circle, the more time they spend there.",
+"A page is important if important pages link to it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"There's one problem.",
+"The surfer could get stuck in a corner of the web.",
+"So, fifteen per cent of the time, they get bored and jump to any page at all.",
+"Now all the entries are positive, and it's certain to settle.",
+"Each click multiplies the error by nought point eight five at most."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"The second eigenvalue is a half.",
+"About how many steps until its part is below one thousandth?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"About ten.",
+"A half to the tenth power is one over a thousand and twenty-four.",
+"The smaller the second eigenvalue, the faster the start is forgotten."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So let's put it all together.",
+"Chances flow round, and in the end they settle on an eigenvector.",
+"It works for weather, for board games, and for billions of web pages.",
+"One for the comments.",
+"Which square on a Monopoly board do people land on most?"
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "ofm-17-1",
+"kind": "video",
+"sig": "e60fa7ed",
+"json": "beyond/audio/vl/ofm-17-1.json",
+"mp3": "beyond/audio/vl2/ofm-17-1.mp3",
+"scenes": [
+{
+"say": [
+"Chapter 1.",
+"A force that never speeds anything up."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"A magnetic field points into the screen.",
+"In go two protons, one slow and one fast.",
+"Watch.",
+"The fast one circles wide, the slow one tight.",
+"Yet they finish every lap together.",
+"In one tesla, every proton takes sixty five point six nanoseconds a lap, at any speed."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"One rule explains this, and today you'll use it everywhere: charges, wires, coils, circles, crossed fields, and two Olympiad problems."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 2.",
+"The force on a moving charge."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Here are charges in a field pointing into the screen.",
+"First, a charge at rest.",
+"It feels no magnetic force.",
+"Now a positive charge moving right.",
+"It's pushed up, at right angles to its velocity.",
+"An electron moving the same way.",
+"Its force is reversed: down."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So we define B by this force.",
+"A charge q with velocity v feels q v cross B, of size q v B sine theta.",
+"The unit is the tesla, a newton per amp per metre.",
+"For the direction, curl your right-hand fingers from v to B: your thumb gives the force, reversed for negative charges.",
+"It is always at right angles to v, so it does no work."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 1.",
+"An electron moves due east through a field pointing straight down.",
+"Which way is the force on it?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"South.",
+"East cross down is north, for a positive charge, and the electron reverses it.",
+"North forgets the sign.",
+"Up and west are impossible: the force is perpendicular to both B and v."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 3.",
+"The force on a current."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"A current is many moving charges.",
+"Take a length L of wire, cross section A, with n carriers per cubic metre, each of charge q, drifting at v.",
+"Put it in a field into the screen.",
+"Each carrier is pushed up, and pushes the metal.",
+"So the wire feels a force."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Add them up.",
+"There are n A L carriers, each feeling q v cross B.",
+"Since I equals n A q v, the total is I L cross B, of size B I L sine theta.",
+"Fleming's left-hand rule agrees."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Worked example 1.",
+"A rod, zero point two five metres long, of mass fifteen grams, lies across a horizontal field of zero point four zero tesla, into the page.",
+"What current holds it up, and which way?",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"The magnetic force must point up and balance the weight, so B I L equals m g."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So I equals m g over B L, with the mass in kilograms: one point four seven amps."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"I L cross B must point up.",
+"Fingers right, curl them into the page, thumb up.",
+"So the current flows to the right."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 2.",
+"A semicircle of wire, radius five centimetres, carries three amps across a field of zero point two tesla.",
+"What is the force on it?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Zero point zero six zero newtons.",
+"In a uniform field, a curved wire feels the same force as the straight wire joining its ends, two R.",
+"Pi R forgets that the forces fan out.",
+"Zero is for a closed loop."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 4.",
+"Torque on a coil."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Now a coil, seen end on along its axle.",
+"Current comes out on the left, and goes in on the right.",
+"Out, crossed with B, gives a force up.",
+"In gives a force down.",
+"They cancel, but aren't in line.",
+"They are b sine theta apart: a couple.",
+"It turns until its normal lines up with B."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Each long side feels N B I a, and the short sides give no torque.",
+"Times the separation, b sine theta, that is N B I A sine theta, or m cross B, with m equal to N I A.",
+"A meter's radial field keeps sine theta at one, so deflection is proportional to current."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The trap: taking theta between B and the plane of the coil.",
+"That's wrong.",
+"Theta is measured from the normal, so a plane at twenty five degrees means theta is sixty five."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 3.",
+"A sixty turn coil, three by five centimetres, carries zero point two five amps in zero point two tesla, its plane at twenty five degrees to B.",
+"Find the torque.",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Four point one times ten to the minus three newton metres.",
+"N I A is zero point zero two two five, and the normal is at sixty five degrees.",
+"A falls into the angle trap, C is the maximum, and D forgets the turns."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 5.",
+"Circles in a field."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"A positive charge crosses a field into the screen.",
+"The force is always at right angles to v, and constant in size, so it steers the charge round a circle.",
+"At the bottom it moves right, and the force points up, to the centre: anticlockwise."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The magnetic force is the centripetal force, so r equals m v over q B.",
+"The period, two pi r over v, loses its v: two pi m over q B.",
+"That solves our puzzle!",
+"The angular frequency, q B over m, is the cyclotron frequency."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Worked example 2.",
+"An electron, accelerated from rest through three hundred volts, enters a field of one point five millitesla at right angles.",
+"Find its radius and period.",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"The voltage gives the kinetic energy, a half m v squared equals e V.",
+"So v is one point zero three times ten to the seven metres per second."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The radius is m v over e B, with B in tesla: three point nine centimetres."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The period, two pi m over e B, is two point four times ten to the minus eight seconds, whatever the voltage."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 4.",
+"A proton and a deuteron, same charge, twice the mass, have equal kinetic energies in one field.",
+"Find the deuteron's radius over the proton's.",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Root two.",
+"The radius is momentum over q B, and momentum is root two m K, so r goes as root m.",
+"Two is for equal speeds, one for equal momenta."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 6.",
+"Crossed fields."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Now add plates making E down the page, with B into it.",
+"A positive charge moving right feels q E down.",
+"It also feels q v B up.",
+"At one speed they balance, and it flies straight through the slit.",
+"Faster charges bend up.",
+"Slower ones bend down."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So q E equals q v B, and v equals E over B.",
+"There's no charge or mass in it, so any charge of that speed gets through."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Exam tip: write the balance in words.",
+"The electric force is equal and opposite to the magnetic force, so there is no resultant force.",
+"That sentence earns a mark."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 5.",
+"A velocity selector passes protons straight through.",
+"Electrons at the same speed are fired in.",
+"What happens to them?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"They pass straight through.",
+"Both forces reverse for a negative charge, so they still balance.",
+"B and C reverse only one force, and D forgets the electric field."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"A metal strip carries current to the right, in a field into the page.",
+"Its electrons drift left, and are pushed up.",
+"They pile up on top, leaving the bottom positive.",
+"Their field grows until it balances the magnetic force.",
+"The steady voltage across the strip is the Hall voltage."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"At balance, q E H equals q v B, so V H equals v B w.",
+"The current is n q v w t.",
+"Substitute, and the width cancels: V H equals B I over n q t, with t along B.",
+"Semiconductors, with few carriers, make the best probes."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 7.",
+"Olympiad corner and exam practice."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Now an Olympiad classic.",
+"A positive charge starts from rest, with E up the page and B out of it.",
+"E starts it upwards.",
+"B bends it right, and back down.",
+"It stops, and repeats.",
+"The path is a cycloid, like a point on a rolling wheel."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Why?",
+"In a frame moving at E over B, along E cross B, u cross B cancels E.",
+"So the charge just circles, with radius m E over q B squared.",
+"Carry that circle along at its own speed, and you have a rolling wheel.",
+"It rises to two R, at a top speed of two E over B."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Worked example 3.",
+"A proton at three times ten to the six metres per second enters a strip of field, four centimetres wide and zero point six tesla, at right angles.",
+"Find its deflection, and the slowest speed that crosses.",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"In the strip it moves on a circle of radius m v over e B: five point two two centimetres."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"That's more than the width, so it crosses.",
+"A smaller circle would turn back."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"It enters at right angles, so the centre lies on the entry edge.",
+"The radius, and so the velocity, turns through phi, with sine phi equal to d over r.",
+"So phi is fifty point zero degrees."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"It just crosses when r equals d.",
+"Then v equals e B d over m: two point three zero times ten to the six metres per second."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Exam-style question, 8 marks.",
+"Singly charged ions pass a selector where E is five times ten to the four volts per metre and B one is zero point one tesla.",
+"Then they enter a field B two of zero point four tesla.",
+"Part a, 4 marks.",
+"Explain why only one speed passes undeflected, and calculate it.",
+"Part b, 2 marks.",
+"Find the radius for a lithium six ion, of mass six u, in B two.",
+"Part c, 2 marks.",
+"How far apart do lithium six and lithium seven ions land?",
+"Pause the video and write full answers, as you would in the exam."
+],
+"min": 14,
+"title": false
+},
+{
+"say": [
+"Part a.",
+"One mark for opposite forces, and the method mark for q E equals q v B one.",
+"The answer mark for five times ten to the five metres per second, and one for saying other speeds are deflected."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Part b.",
+"Method: q v B two equals m v squared over r.",
+"Answer: seven point seven eight centimetres."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Part c.",
+"Each lands a diameter from the slit, so the gap is twice the difference in radii: two point five nine centimetres.",
+"Radii alone would halve it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"OK, let's put it all together.",
+"The force q v cross B does no work, and reverses for negative charges.",
+"Wires feel I L cross B, and coils N B I A sine theta.",
+"Circles have radius m v over q B, at a period that ignores speed.",
+"Crossed fields give the selector, the Hall voltage and the cycloid."
+],
+"min": 0,
+"title": false
+}
+]
+}
+]

@@ -1,0 +1,39 @@
+# Records the videos in pilot.json again (.beyond-voice/save.txt then brings them to the branch). The jobs that download and run the voice cannot write to
+# the repository; the last job, which runs none of that code, commits the sound files to this branch.
+name: Beyond voice again
+on:
+  push:
+    branches: [claude/project-thread-nya30t]
+    paths: ['.beyond-voice/pilot.json']
+permissions:
+  contents: read
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: { share: [0, 1] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: .beyond-voice }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Set up the voice
+        run: |
+          git clone -q https://github.com/inclusionAI/Ming-3.0-tts /tmp/ming
+          git -C /tmp/ming checkout -q c88c023ea6ccc08fd1e7a1d289cb6246c21deff1
+          sed -i 's/torch\.bfloat16/torch.float32/g' /tmp/ming/ming_tts.py
+          python -m venv /tmp/v && /tmp/v/bin/pip -q install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          /tmp/v/bin/pip -q install transformers==4.46.3 accelerate==1.3.0 huggingface_hub 'numpy<2.3' soundfile==0.12.1 tqdm loguru x_transformers==2.9.2 diffusers==0.33.0 onnxruntime inflect einops packaging faster-whisper jiwer
+          /tmp/v/bin/huggingface-cli download inclusionAI/Ming-3.0-tts-0.5b --local-dir /tmp/model > /dev/null
+          lscpu | grep -E 'Model name|^CPU\(s\)'
+      - name: Record
+        env: { VOICE: UK_George, QUANT: dit }
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          mkdir -p /tmp/out; set -o pipefail
+          /tmp/v/bin/python .beyond-voice/record.py /tmp/ming /tmp/model .beyond-voice/pilot.json /tmp/out ${{ matrix.share }} ${{ strategy.job-total }} 2>&1 | grep -v 'it/s\|s/it\|| INFO'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'share-${{ matrix.share }}', path: /tmp/out, retention-days: 7 }

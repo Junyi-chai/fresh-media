@@ -1,0 +1,178 @@
+[
+{
+"video": "ps-4-2",
+"text": "How high is that tree? Nobody's going to climb it. You hold up a stick, compare two shadows, and you know. Two triangles with the same shape, and one of them you can measure. That's all we need today.",
+"heard": " How high is that tree? Nobody's going to climb it.  You hold up a stick, compare two shadows, and you know two triangles with the same shape and one of them you can measure.  That's all we need today.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 17.2,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "Two triangles are similar if they've got the same angles. Then all lengths are multiplied by the same number. Here it's two. And the area? It's not twice as big. The small one fits in four times. Lengths by two, area by four.",
+"heard": " Two triangles are similar if they've got the same angles, then all lengths are multiplied by the same number.  Here it's two, and the area it's not twice as big.  The small one fits in four times, length by two, area by four.",
+"off": 0.01,
+"sure": 0.94,
+"rate": 16.8,
+"extra": 0.18,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "ps-4-2",
+"text": "Take a right-angled triangle, and drop the height on the long side. Look at the angles. The two small triangles have the same angles as the big one. So all three have the same shape. And two lovely formulas fall out, without any work.",
+"heard": " Take a right angled triangle and drop the height on the long side.  Look at the angles. The two small triangles have the same angles as the big one  so all three have the same shape and two lovely formulas fall out without any work.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 17.3,
+"extra": 0.39,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "Your turn. The height cuts the long side into four and nine. How long is it? Pause the video and choose your answer.",
+"heard": " Your turn. The height cuts the long side into 4 and 9.  How long is it? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 16.1,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "Six. The square of the height is four times nine. That's the geometric mean of the two pieces. And in case you've seen the lecture on inequalities, it's the very same picture.",
+"heard": " 6. The square of the height is 4 times 9. That's the geometric mean of the two pieces.  And in case you've seen the lecture on inequalities, it's the very same picture.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 16.7,
+"extra": 0.03,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "Here's a trick that looks like nothing. Put a point D on the side B C, and join it to A. The two triangles have the same height. So their areas are in the same ratio as the pieces of the side. Slide D along. You can now turn a question about lengths into a question about areas.",
+"heard": " Here's a trick that looks like nothing.  Put a point D on the side BC and join it to A.  The two triangles have the same height,  so their areas are in the same ratio as the pieces of the side.  Slide D along. You can now turn a question about lengths into a question about areas.",
+"off": 0.0,
+"sure": 0.91,
+"rate": 16.5,
+"extra": 0.34,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "Suppose that line cuts the angle at A in half. Then D is equally far from both sides. So work out the two areas again, this time with those sides as the base. The distance cancels. The side B C is divided in the same ratio as the two other sides.",
+"heard": " Suppose that line cuts the angle at a in half, then d is equally far from both sides.  So work out the two areas again, this time with those sides as the base.  The distance cancels, the side BC is divided in the same ratio as the two other sides.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 15.6,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "Your turn. A B is six, A C is nine, B C is ten, and A D cuts the angle in half. How long is B D? Pause the video and choose your answer.",
+"heard": " Your turn.  AB is 6, AC is 9, BC is 10 and AD cuts the angle in half.  How long is BD?  Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 12.6,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "Four. The ratio is six to nine, so two to three. Two fifths of ten is four. It isn't the middle, unless the two sides are equal.",
+"heard": " 4. The ratio is 6 to 9, so 2 to 3, two-fifths of 10 is 4. It isn't the middle, unless the  two sides are equal.",
+"off": 0.0,
+"sure": 0.91,
+"rate": 15.2,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "Draw a line from each corner to the opposite side. Usually the three make a little triangle. But sometimes they all go through one point. When? Multiply the three ratios as you walk round the triangle. They meet in one point exactly when you get one. That's Ceva's theorem.",
+"heard": " Draw a line from each corner to the opposite side.  Usually, the three make a little triangle,  but sometimes they all go through one point.  When multiply the three ratios as you walk round the triangle,  they meet in one point exactly when you get one.  That's Savers' theorem.",
+"off": 0.02,
+"sure": 0.67,
+"rate": 17.0,
+"extra": 0.16,
+"goes": 1,
+"bad": 0.02
+},
+{
+"video": "ps-4-2",
+"text": "Now watch how much you get for that. The medians cut each side in half, so all the ratios are one. They meet. The bisectors divide the sides like the neighbours, and everything cancels. They meet. The heights do as well. Three theorems, each in one line.",
+"heard": " Now watch how much you get for that.  The medians cut each side in half so all the ratios are 1.  They meet.  The bisectors divide the sides like the neighbors and everything cancels.  They meet. The heights do as well.  Three theorems, each in one line.",
+"off": 0.01,
+"sure": 0.9,
+"rate": 16.3,
+"extra": 0.28,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "ps-4-2",
+"text": "And here's how Archimedes would do it. D cuts B C as one to two, and E is the middle of C A. Hang two weights at B, one at C, and one at A. Then B and C balance at D.",
+"heard": " And here's how Archimedes would do it.  D cuts BC as 1 to 2 and E is the middle of CA.  Hang two weights at B, one at C and one at A, then B and C balance at D.",
+"off": 0.0,
+"sure": 0.9,
+"rate": 14.0,
+"extra": 0.35,
+"goes": 2,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "A and C balance at E. So the whole thing balances at P, where the lines cross. Three at D, against one at A.",
+"heard": " A and C balance at E, so the whole thing balances at P where the lines cross.  Three at D against one at A.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 13.8,
+"extra": 0.15,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "Your turn. A triangle has the sides thirteen, fourteen and fifteen, and its area is eighty-four. What's the radius of the circle inside? Pause the video and choose your answer.",
+"heard": " Your turn. A triangle has the sides 13, 14 and 15 and its area is 84.  What's the radius of the circle inside? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 15.6,
+"extra": 0.43,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-4-2",
+"text": "Four. Join the centre to the corners. You get three triangles, and all of them have the radius as their height. So the area is the radius times half of the way round. Eighty-four over twenty-one.",
+"heard": " 4. Join the center to the corners. You get three triangles and all of them have the radius as their height,  so the area is the radius times half of the way round, 84 over 21.",
+"off": 0.01,
+"sure": 0.96,
+"rate": 16.7,
+"extra": 0.17,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "ps-4-2",
+"text": "So look for equal angles, and write the corners in matching order. Then the ratios write themselves. If that doesn't help, compare areas that share a height. And if you're asked whether three lines meet in one point, walk round the triangle and multiply.",
+"heard": " So look for equal angles and write the corners in matching order, then the ratios write themselves.  If that doesn't help, compare areas that share a height, and if you're asked whether three lines meet in one point, walk round the triangle and multiply.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 17.5,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+}
+]

@@ -1,0 +1,53 @@
+# Records the Beyond videos' narration. Runs only on this branch. The jobs that download and run the voice cannot write to
+# the repository; the last job, which runs none of that code, commits the sound files to this branch.
+name: Beyond voice
+on:
+  push:
+    branches: [claude/project-thread-nya30t]
+    paths: ['.beyond-voice/plan.json']
+permissions:
+  contents: read
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: { share: [0, 1, 2, 3, 4, 5] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: .beyond-voice }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Set up the voice
+        run: |
+          git clone -q https://github.com/inclusionAI/Ming-3.0-tts /tmp/ming
+          git -C /tmp/ming checkout -q c88c023ea6ccc08fd1e7a1d289cb6246c21deff1
+          sed -i 's/torch\.bfloat16/torch.float32/g' /tmp/ming/ming_tts.py
+          python -m venv /tmp/v && /tmp/v/bin/pip -q install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          /tmp/v/bin/pip -q install transformers==4.46.3 accelerate==1.3.0 huggingface_hub 'numpy<2.3' soundfile==0.12.1 tqdm loguru x_transformers==2.9.2 diffusers==0.33.0 onnxruntime inflect einops packaging faster-whisper jiwer
+          /tmp/v/bin/huggingface-cli download inclusionAI/Ming-3.0-tts-0.5b --local-dir /tmp/model > /dev/null
+          lscpu | grep -E 'Model name|^CPU\(s\)'
+      - name: Record
+        env: { VOICE: UK_George, QUANT: dit }
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          mkdir -p /tmp/out; set -o pipefail
+          /tmp/v/bin/python .beyond-voice/record.py /tmp/ming /tmp/model .beyond-voice/plan.json /tmp/out ${{ matrix.share }} ${{ strategy.job-total }} 2>&1 | grep -v 'it/s\|s/it\|| INFO'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'share-${{ matrix.share }}', path: /tmp/out, retention-days: 7 }
+  save:
+    needs: record
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .beyond-voice, filter: 'blob:none' }
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/got, merge-multiple: true }
+      - run: |
+          cp -r /tmp/got/mp3/. .; rm -rf .beyond-voice/made2; mkdir -p .beyond-voice/made2; cp -r /tmp/got/json /tmp/got/report-*.json .beyond-voice/made2/
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse beyond .beyond-voice/made2 && git commit -qm 'Beyond: narration' && git pull -q --rebase && git push origin HEAD:claude/project-thread-nya30t

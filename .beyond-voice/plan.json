@@ -1,0 +1,4351 @@
+[
+{
+"id": "cx-1-1",
+"kind": "video",
+"sig": "07c09b56",
+"json": "beyond/audio/films/cx-1-1.json",
+"mp3": "beyond/audio/films2/cx-1-1.mp3",
+"scenes": [
+{
+"say": [
+"You've been told that the square of i is minus one.",
+"And you thought, fine, but what is it?",
+"Here's the whole answer.",
+"It's a quarter turn.",
+"Do it twice, and you're facing backwards.",
+"That's minus one.",
+"Nothing about it is imaginary."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Ordinary numbers live on a line.",
+"These ones live on a plane.",
+"So each of them's an arrow.",
+"It has a length, and it has an angle.",
+"This one goes three to the right and four up.",
+"So how long is it?",
+"That's just Pythagoras.",
+"Five."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Take a whole shape, and multiply every point of it by the same number.",
+"Look what it does.",
+"It turns, and it grows.",
+"That's all that ever happens.",
+"The angle of the number says how far it turns.",
+"The length says how much it grows.",
+"The shape itself stays what it was."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"One number has the angle fifty degrees, the other seventy.",
+"What's the angle of their product?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"A hundred and twenty.",
+"You turn by fifty, and then by seventy more.",
+"Angles add.",
+"Do you remember those two horrible formulas for the sine and cosine of a sum?",
+"This is where they come from.",
+"You'll never have to learn them again."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Euler wrote this down.",
+"Here's why it's true.",
+"Imagine a point whose speed is always its own position, turned by a quarter.",
+"So it always moves sideways, never in or out.",
+"It has to go in a circle.",
+"After the time pi it's half way round.",
+"And there's minus one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Now something that looks awful.",
+"One plus i, to the power of twenty.",
+"What do you get?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Minus one thousand and twenty-four.",
+"The length is the root of two, so twenty times that is two to the ten.",
+"The angle's forty-five, so twenty times that is nine hundred.",
+"Two turns and a half.",
+"And half a turn means minus."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Take one number that's a bit shorter than one.",
+"And then its powers.",
+"Every step turns by the same angle, and shrinks by the same amount.",
+"So they walk into the middle on a spiral.",
+"You know this shape.",
+"It's in shells, and in the seeds of a sunflower."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Here's one for you.",
+"How many numbers, multiplied by themselves until you've got five of them, give one?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Five.",
+"The length has to be one.",
+"And five times the angle has to be a number of whole turns.",
+"That's nought degrees, but also seventy-two, and so on.",
+"On the line you can see only one of them.",
+"The others were there all the time."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Draw the solutions, and there it is.",
+"A perfect polygon, with one corner at one.",
+"For seven you get seven corners.",
+"And if you add them all up, you get nothing.",
+"Why?",
+"Turn the picture by one corner.",
+"It looks the same.",
+"So the sum mustn't change either.",
+"Only nought does that."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Careful, here's a trap.",
+"The root of minus one, times the root of minus one.",
+"That's the root of plus one, so it's one.",
+"Isn't it?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"No.",
+"That rule for roots only holds for positive numbers.",
+"Every number has two roots, a half turn apart.",
+"And you can't jump from one to the other in the middle of a line.",
+"Remember that.",
+"In the last film of this course, that jump will be the hero."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So these numbers aren't imaginary at all.",
+"They're the numbers for everything that turns.",
+"Alternating current, waves, light, the wheels in a machine.",
+"Next time someone tells you that i doesn't exist, ask them to turn left.",
+"Twice."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-1-2",
+"kind": "video",
+"sig": "703767b6",
+"json": "beyond/audio/films/cx-1-2.json",
+"mp3": "beyond/audio/films2/cx-1-2.mp3",
+"scenes": [
+{
+"say": [
+"You know what a function looks like.",
+"It's a line on a piece of paper.",
+"But if you put in a point of the plane, and a point of the plane comes out, you'd need four dimensions to draw it.",
+"We don't have four dimensions.",
+"We've got something better.",
+"We've got colours."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"It works like this.",
+"Every place gets a colour, and the colour tells you which way the answer points.",
+"Gold is to the right.",
+"Green is up.",
+"Blue's to the left, and violet's down.",
+"And the rings tell you how big it is.",
+"From one ring to the next, it doubles."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now the square.",
+"Look at the middle.",
+"All the colours meet there.",
+"That can only happen at nought, because nought's the only number that has no direction.",
+"And walk round it once.",
+"You see every colour twice.",
+"So it's a double zero.",
+"You can simply count it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Your turn.",
+"Take the cube, minus one.",
+"In how many places will all the colours meet?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"In three.",
+"They're the numbers whose cube is one.",
+"And you've met them.",
+"They're the corners of a triangle.",
+"On the picture, you just see three spots where all the colours run together.",
+"You solve the equation by looking at it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's the picture.",
+"Three points where the colours meet.",
+"But look far outside, at the edge.",
+"There it's as if there was only one point, with every colour three times.",
+"From far away, you don't see the minus one.",
+"You only see the cube."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now we divide.",
+"Where the bottom's nought, the answer runs off to infinity.",
+"All the colours meet there too.",
+"So how can you tell them apart?",
+"By the direction.",
+"Round a zero, they go gold, green, blue.",
+"Round one of these, they go the other way.",
+"It's called a pole."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now for the best part.",
+"Walk round a loop, on the left, and watch what comes out, on the right.",
+"There are two zeros inside.",
+"And the answer goes round nought twice.",
+"That's no accident.",
+"It always counts the zeros inside, minus the poles.",
+"You don't even have to know where they are."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Inside your loop, there are three zeros and one pole.",
+"How many times does the answer go round nought?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Twice.",
+"Three forwards, and one back.",
+"And now you can find out if an equation has a solution in some place without solving it.",
+"Just walk round the fence, and count."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's what that's good for.",
+"Take any polynomial.",
+"Very far out, the highest power's so big that the rest doesn't matter.",
+"So if you walk round a gigantic circle, the answer goes round n times.",
+"So there are n zeros inside.",
+"Gauss needed his whole doctoral thesis for this."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And this is what happens when a function goes crazy.",
+"E to the one over z, near nought.",
+"There are infinitely many colour stripes, and they all run into one point.",
+"However close you go, you find every single number in there.",
+"Again and again, without an end.",
+"Only nought itself is missing."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So you can't draw four dimensions.",
+"But you can paint them.",
+"And then you see things that took people hundreds of years to prove.",
+"In the notes there's a lab where you can put the zeros where you like.",
+"Try to make the ugliest one."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-1-3",
+"kind": "video",
+"sig": "f3a3fe54",
+"json": "beyond/audio/films/cx-1-3.json",
+"mp3": "beyond/audio/films2/cx-1-3.mp3",
+"scenes": [
+{
+"say": [
+"Draw a grid of tiny squares on a rubber sheet, and pull at it.",
+"You get a mess.",
+"But there are special ways of pulling, and with them every tiny square stays a square.",
+"Sailors have used them for four hundred years.",
+"And the first wings were calculated with them."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"At school, the derivative's a slope.",
+"But there's no slope here.",
+"So what is it?",
+"Go very close to one point.",
+"There, the function just multiplies by a number.",
+"And you know what that does.",
+"It turns, and it stretches.",
+"So a tiny square becomes a tiny square.",
+"It's only bigger, and turned."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Take the square.",
+"Its derivative's two z.",
+"So by how much is everything turned near the point i?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"By ninety degrees.",
+"The derivative there is two i.",
+"So it's a quarter turn, and everything gets twice as long.",
+"One number tells you both.",
+"That's the nice thing about them."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Look at the lines.",
+"They're bent now, but where they cross, they still cross at right angles.",
+"Everywhere.",
+"Well, nearly.",
+"Look at the corner, at nought.",
+"There was a right angle, and now it's a straight line.",
+"The derivative's nought there.",
+"So nothing's guaranteed."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Which one of these can't have a derivative anywhere?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"The mirror image.",
+"It looks so harmless.",
+"But if you flip something, left becomes right, and you can never get that by turning.",
+"So it's no good at all.",
+"Being nice in both directions isn't enough here.",
+"They have to fit together."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"This is what fitting together means.",
+"Come from the right, and you get one answer for the derivative.",
+"Come from above, and you get another.",
+"They have to be the same.",
+"That gives two little equations.",
+"They're named after Cauchy and Riemann.",
+"And every electric field and every calm river obeys them too."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now to the sailors.",
+"They steer by compass.",
+"So they want a map where a fixed course is a straight line.",
+"For that, all angles must be right.",
+"Take circles and rays, and put them into the logarithm.",
+"Out comes a square grid.",
+"That's the heart of Mercator's map, and your phone still uses it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So what's the price?",
+"How much too large is a country at sixty degrees north, compared with one on the equator?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Four times.",
+"Every length is doubled, so areas are four times as big.",
+"That's why Greenland looks like Africa.",
+"In truth, Africa's fourteen times larger.",
+"You can have right angles, or right sizes.",
+"On a flat piece of paper, you can't have both."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's my favourite.",
+"Take a circle that runs through the point one, and add one over z.",
+"On one side, the round line gets a sharp edge.",
+"And it's a wing.",
+"The flow of air round a circle's easy, you can calculate it by hand.",
+"So carry it over.",
+"That's how people first calculated lift."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Why's there a sharp edge just there, at the point one?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Because the derivative's nought there.",
+"It's the same as with the square.",
+"Angles double.",
+"So the smooth, straight edge of the circle folds up into a point.",
+"What was a problem a minute ago is now the back edge of the wing."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And that's the big trick.",
+"If a problem lives in an ugly place, don't solve it there.",
+"Carry it to a nice place first, with a map that keeps the angles.",
+"Solve it on a circle.",
+"And then carry the answer home."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-2-1",
+"kind": "video",
+"sig": "7fee8541",
+"json": "beyond/audio/films/cx-2-1.json",
+"mp3": "beyond/audio/films2/cx-2-1.mp3",
+"scenes": [
+{
+"say": [
+"Here's a strange idea.",
+"Go for a walk, end where you started, and add something up all the way.",
+"For most functions you'll meet, the result is nought.",
+"Always.",
+"Whatever loop you take.",
+"There's one single exception.",
+"And that exception's the most useful thing in this course."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Cut the way into tiny steps.",
+"Every step's a little arrow.",
+"Multiply it by the value of the function at that place, so it gets turned and stretched.",
+"And then put all those little arrows one behind the other.",
+"Where you end up, that's the integral.",
+"It's just a walk made out of another walk."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"That was e to the z.",
+"You've walked round once.",
+"Where did the sum end?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Right where it began.",
+"The second path wanders off, and comes home.",
+"And you can try the square, or the sine, or any polynomial.",
+"And any loop you like.",
+"It always comes home.",
+"That's Cauchy's theorem."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now one over z, and a loop round nought.",
+"Look at the arrows on the right.",
+"They all point the same way.",
+"Straight up.",
+"Not one of them goes back.",
+"So at the end you're not home.",
+"You're at two pi i.",
+"That's the length of the circle, standing upright."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And one over z squared?",
+"Nought.",
+"One over z cubed?",
+"Nought.",
+"In all of them, the arrows turn as you walk, and they cancel.",
+"Only for one over z, two things turn against each other, exactly equally fast.",
+"The step turns left, the function turns right.",
+"So the arrow stands still."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Now move the loop, so that nought isn't inside any more.",
+"What do you get?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Nought.",
+"It's not about the function alone.",
+"It's about what's inside your loop.",
+"And you never walk there.",
+"You walk round it, and you can still tell if there's something in it.",
+"Like walking round a house at night, and knowing if somebody's in."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"You see?",
+"It wanders off, and it comes home.",
+"And you can pull the loop about like a rubber band.",
+"Make it bigger, make it a square, it doesn't matter.",
+"The result never changes.",
+"As long as you don't pull it over the red point."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So what's the integral of one over z round a square, with nought inside it?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Two pi i, at once.",
+"Pull the square in until it's a circle.",
+"There's nothing in between that could stop you.",
+"You could also do the four sides one by one, with logarithms.",
+"It takes a page.",
+"And then it's two pi i."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now hold on to something.",
+"This formula says, if you know the function on the edge of a disc, then you know it inside.",
+"Everywhere.",
+"As if you knew the temperature round the walls of a room, and could tell it at every single point.",
+"You can't change such a function in one place only.",
+"It's stiff."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So where can one of these functions be largest on a disc?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"On the edge.",
+"The value in the middle's the average of the values round it.",
+"And an average's never more than the biggest one.",
+"So there's no peak inside.",
+"Never.",
+"Think of a drum skin.",
+"Pull at the rim as you like, it won't make a hill in the middle."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"One theorem says that nothing happens.",
+"And out of it comes nearly everything else.",
+"That's the way with these functions.",
+"They're so stiff that a little knowledge goes a very long way.",
+"Next time we'll make money with the exception."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-2-2",
+"kind": "video",
+"sig": "6c01071f",
+"json": "beyond/audio/films/cx-2-2.json",
+"mp3": "beyond/audio/films2/cx-2-2.mp3",
+"scenes": [
+{
+"say": [
+"There are integrals that nobody can do with the tricks from school.",
+"Cosine x, over one plus x squared, for instance.",
+"From minus infinity to infinity.",
+"The answer's pi over e.",
+"Both of them, in one fraction.",
+"And you get it in three lines, if you leave the line."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Near a bad point, you can write a function as a sum of powers.",
+"Some of them negative.",
+"Now walk round.",
+"All the powers give nought.",
+"All but one.",
+"One over z gives two pi i.",
+"So from the whole long sum, one single number's left over.",
+"It's called the residue.",
+"That's Latin for what's left."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So what's the residue here?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Three.",
+"The seven's bigger, and it belongs to something much worse.",
+"It doesn't matter.",
+"Walk once round it, and it cancels.",
+"Only the three survives."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"If there are more bad points inside your loop, just add up their residues.",
+"That's the whole theorem.",
+"Here are two of them, with a half each.",
+"The loop goes round one of them only.",
+"So you get two pi i times a half.",
+"That's pi i.",
+"Go round both, and it's twice as much."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"How do you get a residue?",
+"If the bottom has a simple zero, it's easy.",
+"Take the top, and divide it by the derivative of the bottom.",
+"One over z squared plus one, at the point i?",
+"The derivative's two z.",
+"So it's one over two i.",
+"You can do that in your head."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Try this one.",
+"Z over z squared minus nine, at the point three.",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"A half.",
+"The top's z, the derivative of the bottom's two z.",
+"So it's a half, and you don't even need the three.",
+"Now let's use it for something real."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"We want one over one plus x squared, added up all along the line.",
+"So walk along it.",
+"And then, don't stop.",
+"Go back in a big half circle, above everything.",
+"Out there, the function's so small that it hardly adds a thing.",
+"Make the arc bigger, and it adds nothing.",
+"So the whole loop's just the line.",
+"And the loop, we can do."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Inside, there's only one bad point, at i.",
+"Its residue's one over two i.",
+"So what's the area?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"It's pi.",
+"Two pi i, over two i.",
+"The i's cancel, and a real number's left.",
+"It has to be, it's an area.",
+"You could've done this one with the arc tangent.",
+"But not the next one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now put a wave on top.",
+"Don't take the cosine, take e to the i z.",
+"High up in the plane it's tiny, so the big arc still gives nothing.",
+"The bad point's the same.",
+"Only now, there's e to the i times i upstairs.",
+"That's e to the minus one.",
+"So it's pi over e.",
+"Done."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Why couldn't we just leave the cosine there?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Because high up in the plane, the cosine's gigantic.",
+"We think of it as something between minus one and one.",
+"That's only true on the line.",
+"So the big arc wouldn't go away.",
+"That's the mistake that everybody makes once."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"There's a proverb by the mathematician Hadamard.",
+"The shortest way between two truths about real numbers goes through the complex ones.",
+"That's what you've just done.",
+"You've left the line, walked round a point that isn't on it, and come back with an area."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-2-3",
+"kind": "video",
+"sig": "f945cba1",
+"json": "beyond/audio/films/cx-2-3.json",
+"mp3": "beyond/audio/films2/cx-2-3.mp3",
+"scenes": [
+{
+"say": [
+"How many infinities are there?",
+"On the number line, there seem to be two.",
+"One on the left, one on the right.",
+"But in the plane, there's just one.",
+"And I can show you exactly where it is.",
+"You could put a drawing pin in it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Put a glass ball on the table, and a lamp on top of it.",
+"Now each point on the glass throws a shadow on the table.",
+"And each point of the table is the shadow of something.",
+"Only the very top has none.",
+"Its shadow would be infinitely far away.",
+"So that's it.",
+"That's infinity."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Draw a circle on the glass that runs right through the lamp.",
+"What does its shadow look like?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"A straight line.",
+"All the rays lie in one flat plane, and that cuts the table in a line.",
+"All other circles have circles as shadows.",
+"So a straight line's nothing but a circle that runs through infinity.",
+"From now on, we don't tell them apart."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And now, turn the ball.",
+"Watch the shadow.",
+"The point that was at the top comes down, and another one goes up.",
+"The red circle opens up, gets huge, and for one moment it's a straight line.",
+"All the angles stay right, all the time.",
+"The whole plane has been turned inside out."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And that movement has a simple formula.",
+"A line over a line.",
+"It's called a Möbius map, after the man with the twisted strip.",
+"And here, you may divide by nought.",
+"If the bottom's nought, the answer's infinity.",
+"That's allowed now, because infinity's a perfectly normal place on the ball."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Here's one.",
+"Three z plus one, over z minus two.",
+"Where does infinity go?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"To three.",
+"If z's huge, the plus one and the minus two don't matter.",
+"And what goes to infinity?",
+"The two.",
+"So infinity comes down, the two goes up, and everybody else moves along."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's the simplest interesting one.",
+"One over z.",
+"All those straight lines get bent into circles.",
+"And every one of those circles runs through nought.",
+"Why?",
+"Because every line ran through infinity.",
+"And infinity has gone to nought.",
+"Once you know that, there's nothing left to calculate."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"If you do two of these maps, one after the other, you get another one.",
+"How do you find it quickly?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Write the four numbers in a square, and multiply the matrices.",
+"It's exactly the same rule.",
+"So every one of these maps is a matrix in disguise.",
+"If you know linear algebra, you know nearly everything about them already."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And how free are you?",
+"You can choose three points, and say where they should go.",
+"Anywhere you like.",
+"And then there's exactly one map that does it, and everything else is fixed.",
+"So if you want to know where a circle goes, just follow three of its points."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"This is the famous one.",
+"Z minus i, over z plus i.",
+"Take a point on the real line.",
+"It's just as far from i as from minus i.",
+"So the fraction's length is one, and the whole line becomes a circle.",
+"Everything above it lands inside.",
+"Half of an endless plane, on one plate."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"There are pictures by Escher, full of angels and devils that get smaller and smaller towards the edge.",
+"For them, they're all the same size.",
+"They live in this plate, and they move with these maps.",
+"And the edge that you can touch with your finger is infinitely far away for them."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-3-1",
+"kind": "video",
+"sig": "52eb9f11",
+"json": "beyond/audio/films/cx-3-1.json",
+"mp3": "beyond/audio/films2/cx-3-1.mp3",
+"scenes": [
+{
+"say": [
+"Close your eyes for a second.",
+"I've got a cardboard triangle here.",
+"I pick it up, I do something with it, and I put it back into its outline.",
+"Now look.",
+"You can't tell what I did.",
+"So here's my question.",
+"How many different things could I've done?"
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"I can turn it by a third.",
+"Or by two thirds.",
+"And I can flip it over, in three ways, each time one corner stays.",
+"That's five.",
+"And the sixth?",
+"Doing nothing.",
+"It counts too, and it's even the most important one.",
+"There can't be more.",
+"The first corner has three places to go, the next one two, and then it's fixed."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"First turn, then flip.",
+"Or first flip, then turn.",
+"Does it matter?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"It matters.",
+"In one case the corner at the top ends up on the right, in the other on the left.",
+"With numbers, three times five is five times three.",
+"Here it isn't.",
+"And that's no accident.",
+"The world's full of things where the order counts.",
+"Try it with socks and shoes."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"One move after another gives another move.",
+"So let's make a table of it, like in primary school.",
+"Six moves across, six moves down.",
+"And look at it closely.",
+"In each row, each move stands exactly once.",
+"In each column too.",
+"It's a sudoku, and nobody had to try."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"If you've got a set like that, it's called a group.",
+"Two things give a third.",
+"Brackets don't matter.",
+"There's one that does nothing.",
+"And everything can be undone.",
+"That's all.",
+"It's one of the shortest lists in mathematics.",
+"And people have been busy with it for two hundred years."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So which one of these is a group?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"The whole numbers with adding.",
+"Nought does nothing, and minus five undoes plus five.",
+"If you multiply, you can't undo the five, a fifth isn't a whole number.",
+"And with positive numbers only, you can add, but you never get back."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"A square has eight of them.",
+"Four turns, four flips.",
+"And there's one little rule that lets you calculate everything.",
+"A flip turns turns around.",
+"If you look at a clock in a mirror, it runs backwards.",
+"That's it.",
+"With this rule, you don't need the cardboard any more."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Flip it over one axis, and then over a different one.",
+"What do you get in the end?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"A turn.",
+"After two flips the right side's up again.",
+"So it can't be a flip.",
+"And you'll find that it's turned by twice the angle between the two axes.",
+"Hairdressers know that.",
+"With two mirrors, you see yourself the way that others do."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Take a rectangle that's not a square.",
+"Doing nothing, two flips, and a half turn.",
+"Here's its table.",
+"Look at the diagonal.",
+"Everything done twice is nothing.",
+"The four turns of a square are four things as well.",
+"But there, a quarter turn done twice isn't nothing.",
+"So they're really different, not just in name."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"In nineteen eighteen, Emmy Noether found something breathtaking.",
+"The laws of nature are the same today and tomorrow.",
+"That's a symmetry, in time.",
+"And because of it, energy's never lost.",
+"They're the same here and over there.",
+"And that's why momentum's kept.",
+"Every symmetry gives you a law."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So symmetry isn't a property that something has.",
+"It's something you can do.",
+"And what you can do, you can calculate with.",
+"Rubik's cube, crystals, elementary particles, they're all tables like this one.",
+"Some of them are just a bit bigger."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-3-2",
+"kind": "video",
+"sig": "373fbeeb",
+"json": "beyond/audio/films/cx-3-2.json",
+"mp3": "beyond/audio/films2/cx-3-2.mp3",
+"scenes": [
+{
+"say": [
+"Every time you pay with your phone, two gigantic numbers get multiplied, and nobody in the world can pull them apart again.",
+"Why does that work?",
+"It goes back to an idea that fits on a napkin.",
+"If you cut something into equal parts, the size of a part has to divide the whole."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Take a clock with six hours.",
+"Start at nought, and go in steps of three.",
+"Nought, three, and you're back.",
+"So nought and three are a little group of their own, inside the big one.",
+"It's called a subgroup.",
+"Now I'll sort the whole table by it.",
+"And look, it falls into blocks."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Take the subgroup, and shift it.",
+"You get a copy with the same size.",
+"Shift it differently, and you get another one.",
+"And two copies either are the same, or they don't touch at all.",
+"So the whole group's cut into equal slices.",
+"So the size of a slice divides the whole.",
+"That's Lagrange's theorem."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"A group with twenty elements.",
+"Could there be a subgroup with eight in it?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"No, never.",
+"Eight doesn't divide twenty.",
+"You don't know anything else about this group.",
+"Not what it's made of, not what it does.",
+"And still you know this.",
+"I like that a lot."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"And now a group with seven elements.",
+"What do you know about that one?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"It's a clock with seven hours.",
+"Take any element that isn't the neutral one, and repeat it.",
+"The number of steps till you're back has to divide seven.",
+"So it's seven.",
+"So that one element runs through the whole group.",
+"There's no other way to be a group with seven elements."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now multiply, but only keep the remainder when you divide by seven.",
+"Three times five is fifteen, so that's one.",
+"The numbers from one to six are a group like that.",
+"Six elements.",
+"So whatever number you take, after six steps you're back at one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"That's Fermat's little theorem.",
+"And it does magic.",
+"What's the remainder of three to the thousand, divided by seven?",
+"Every six steps you're back at one.",
+"So throw them away.",
+"A thousand's a hundred and sixty-six times six, and four left over.",
+"So it's just three to the four."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Now you.",
+"Two to the hundred, divided by eleven.",
+"What's the remainder?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"One.",
+"Eleven's prime, so after ten steps you're back at one.",
+"And a hundred's just ten times ten.",
+"Two to the hundred has thirty-one digits.",
+"You haven't seen a single one of them."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And here's the lock.",
+"Your message is a number.",
+"Raise it to a power, and keep the remainder.",
+"Everyone may know how.",
+"To open it, raise it to another power.",
+"Together, they take you round the circle, and one step more.",
+"So the message comes back.",
+"But the second power, only you know."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Everybody may see n, the product of two primes.",
+"So what does a thief have to find?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"The two primes.",
+"Only with them can you tell how long the circle is.",
+"Fifteen's three times five, fine.",
+"But if n has six hundred digits, all the computers in the world couldn't do it before the Sun burns out.",
+"At least, nobody has found a way so far."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Fermat found this in the seventeenth century, just for fun.",
+"For three hundred years it was the most useless thing you could think of.",
+"And now it guards all the money in the world.",
+"So if somebody asks you what this is good for, say, ask me again in three hundred years."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-3-3",
+"kind": "video",
+"sig": "283c6007",
+"json": "beyond/audio/films/cx-3-3.json",
+"mp3": "beyond/audio/films2/cx-3-3.mp3",
+"scenes": [
+{
+"say": [
+"Fifteen tiles and one empty place.",
+"Everything's in order.",
+"Only the last two are the wrong way round.",
+"A thousand dollars for the one who puts them right.",
+"People sat over this at night, they missed their trains.",
+"And the man with the money slept very well."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Let's look at shuffling first.",
+"Five things, in a new order.",
+"Draw a string from each old place to the new one.",
+"Some of the strings cross.",
+"Count them.",
+"Here it's five.",
+"Now pull the strings about as you like.",
+"A crossing can vanish, but only together with another one.",
+"Always in twos."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Now swap two neighbours.",
+"What happens to the number of crossings?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"By exactly one, up or down.",
+"Only one pair has changed its order.",
+"All the other pairs are as they were.",
+"So even becomes odd, and odd becomes even.",
+"And if they stand further apart?",
+"Then it's an odd number of such little swaps.",
+"So the same thing happens."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So each order of things is either even or odd.",
+"As if it had a colour, black or white.",
+"And every swap, any swap, changes the colour.",
+"You can't make the same order once with four swaps, and once with five.",
+"Remember that.",
+"That's what beats the puzzle."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"You mix up a pack of cards with seven swaps.",
+"Can your friend sort it with exactly four?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Never.",
+"Seven's odd.",
+"To get home, they need an odd number too.",
+"They could do it with five, maybe, or with seven.",
+"But not with four, and not with six.",
+"However clever they are.",
+"You don't have to try."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Look what a move really is.",
+"A tile slides into the empty place.",
+"So the tile and the hole swap.",
+"That's one swap.",
+"So every move changes the colour.",
+"And it also takes the hole one step on, from a black square to a white one, or back, like on a chessboard."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"At the end, the hole should be back in its corner.",
+"So it went up as often as down, and left as often as right.",
+"An even number of moves.",
+"So an even number of swaps.",
+"But fourteen and fifteen the wrong way round, that's one swap.",
+"That's odd.",
+"So it can't be done.",
+"Not in a million years."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So you take two tiles out, and put them back the wrong way round.",
+"What have you done to the puzzle?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"You've ruined it for ever.",
+"There are two worlds, with ten trillion positions each.",
+"And no move leads from one to the other.",
+"It's a mean little present for somebody you don't like.",
+"It works with Rubik's cube too.",
+"Turn one corner by hand."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"One goes to two, two to three, three to four, and four to one.",
+"Even or odd?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Odd.",
+"That's a trap that everyone walks into.",
+"Four things in a ring need three swaps.",
+"So a ring with an even number of things is odd.",
+"And one with three things is even.",
+"Remember the ring of three.",
+"It'll break the quintic later on."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And nature knows this too.",
+"Swap two electrons, and the wave gets a minus sign.",
+"As if it were counting swaps.",
+"Now put two of them in the same state.",
+"Swapping changes nothing.",
+"So the wave equals minus itself.",
+"So it's nought.",
+"It can't happen.",
+"That's why matter takes up room."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And that's how you prove that something's impossible.",
+"You don't try everything.",
+"You find one thing that no move can ever change.",
+"Then you compare the start with the goal.",
+"If it isn't the same, you can put your money on the table, and sleep well."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-4-1",
+"kind": "video",
+"sig": "c666fbb5",
+"json": "beyond/audio/films/cx-4-1.json",
+"mp3": "beyond/audio/films2/cx-4-1.mp3",
+"scenes": [
+{
+"say": [
+"You've got blue beads and gold beads, and you're making bracelets with four of them.",
+"How many different ones are there?",
+"Sixteen, you say.",
+"Two colours, four places.",
+"But then you turn one round your wrist, and it looks just like another.",
+"So how many are there really?"
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here they are.",
+"Six.",
+"The little numbers tell you how many of the sixteen have fallen together.",
+"Four and four and four.",
+"But then there's a two.",
+"And all in one colour, that's just a one.",
+"Add them up, and you've got your sixteen back."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"There are four ways to turn it.",
+"So why isn't it just sixteen divided by four?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Because some of them have a symmetry of their own.",
+"All gold stays all gold, however you turn it.",
+"So it doesn't stand for four patterns, only for one.",
+"If you divide by four, you've short-changed the pretty ones."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And here's the way out.",
+"Take every move, one after the other.",
+"Ask, how many patterns does it leave as they are?",
+"And then take the average.",
+"That's it.",
+"That average is the number of different bracelets.",
+"It's called Burnside's lemma.",
+"And it sounds much too simple to be true."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Let's try it.",
+"Take a quarter turn.",
+"How many of the sixteen patterns look just the same after it?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Two.",
+"Every bead goes to its neighbour's place.",
+"So if nothing's to change, all of them must have the same colour.",
+"All blue, or all gold.",
+"What about half a turn?",
+"Then only opposite beads must agree.",
+"That's four patterns."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now put it together.",
+"Doing nothing leaves all sixteen as they are.",
+"Don't forget that one.",
+"A quarter turn, two.",
+"Half a turn, four.",
+"Three quarters, two again.",
+"That's twenty-four in all.",
+"Divided by four moves, that's six.",
+"And that's just what we saw."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Think of it like this.",
+"A pattern with many symmetries has few different positions.",
+"A pattern with none has many.",
+"Multiply the two, and it's always the same number.",
+"So the pretty ones come up more often in the average.",
+"And exactly as much more as they'd been short-changed before."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now six beads.",
+"And I may take the bracelet off, and turn it over.",
+"That's twelve moves.",
+"Then there are thirteen.",
+"Without turning it over, there'd be fourteen.",
+"So there's exactly one pair of bracelets that are each other's mirror images.",
+"Can you find them?",
+"They're in the notes."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Now a cube.",
+"Each face is red or white, and you may turn it as you like.",
+"How many different cubes are there?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Ten.",
+"A cube has twenty-four turns, of five kinds.",
+"For each kind, count how many groups of faces move together.",
+"Two to that power is what stays.",
+"Add it all up, that's two hundred and forty.",
+"Divide by twenty-four.",
+"You can also find them by hand, and it's fun."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Is it good for anything but beads?",
+"There are twelve notes in an octave.",
+"That's a ring with twelve beads.",
+"Play it, or don't.",
+"If you count chords as the same when they're only shifted, you get three hundred and fifty-two.",
+"Every chord that's ever been played is one of those.",
+"And chemists count molecules like that."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So if you want to know how many things are really different, don't look at the things.",
+"Look at the moves.",
+"Ask each one what it leaves alone.",
+"The average gives you the answer.",
+"Of all the formulas in this course, this is the one I'd take to a desert island."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-4-2",
+"kind": "video",
+"sig": "b377a26d",
+"json": "beyond/audio/films/cx-4-2.json",
+"mp3": "beyond/audio/films2/cx-4-2.mp3",
+"scenes": [
+{
+"say": [
+"Tiles in a bathroom.",
+"Bricks in a wall.",
+"The Alhambra in Spain.",
+"Your grandmother's curtains.",
+"There must be millions of patterns.",
+"But if you only ask how they repeat, there are seventeen.",
+"Nobody'll ever find another one.",
+"It's proved."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"What can you do to a sheet of paper without stretching it?",
+"You can shift it.",
+"You can turn it.",
+"You can flip it in a mirror.",
+"And then there's a fourth one that everybody forgets.",
+"Look at your footprints in the snow.",
+"Left, right, left, right.",
+"Each one's the mirror image of the last, one step on.",
+"That's a glide."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Two mirrors stand at an angle of sixty degrees.",
+"You're reflected in one, and then in the other.",
+"What happens to you?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"You're turned by a hundred and twenty degrees.",
+"Twice the angle between them.",
+"And if you go on like that, you get a pretty flower with six petals.",
+"That's all there is in a kaleidoscope.",
+"Two mirrors and some rubbish."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now look for the points that you can turn the pattern about.",
+"Half turns, you find everywhere.",
+"Thirds, in the honeycomb.",
+"Quarters, on squared paper.",
+"And sixths.",
+"But never fifths.",
+"No wallpaper in the world lets you turn it by a fifth.",
+"Isn't that odd?",
+"What's wrong with five?"
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's the reason, in three lines.",
+"Measure in steps of the pattern.",
+"Then a turn's a little table of whole numbers.",
+"Add up its diagonal, and you get a whole number too.",
+"But for a turn, that sum's twice the cosine of the angle.",
+"And for a fifth of a turn, that's nought point six one eight.",
+"Not whole.",
+"So, no."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So which of these turns passes the test?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Sixty degrees.",
+"Twice its cosine's exactly one.",
+"Forty-five doesn't work, so there's no pattern with eighths either.",
+"Only five angles in the whole world pass this test.",
+"And from these few, you can build only seventeen patterns."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"If you see a pattern, ask three questions.",
+"What's the biggest turn?",
+"Are there mirrors?",
+"And are there glides that don't lie on a mirror?",
+"That's enough.",
+"It's like finding out the name of a flower.",
+"Look at these four.",
+"They're all made of the same little figure.",
+"Only the rules are different."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Go outside, and look at a brick wall.",
+"What's the biggest turn that it allows?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Half a turn.",
+"After a quarter turn, all the bricks would stand on end.",
+"It has mirrors as well, upright ones and level ones.",
+"And in between, there are points where you can turn, but no mirror runs through them.",
+"So it's called cmm.",
+"Now you can greet it by its name."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"John Conway found a proof that a child can play with.",
+"Every symmetry has a price.",
+"A turn by a sixth costs five sixths.",
+"By a third, two thirds.",
+"By a half, one half.",
+"A mirror costs one.",
+"And every pattern costs exactly two euros.",
+"Not a cent more.",
+"So how many ways are there to spend two euros?",
+"Seventeen."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"In nineteen eighty-two, Dan Shechtman saw a crystal with a fivefold pattern.",
+"Impossible, said everyone.",
+"He was asked to leave his group.",
+"But the theorem only speaks about patterns that repeat.",
+"His never did.",
+"It was ordered, and it never came back to itself.",
+"In twenty eleven, he got the Nobel prize for it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"From now on, you'll see them everywhere.",
+"On floors, on fences, on the bus.",
+"Ask for the biggest turn, look for the mirrors, and you'll know its name.",
+"There's a lab in the notes where you can paint your own.",
+"Just don't try it with five."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "cx-4-3",
+"kind": "video",
+"sig": "09a2a80c",
+"json": "beyond/audio/films/cx-4-3.json",
+"mp3": "beyond/audio/films2/cx-4-3.mp3",
+"scenes": [
+{
+"say": [
+"For quadratic equations, there's a formula.",
+"You had to learn it.",
+"For degree three, there's one too.",
+"It's long.",
+"For degree four, it fills a page.",
+"And for degree five?",
+"There isn't one.",
+"Not, nobody's found it.",
+"There can't be one.",
+"And you're about to see why."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Take z squared equals c.",
+"Two solutions.",
+"Now let c go for a walk.",
+"Slowly, once round nought, and back to where it was.",
+"Watch the solutions on the right.",
+"They move along.",
+"Now c's back home.",
+"The equation's exactly the same as before.",
+"But the two solutions have changed places."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So could there be a formula for the two solutions that doesn't have a root sign in it?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"No.",
+"With plus and minus and times and divided by, the same c always gives you the same number.",
+"When c comes home, the formula comes home.",
+"But the solutions don't.",
+"So no such formula can follow them.",
+"We've just proved that you need roots.",
+"By going for a walk."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"And a cube root?",
+"If c goes once round nought, how far does the cube root go?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"A third of the way.",
+"A root divides the angle.",
+"That's why roots can swap things.",
+"So roots are good at this game.",
+"If we want to beat a formula with roots in it, we need a sneakier walk."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here it is.",
+"Take two walks.",
+"Do the first, then the second.",
+"Then the first one backwards, and the second one backwards.",
+"What does any root do?",
+"It turns by something, then by something else, then back, and back.",
+"So it's home again.",
+"Always.",
+"With this walk, no simple root notices anything."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now degree five.",
+"Do the sneaky walk.",
+"Two walks, and then both of them backwards.",
+"Watch the solutions.",
+"Two swap.",
+"Then another two.",
+"And then back, but the order's got mixed up.",
+"And at the end, c's at home, every simple root's at home.",
+"But three of the solutions aren't.",
+"They've moved on, in a ring."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"For turns about a point, the order doesn't matter.",
+"For swapping things, it does.",
+"So what does that mean?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"A formula with simple roots can't keep up.",
+"It's at home, and they aren't.",
+"That's true for degree three as well.",
+"And that's why the formula there has roots inside of roots.",
+"It needs a second layer.",
+"So let's be even sneakier."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Make a sneaky walk out of sneaky walks.",
+"That fools two layers of roots.",
+"Out of those, another one.",
+"That fools three.",
+"But for two, three or four solutions, this runs dry after a while.",
+"At some point nothing moves any more.",
+"That's when the formula wins.",
+"And the depth tells you how many layers it needs."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now five.",
+"Take a ring of three.",
+"And another ring of three, that shares just one with the first.",
+"For that, you need five things.",
+"Do the sneaky trick with them.",
+"And what do you get?",
+"A ring of three.",
+"The same kind of thing again.",
+"So you can go on, and on.",
+"It never runs dry."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Somebody comes along with a formula for degree five.",
+"It has seven layers of roots inside of roots.",
+"What do you say?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"You go for a walk that's seven layers deep.",
+"Everything in their formula comes home.",
+"The solutions don't.",
+"So it's wrong.",
+"You don't even have to read it.",
+"And if they come back with a hundred layers, you go a hundred layers deep."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The solutions are there, all five of them.",
+"You can calculate them as exactly as you like.",
+"Only, you can't write them down with roots.",
+"Abel proved it when he was twenty-one.",
+"Galois found out the reason behind it, and died in a duel at twenty.",
+"And you've just understood it.",
+"Not bad for one film."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-1-1",
+"kind": "video",
+"sig": "090f0d4d",
+"json": "beyond/audio/films/rq-1-1.json",
+"mp3": "beyond/audio/films2/rq-1-1.mp3",
+"scenes": [
+{
+"say": [
+"Run towards a wave on the sea, and it comes at you faster.",
+"Run towards a beam of light, and it doesn't.",
+"It always has the same speed.",
+"For everybody.",
+"People tested that again and again, because it sounds impossible.",
+"Let's believe it, and see what breaks."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Take two mirrors, and let a flash run up and down between them.",
+"Every round trip is a tick.",
+"On the left it's standing still.",
+"On the right the same clock flies past you.",
+"Now look at the path of its light.",
+"It's slanted.",
+"So it's longer."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"It's only Pythagoras.",
+"The slanted way is the long side of a triangle.",
+"The clock's own motion is one short side, and the distance of the mirrors is the other.",
+"Solve it, and you get this factor.",
+"We call it gamma.",
+"It tells you how much a moving clock lags behind."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Somebody passes you at six tenths of the speed of light.",
+"Their clock moves on by four seconds.",
+"How much does yours?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Five seconds.",
+"Gamma's one and a quarter.",
+"And it's not only clocks.",
+"Their heart beats more slowly too, and they think more slowly.",
+"So on board, nobody notices anything."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's gamma for every speed.",
+"For a long time it's practically one.",
+"Even for a rocket, you'd hardly find the difference.",
+"Only near the speed of light does it shoot up.",
+"And it never stops.",
+"That's also why you can't get there."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Muons are made high up in the air.",
+"They live so briefly that they should fall apart after a few hundred metres.",
+"Still, they rain down on us.",
+"Why?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Their clock runs ten times slower for us.",
+"So they live ten times longer, and they make it.",
+"A few of them are going through your hand right now.",
+"You're looking at relativity, for free."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Let's put space across, and time up.",
+"Then light always runs at forty-five degrees.",
+"The spot where you are, right now, is a dot.",
+"Everything you can still change lies in the upper cone.",
+"Everything that could've changed you lies in the lower one.",
+"And the rest?",
+"It's simply elsewhere."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now it gets strange.",
+"Two lamps flash at the same moment, one on your left, one on your right.",
+"A friend rides past to the right.",
+"Watch what her picture looks like.",
+"The right one comes first!",
+"She's not wrong.",
+"She's just as careful as you are."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"If order depends on who's looking, could somebody see the glass break before it falls?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"No.",
+"If one thing can be the cause of another, light can get from the first to the second.",
+"And then everybody agrees which came first.",
+"Only things that can't touch each other may change places.",
+"So the world stays sane.",
+"Just."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"A ten metre ladder flies through a six metre barn, with gamma two.",
+"For the farmer, does it fit inside?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"For the farmer, yes.",
+"The ladder's only five metres long, and he can shut both doors at once.",
+"But for the runner, the barn's only three metres!",
+"How's that possible?",
+"She says he didn't shut them at the same time.",
+"It's always the word now."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So one sentence about light, and time falls apart.",
+"Not into chaos, though.",
+"There are clear rules for how your picture turns into mine.",
+"If something looks like a contradiction, look for the words at the same time.",
+"That's nearly always where it hides."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-1-2",
+"kind": "video",
+"sig": "d3a4149f",
+"json": "beyond/audio/films/rq-1-2.json",
+"mp3": "beyond/audio/films2/rq-1-2.mp3",
+"scenes": [
+{
+"say": [
+"Two twins say goodbye.",
+"One stays at home.",
+"The other flies to a star, turns round, and comes back.",
+"They hug.",
+"And one of them has grey hair, and the other hasn't.",
+"It's not a story.",
+"It's been done, with clocks in aeroplanes.",
+"How does it work?"
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"You know what it means to turn a picture.",
+"Every point gets new coordinates.",
+"But the distances stay.",
+"Now, going faster is a turn as well.",
+"In space and time together.",
+"Only that the axes don't turn like a cross.",
+"They close like scissors, round the line of light."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Something happens three light-seconds away, after five seconds.",
+"Somebody flies with six tenths of the speed of light.",
+"Where does it happen for them?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Right beside them.",
+"They flew there, after all.",
+"And on their clock it's four seconds, not five.",
+"Keep these numbers in mind.",
+"Three, four, five.",
+"You've seen them before."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Five squared minus three squared.",
+"That's sixteen.",
+"And four squared minus nothing, that's sixteen too.",
+"It always works.",
+"It's like Pythagoras, but with a minus.",
+"And the root of it is the time on the clock that was there.",
+"On that, everybody agrees."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Let three clocks start together, at different speeds.",
+"Every dot's a tick.",
+"Look, the first ticks don't lie on a straight line.",
+"They lie on a curve.",
+"And so do the second ones.",
+"In ordinary space that'd be a circle.",
+"Here it's a hyperbola."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Back to the twins.",
+"The star's three light-years away, and the ship does six tenths of the speed of light.",
+"At home it takes ten years.",
+"Count the golden dots.",
+"And on board?",
+"Four years out, and four years back.",
+"Count the blue ones.",
+"Eight."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"The traveller says, for me, you were moving.",
+"So you should be younger.",
+"What's wrong with that?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Only one of them turned round.",
+"You can feel that.",
+"Everything flies off the table.",
+"So the two weren't in the same situation at all.",
+"One had a straight path through spacetime.",
+"The other one had a corner."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"On a map, the straight way's the shortest.",
+"In spacetime it's the other way round, because of that minus.",
+"The straight way takes the longest on your own clock.",
+"If you want to stay young, make detours.",
+"Fast ones.",
+"And remember this rule.",
+"In two lectures, it'll make an apple fall."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"A ship flies with six tenths of the speed of light, and fires something forwards, again with six tenths.",
+"How fast is that for you?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Not one point two.",
+"You have to divide by one plus the product.",
+"That gives nought point eight eight.",
+"And if you put in light itself, you get light again.",
+"You can add as often as you like.",
+"You never get past it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So space and time aren't two things.",
+"They're two sides of one, and your speed decides how you cut it.",
+"What's left for everybody is one number, with a minus in it.",
+"And your age?",
+"That's just the length of your way through spacetime."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-1-3",
+"kind": "video",
+"sig": "a2c97880",
+"json": "beyond/audio/films/rq-1-3.json",
+"mp3": "beyond/audio/films2/rq-1-3.mp3",
+"scenes": [
+{
+"say": [
+"You've seen it on T-shirts and mugs.",
+"It's the most famous formula there is.",
+"But what does it say?",
+"Not that you can turn things into bombs.",
+"It says something quieter, and stranger.",
+"A hot cup of tea is heavier than a cold one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"In every collision, momentum's conserved.",
+"But try that with fast particles, and with somebody who flies past.",
+"The old formula doesn't add up for them.",
+"The way out's simple.",
+"Don't divide by your time.",
+"Divide by the time on the particle's own clock.",
+"Everybody agrees on that one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Space has a partner, time.",
+"So momentum has a partner too.",
+"It's this.",
+"For small speeds, look at the second line.",
+"The last part's the energy of motion that you know from school.",
+"But there's something in front of it.",
+"It's there even when nothing moves.",
+"That's the famous one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"One gram of anything.",
+"Sand, butter, it doesn't matter.",
+"How much energy is that?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"A big power station needs a whole day for that.",
+"It's always there.",
+"We just never notice, because in daily life it never changes.",
+"It's like money in a bank that nobody can open."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The dashed line's what Newton thought.",
+"The gold one's true.",
+"Push something, and at first it gets faster.",
+"Later it hardly gets any faster.",
+"It just gets more energy.",
+"And there's no top.",
+"To reach the speed of light, you'd need an infinite amount."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"If you measure in clever units, the speed of light drops out.",
+"Then it's a triangle with a right angle.",
+"The energy's the long side.",
+"Momentum and mass are the short ones.",
+"And if there's no mass?",
+"Then energy and momentum are equal.",
+"That's light.",
+"It weighs nothing, and still it can push."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Two lumps of clay, each with mass one, crash head on, each at six tenths of the speed of light.",
+"They stick.",
+"What's the mass now?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Two and a half.",
+"The new lump's lying still, so all of its energy is mass.",
+"It's become hot.",
+"And heat weighs something.",
+"So that's the tea.",
+"The warmer the cup, the faster its atoms, and the more it weighs.",
+"By far too little for your kitchen scales."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"In the Sun, four hydrogen nuclei become one helium nucleus.",
+"And the result's a tiny bit lighter than the parts.",
+"What's missing flies away as light.",
+"Every second the Sun gets four million tonnes lighter.",
+"Don't worry.",
+"It has enough for billions of years."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"A photon's flying through empty space, all alone.",
+"It's got plenty of energy.",
+"Can it turn into an electron and its antiparticle?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Never.",
+"You could fly along with the pair, so that together they have no momentum.",
+"But there's no view in which light stands still.",
+"So the two can't be the same thing.",
+"It needs an atom nearby, to push against."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"You want to make new, heavy particles.",
+"Do you shoot at a target that lies still, or let two beams crash head on?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Head on.",
+"If the target lies still, everything has to keep flying forward afterwards, and that motion eats up nearly all of the energy.",
+"Two beams just stop each other.",
+"It's like throwing two needles at each other across an ocean.",
+"But at CERN they manage."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So the formula isn't about bombs.",
+"It says that mass is energy that's sitting still.",
+"Every spring you press, every tea you warm gets a little heavier.",
+"And most of your own weight isn't even stuff.",
+"It's the energy of tiny things racing about inside your protons.",
+"You're mostly motion."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-2-1",
+"kind": "video",
+"sig": "53f9432b",
+"json": "beyond/audio/films/rq-2-1.json",
+"mp3": "beyond/audio/films2/rq-2-1.mp3",
+"scenes": [
+{
+"say": [
+"Your head's older than your feet.",
+"Really.",
+"Not by much, but you can measure it.",
+"Clocks run faster when they're higher up.",
+"And that's not a side effect of gravity.",
+"That's what gravity is.",
+"By the end of this, you'll see why an apple falls."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Einstein imagined somebody falling off a roof.",
+"While they fall, they don't feel any weight.",
+"Let go of a coin, and it floats beside you.",
+"And now the other way round.",
+"In a rocket that gets faster and faster, you're pressed to the floor.",
+"Just like at home.",
+"So who can tell the difference?"
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"A flash goes across the rocket.",
+"From outside, it runs dead straight, and the rocket moves up past it.",
+"So from inside, it bends down.",
+"But a room at home is just the same.",
+"So here, too, light has to fall.",
+"In your room it's less than the size of an atom.",
+"Near a star, you can see it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now send flashes from the floor of the rocket to the top.",
+"While they're on their way, the top runs away.",
+"So they arrive further apart.",
+"The person up there says, your clock's slow.",
+"And at home it has to be the same.",
+"The higher clock runs faster."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"The satellites that tell your phone where you are gain thirty-eight millionths of a second a day.",
+"What if nobody corrected for it?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"After one day your map would be eleven kilometres off.",
+"They're fast, so they lose a bit.",
+"But they're high up, so they gain even more.",
+"Somebody had to set these clocks wrong before the launch, so that they'd be right up there."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Remember the twins.",
+"The straight way has the longest time.",
+"So throw a ball up, and catch it again after two seconds.",
+"Which way gives its clock the most time?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Up a bit, and back.",
+"High up, clocks are faster, so it's good to go up.",
+"But if you race, your clock gets slow.",
+"So there's a best way in between.",
+"Work it out, and it's a parabola.",
+"The ball doesn't get pulled.",
+"It just takes the way on which it gets oldest."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Try all the parabolas.",
+"The letter a says how high you throw.",
+"The gain from being high goes up with a.",
+"The loss from being fast goes with a squared.",
+"The best one's in the middle.",
+"And that's exactly how things fall.",
+"Four hundred years old, and now from nothing but clocks."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"How slowly does a clock run near a star?",
+"Here's the curve.",
+"Far away, full speed.",
+"Closer in, slower and slower.",
+"And at one distance it goes down to nought.",
+"For the Earth that'd be nine millimetres from the centre.",
+"But what if something's really that small?"
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"In the space station everything floats.",
+"So there's no gravity up there.",
+"Right?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Wrong.",
+"It's still about ninety per cent.",
+"They float because they're falling.",
+"All the time, round the Earth, and always past it.",
+"They're the ones with the straight way.",
+"You, on your chair, are the one who's being pushed."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"If you can make gravity vanish by falling, is there anything left?",
+"Yes.",
+"In a very big falling room, two balls drift together, because each falls towards the middle of the Earth.",
+"You can't get rid of that.",
+"That's the curvature of spacetime.",
+"It pulls the sea up twice a day."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So matter tells spacetime how to bend.",
+"And spacetime tells matter how to move.",
+"An apple falls because down here time runs a bit more slowly than up there.",
+"That's all.",
+"And next time, we'll go where time nearly stands still."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-2-2",
+"kind": "video",
+"sig": "f9ddabed",
+"json": "beyond/audio/films/rq-2-2.json",
+"mp3": "beyond/audio/films2/rq-2-2.mp3",
+"scenes": [
+{
+"say": [
+"There's a place in our galaxy where you could cross a line and not feel a thing.",
+"No wall, no light, no sound.",
+"And from then on, everything you do leads to the same spot.",
+"You wouldn't even know it had happened.",
+"Let's go there, on paper."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"A round mass doesn't only slow down clocks.",
+"It also makes room.",
+"Between two circles there's more space than there should be.",
+"This funnel shows how much.",
+"Don't read it as a hole that goes down.",
+"Down isn't a direction here.",
+"It just makes the lines as long as they really are."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Both come from the same root.",
+"Time gets multiplied by it, and lengths get divided.",
+"At one distance, two M, it's nought.",
+"For the Sun that'd be three kilometres.",
+"People looked at this formula and thought, here the world ends.",
+"It took them almost fifty years to see that it doesn't."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Imagine that the Sun turned into a black hole.",
+"Same mass, but tiny.",
+"What happens to the Earth?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"It stays exactly where it is.",
+"It'd just get dark, and rather cold.",
+"A black hole doesn't suck.",
+"From far away, it's a mass like any other.",
+"You have to come really close before it gets strange."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's the best picture I know.",
+"Think of space as a river that flows inwards.",
+"The closer you get, the faster it flows.",
+"Light's a fish in this river, and it swims with speed one.",
+"Far out, it gets away easily.",
+"Closer in, it struggles."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"At which distance does the river flow exactly as fast as light swims?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"At two M.",
+"There, light that tries to get out swims as hard as it can, and stays in the same place.",
+"And further in, the river wins.",
+"It carries everything along.",
+"Not because a force pulls.",
+"There's just no way back up that's fast enough."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"You stay outside, and watch a brave friend orbit further down.",
+"Her clock's slow.",
+"If she went closer, it'd be slower still.",
+"And if she fell in, you'd see her get redder and dimmer.",
+"You'd never see her cross.",
+"The light from the edge needs for ever to reach you."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"And she herself?",
+"What does she feel when she crosses the edge of a really big one?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Nothing at all.",
+"The river's smooth there.",
+"What kills you is that your feet are pulled harder than your head.",
+"At a big one that's tiny at the edge.",
+"At a small one it'd pull you into a thread, long before you arrive.",
+"So if you ever choose, take a big one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"From the edge to the middle, on her own clock, it doesn't take long.",
+"For ten Suns, it's less than a blink.",
+"For the big one in the middle of our galaxy, it's twenty-eight seconds.",
+"And she can't stretch it by much.",
+"The centre's no longer a place ahead of her.",
+"It's tomorrow."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"One more surprise.",
+"Stephen Hawking found that black holes glow, very, very faintly.",
+"The bigger, the colder.",
+"So over an endless time they shrink, get hotter, and go out with a flash.",
+"Nobody's ever seen it.",
+"And nobody knows what happens to everything that fell in.",
+"That one's still open."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So a black hole isn't a thing.",
+"It's a place where the future points in only one direction.",
+"From outside you'd wait for ever.",
+"From inside it's over in seconds.",
+"And both are right.",
+"If that bothers you, good.",
+"It bothered Einstein too."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-2-3",
+"kind": "video",
+"sig": "d09b64a2",
+"json": "beyond/audio/films/rq-2-3.json",
+"mp3": "beyond/audio/films2/rq-2-3.mp3",
+"scenes": [
+{
+"say": [
+"This isn't a painting.",
+"It's calculated, ray by ray, with one equation.",
+"A flat disc of gas goes round a black hole.",
+"But why does it stand up at the back, like a hat?",
+"The answer starts with a planet that couldn't close its circle."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Newton's planets run on ellipses.",
+"Round and round, always the same one.",
+"Close to a black hole that's no longer true.",
+"Look.",
+"The planet goes out, comes back in, and has already turned a bit too far.",
+"The ellipse becomes a flower."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Mercury does it too, but only a tiny bit.",
+"The angle's like a coin seen from a hundred metres, and that's after a hundred years.",
+"Astronomers knew it, and looked for a hidden planet.",
+"They'd even given it a name.",
+"Then Einstein put the numbers into his formula, and out came exactly the missing bit."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's the reason.",
+"Think of a ball rolling along this curve.",
+"In Newton's world, the dashed one, there's always a wall that keeps you out.",
+"In Einstein's, the wall has a top.",
+"Behind it, it goes down for ever.",
+"If you've got enough energy, you roll over it, and you're gone."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"If the planet has less spin, the valley and the top come closer together.",
+"What happens when they meet?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Then there's no valley left, and nothing can stay.",
+"You know this from the lake with the fish.",
+"It's a tipping point.",
+"It happens at six M.",
+"Every bit of gas gets that far, and then it falls."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"On its way to that last circle, gas gives away nearly six per cent of its mass as light.",
+"The Sun manages less than one.",
+"That's why the brightest things in the whole sky aren't stars.",
+"They're discs of gas, just before they disappear."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Light bends as well.",
+"These rays come from the left.",
+"The ones far out are bent a little.",
+"Closer in, they turn right round.",
+"And the red ones never come out again.",
+"On the dashed ring, light could go in circles.",
+"But only on a knife's edge."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"The horizon has radius two M.",
+"So how big does the black spot look, from far away?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"More than five.",
+"Every ray that aims closer than that gets caught.",
+"So what you see isn't the hole itself.",
+"It's its shadow.",
+"In twenty nineteen, telescopes all over the Earth worked together and photographed one.",
+"It was just the right size."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now watch the disc as we go down to its edge.",
+"From above, it's just a ring.",
+"But the lower we get, the more the back stands up.",
+"That's light from behind the hole.",
+"It went up, and it was bent down to us.",
+"So you can see what's behind it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"And why's the left side so much brighter than the right?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"On the left, the gas comes towards us, at up to half the speed of light.",
+"Its light's pushed together, so it's bluer and stronger.",
+"On the right it flies away, and it fades.",
+"The first one to work out this picture was Jean-Pierre Luminet.",
+"He drew it by hand, dot by dot, with ink."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So close to a black hole nothing stays on its old track.",
+"Ellipses turn into flowers.",
+"Circles run out.",
+"And light brings you the back of things.",
+"It's all in one short formula, from nineteen fifteen.",
+"The photograph came a hundred years later.",
+"It fitted."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-3-1",
+"kind": "video",
+"sig": "3d2e3387",
+"json": "beyond/audio/films/rq-3-1.json",
+"mp3": "beyond/audio/films2/rq-3-1.mp3",
+"scenes": [
+{
+"say": [
+"Shoot tiny balls at a wall with two openings, and you get two heaps behind it.",
+"That's clear.",
+"Now do it with electrons.",
+"One at a time, with a long break after each.",
+"You don't get two heaps.",
+"And you can't explain what you get.",
+"Nobody can, not really."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Every electron makes one dot, in one place.",
+"No half ones.",
+"The first few look like pure chance.",
+"A few more, still chance.",
+"But keep going.",
+"After some hundreds you see it.",
+"Stripes.",
+"There are places where nearly none of them ever land."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Take one of the dark places.",
+"Now close one of the two slits.",
+"What happens there?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"It gets brighter.",
+"Think about that for a moment.",
+"You close a door, and more people come in.",
+"With balls that's impossible.",
+"So an electron doesn't just take one of the slits, and we don't know which.",
+"It's something else."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's the rule that works.",
+"For each way something can happen, there's an arrow.",
+"A complex number.",
+"Add the arrows first, and then square.",
+"If they point the same way, you get a lot.",
+"If they point in opposite directions, you get nothing.",
+"That's all the stripes are."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Two arrows with the lengths three tenths and four tenths point in opposite directions.",
+"How likely's the result?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"One in a hundred.",
+"Alone, each way would give nine or sixteen.",
+"Together, nearly nothing.",
+"And if both pointed the same way, it'd be forty-nine.",
+"That's more than the two together.",
+"So the ways help each other, or they stand in each other's way."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"You want to know which slit they take.",
+"So you put a little detector there.",
+"And it works.",
+"Every electron's found at one slit, a whole one.",
+"But look at the screen.",
+"The stripes are gone.",
+"All that's left is one broad hill."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Now nobody looks at the detector.",
+"It just keeps its note in a drawer.",
+"Do the stripes come back?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"No.",
+"It's not about people, and it's not about looking.",
+"As soon as a trace is left anywhere, the two ways lead to two different worlds.",
+"Then there's nothing to add.",
+"That's also why tables don't make stripes.",
+"The air itself keeps notes on them all the time."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Louis de Broglie found it in his doctoral thesis.",
+"The more momentum, the shorter the wave.",
+"For an electron it's about the size of an atom.",
+"For a tennis ball it's so short that there's no word for it.",
+"So you'll never see a ball make stripes.",
+"But molecules of two thousand atoms still do."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"You make the electrons faster.",
+"What happens to the stripes?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"They move closer together.",
+"More momentum, shorter wave, finer stripes.",
+"It's exactly the same as with light.",
+"With this trick, people take pictures of single atoms.",
+"Their microscopes use fast electrons, because light's just too coarse."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And why's the world so ordinary?",
+"Richard Feynman said, a thing takes every way at once.",
+"Each way gets an arrow.",
+"For big things, the arrows of neighbouring ways point all over the place, and cancel.",
+"Only near one way do they agree.",
+"And that's the way Newton found."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Richard Feynman said that this experiment has the whole mystery in it.",
+"If you can live with it, the rest is only calculating.",
+"So don't ask which slit it took.",
+"Ask if anything in the world knows.",
+"If nothing does, add the arrows."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-3-2",
+"kind": "video",
+"sig": "61467f3f",
+"json": "beyond/audio/films/rq-3-2.json",
+"mp3": "beyond/audio/films2/rq-3-2.mp3",
+"scenes": [
+{
+"say": [
+"A guitar string can only play certain notes.",
+"Why?",
+"Because it's tied down at both ends, and only some waves fit.",
+"Now tie down an electron.",
+"The same thing happens.",
+"But here a note is an energy.",
+"And that's the whole secret behind the word quantum."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"In the winter of nineteen twenty-five, Erwin Schrödinger went to the mountains with a pile of paper.",
+"He came back with this.",
+"On the left, how the wave changes in time.",
+"On the right, how much it bends, and what hills it runs over.",
+"He couldn't prove it.",
+"He guessed it.",
+"It's been right ever since."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's a wave that turns.",
+"The gold line and the blue line are its two parts.",
+"They swing up and down.",
+"And yet, if you ask where the electron is, you need the square of both together.",
+"And that doesn't move at all.",
+"It stands still, though everything inside it turns."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"This is the second state in the box.",
+"Where will you never find the electron?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Exactly in the middle.",
+"And still it's on the left just as often as on the right.",
+"So how does it get across?",
+"That's a question about a little ball.",
+"A wave doesn't have to get across.",
+"It's in both halves at the same time."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The wave must be nought at both walls.",
+"So half a wave fits, or two halves, or three.",
+"Nothing in between.",
+"More bends mean more energy, and it goes with the square.",
+"One, four, nine, sixteen.",
+"That's all there is to it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"You make the box half as long.",
+"What happens to the energies?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Four times as large.",
+"If you squeeze a wave, it has to bend more.",
+"You can buy this in a shop.",
+"Some screens have tiny crystals in them, a few millionths of a millimetre across.",
+"Big ones glow red, small ones glow blue.",
+"It's the same stuff.",
+"Only the size of the box is different."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Can you cool the electron down until it has no energy at all?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"No.",
+"To be nought at both walls, and still be there in between, the wave has to bend.",
+"And bending costs energy.",
+"So it can never lie still.",
+"That's why helium doesn't freeze, however cold you make it.",
+"It just can't calm down."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Each state alone stands still.",
+"Now add the first and the second.",
+"Look, the hill swings from one side to the other.",
+"The red dot's the average place.",
+"And how fast does it swing?",
+"With exactly the frequency of the light that comes out.",
+"An atom that shines is a tiny aerial."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"The electron's in a mixture.",
+"Nought point six of the first, nought point eight of the second.",
+"You measure its energy.",
+"What do you get?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"One or the other.",
+"Never something in between.",
+"Thirty-six per cent for the first, sixty-four for the second.",
+"And after that, it's no longer a mixture.",
+"If you measure again, you get the same answer.",
+"You've changed it by asking."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So nature doesn't like jumps more than you do.",
+"The equation's perfectly smooth.",
+"The steps come from the walls.",
+"Whenever a wave's shut in, in a box, in an atom, or on a guitar, only some of them fit.",
+"Everything else in this course is a box with a nicer shape."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-3-3",
+"kind": "video",
+"sig": "74b85f79",
+"json": "beyond/audio/films/rq-3-3.json",
+"mp3": "beyond/audio/films2/rq-3-3.mp3",
+"scenes": [
+{
+"say": [
+"Roll a ball at a hill that's too high for it.",
+"It comes back.",
+"Every time.",
+"Try it a billion times, it always comes back.",
+"An electron doesn't.",
+"Now and then, it's just on the other side.",
+"And if that weren't true, the Sun would go dark."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"If you have one pure wave, it's everywhere.",
+"So where's the electron?",
+"Anywhere.",
+"To say about here, you add many waves.",
+"They agree in one place, and cancel in all the others.",
+"That's a wave packet.",
+"It runs along.",
+"And look, it gets wider on the way."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"To make it narrow, you need many different waves.",
+"But different waves mean different speeds.",
+"So the better you know where, the less you know how fast.",
+"That's not because your tools are bad.",
+"It's like a clap.",
+"A clap is short, so it has no pitch.",
+"There's nothing there to measure."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Two packets start off.",
+"One's narrow, the other one's wide.",
+"Which one's wider after a long time?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"The narrow one.",
+"It's made of many speeds, so it falls apart quickly.",
+"The wide one hardly changes.",
+"So squeezing it only helps for a moment.",
+"That's how it is with electrons.",
+"The harder you hold them, the faster they run."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The wall's higher than the energy.",
+"A ball has no chance.",
+"The packet hits it.",
+"There's chaos for a moment, because what comes meets what goes.",
+"And then there are two hills.",
+"Most of it comes back.",
+"But a third is on the other side."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Then you catch the electron on the other side.",
+"What do you find?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"A whole one, with all of its energy.",
+"A third is the chance, not a piece.",
+"In one out of three tries it's there, in the others it isn't.",
+"And it didn't borrow any energy to climb over.",
+"It never was on top.",
+"It went through."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"What does the wave do inside the wall?",
+"It can't swing there.",
+"But it can't just stop either, because a wave has no edges.",
+"So it fades.",
+"If the wall ends before it's faded away, something's left over.",
+"And from there on it's an ordinary wave again."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"A wall lets one in a hundred through.",
+"Now you make it twice as thick.",
+"How many get through?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"One in ten thousand.",
+"The width's in the exponent.",
+"So twice as thick means squared.",
+"A little more wall, and it's hopeless.",
+"A little less, and they pour through.",
+"Tunnelling's incredibly touchy.",
+"And that's just what makes it useful."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Bring a needle very close to a metal, without touching it.",
+"Electrons tunnel across the gap.",
+"Go closer by the tenth of an atom's size, and the current jumps up.",
+"So move the needle along, and keep the current steady.",
+"It goes up and down over every single atom.",
+"That's how people first saw them, one by one."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"One kind of nucleus lives for a thousandth of a second.",
+"Another one for a billion years.",
+"But their walls are nearly the same.",
+"How can that be?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"It's the exponent again.",
+"The particle inside runs against the wall, a billion times a billion times each second.",
+"And one day it's out.",
+"If its energy's just a little lower, that day comes a billion billion times later.",
+"Nothing in there gets old.",
+"It just tries again."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"In the Sun it's the other way round.",
+"The nuclei want to get in to each other, and they're far too slow for that wall.",
+"They tunnel.",
+"Each one has to wait for billions of years.",
+"But there are a lot of them.",
+"So the next time the Sun warms your face, thank a wave that went through a wall."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-4-1",
+"kind": "video",
+"sig": "22a1def6",
+"json": "beyond/audio/films/rq-4-1.json",
+"mp3": "beyond/audio/films2/rq-4-1.mp3",
+"scenes": [
+{
+"say": [
+"Forget the little planets that circle round a tiny sun.",
+"That's not what an atom looks like.",
+"It looks like this.",
+"These shapes aren't made up.",
+"They come out of one equation, and nobody saw them coming.",
+"And they decide what everything around you is made of."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"An atom's a box with a nicer shape.",
+"The electron's shut in by the pull of the proton.",
+"So only some waves fit.",
+"But this time in three dimensions.",
+"And you need three numbers to count them.",
+"How much energy, how much turning, and which way it lies."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Gold's where the wave is positive, blue's where it's negative.",
+"What's in between?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"In between the wave's nought, so the electron's never there.",
+"Count these places, and you've got the energy.",
+"One more of them means one more step up.",
+"It's just like the string.",
+"More nodes, higher note."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And these are the steps.",
+"The lowest is thirteen point six below nought.",
+"The next one's only a quarter of that.",
+"Then a ninth.",
+"They get closer and closer, up to nought.",
+"And there the electron's free.",
+"Notice that only the first number counts.",
+"The shape doesn't matter, and that's a small miracle."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"An electron falls down a step, and a bit of light flies out.",
+"It has exactly that energy.",
+"So exactly that colour.",
+"From three to two, it's a deep red.",
+"Have you seen pictures of glowing red clouds in space?",
+"That's this one jump, again and again."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"People discovered helium twenty-seven years before anybody found any on Earth.",
+"How?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"In the light of the Sun.",
+"Every element has its own colours, like a fingerprint.",
+"In eighteen sixty-eight there was one in the sunlight that belonged to nobody.",
+"So they named it after the Sun, helios.",
+"You can read the stars without going there."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Where's the electron most likely?",
+"If you ask for a point, it's the nucleus itself.",
+"If you ask for a distance, it's something else.",
+"There's only one middle, but there's a lot of room further out.",
+"Put both together, and you get these curves.",
+"The first one's highest at exactly one Bohr radius."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Each state has room for two electrons.",
+"How many places are there in the first three shells?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Two, eight, eighteen.",
+"The number of shapes is one, then one plus three, then one plus three plus five.",
+"Those are the squares.",
+"Times two for the spin.",
+"And if you've ever looked at the table of the elements, these numbers should ring a bell."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"There's one more rule.",
+"No two electrons may be in the same state.",
+"So they can't all sit at the bottom.",
+"They fill up the places from below.",
+"If a shell's full, the atom's content, and reacts with nothing.",
+"If there's one too many, it's given away at the first chance.",
+"That's chemistry.",
+"All of it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"And what if electrons didn't obey that rule?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"They'd all fall into the lowest state.",
+"Every atom would be small, and one much like the other.",
+"No water, no salt, no you.",
+"The reason you don't fall through your chair is that electrons won't share a state."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So there's no little planet running round in there.",
+"There's a standing wave, with a shape.",
+"Its steps make the colours of the stars.",
+"And because no two electrons want the same one, there are elements, and stones, and trees, and somebody who asks how it works."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-4-2",
+"kind": "video",
+"sig": "0d1b2db3",
+"json": "beyond/audio/films/rq-4-2.json",
+"mp3": "beyond/audio/films2/rq-4-2.mp3",
+"scenes": [
+{
+"say": [
+"Ask an electron which way it's pointing.",
+"Ask it in any direction you like.",
+"It only ever says yes or no.",
+"Up or down.",
+"Never a bit to the left.",
+"It's the simplest thing in all of physics, and it's completely mad.",
+"People build computers from it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"In nineteen twenty-two, two physicists in Frankfurt sent silver atoms through a magnet.",
+"Little magnets that point anywhere should've made a smear.",
+"They got two spots.",
+"Half went up, half went down.",
+"Let's take the ones that went up, and ask them again.",
+"All of them say up.",
+"So the answer's reliable."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Now ask them left or right.",
+"Half and half.",
+"Fine.",
+"Take the ones that said right, and ask once more, up or down?",
+"Remember, every single one of them had said up.",
+"And now half of them say down.",
+"The question in the middle has wiped out the first answer."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So did those atoms carry both answers, one for up and one for right?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"No.",
+"Never both at once.",
+"If it's sure about up, then it has nothing to say about right.",
+"It isn't hiding it from you.",
+"It's like asking a pure note at which second it was played.",
+"There's no answer to give."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's every state on one ball.",
+"Up's at the top, down's at the bottom.",
+"The arrow's what it is right now.",
+"If you ask up or down, only the height counts.",
+"At sixty degrees it's three to one.",
+"On the equator it's fifty-fifty.",
+"And going round the equator changes something, but not that."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"A spin's pointing up.",
+"You ask along a direction that's a hundred and twenty degrees away.",
+"How often does it say yes?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"One time in four.",
+"Take half of the angle, that's sixty.",
+"The cosine's a half, and squared it's a quarter.",
+"Always take half of the angle.",
+"Opposite directions on the ball are as different as two states can be."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"From up to down, nothing gets through.",
+"Now you put ten more magnets in between, each turned a little further.",
+"What gets through?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Nearly eighty per cent.",
+"You put more in the way, and more gets through.",
+"Each question turns the spin a little, and it follows.",
+"If you've got three pairs of polarised sunglasses, you can try something like it.",
+"Two crossed ones are black.",
+"Push the third in between, and it gets lighter."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"This gate makes a perfect coin.",
+"Do it once, and look, it's half and half.",
+"Now don't look, and do it a second time.",
+"It's nought, for certain.",
+"No coin does that.",
+"The two ways to one have cancelled, just like at the two slits.",
+"That's all a quantum computer does.",
+"It lets wrong answers cancel."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So is this state just a coin under a cup, where we don't know yet?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"No.",
+"Ask it the other question, right or left, and it says right every single time.",
+"A coin under a cup would still say half and half.",
+"So a qubit isn't something we don't know.",
+"It knows exactly.",
+"We only asked the wrong question."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"And one for the pub.",
+"Turn a spin once all the way round, and it's not the same as before.",
+"It's got a minus sign.",
+"Alone, you can't see it.",
+"But let it meet one that wasn't turned, and bright becomes dark.",
+"You have to turn it twice.",
+"It was measured with neutrons, in the seventies."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So the smallest thing in the world is a ball with an arrow.",
+"You can turn it, you can mix it, and in the end you get one single yes or no.",
+"Everything a quantum computer can do lies between those two moments.",
+"After the start, and before you look."
+],
+"min": 0,
+"title": false
+}
+]
+},
+{
+"id": "rq-4-3",
+"kind": "video",
+"sig": "ece472c9",
+"json": "beyond/audio/films/rq-4-3.json",
+"mp3": "beyond/audio/films2/rq-4-3.mp3",
+"scenes": [
+{
+"say": [
+"Two particles fly apart.",
+"One goes to Alice, one to Bob, as far away as you like.",
+"Alice measures hers, and at that moment she knows what Bob will get.",
+"Einstein said, that proves your theory isn't finished.",
+"Thirty years later, somebody found a way to ask nature."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"This is a pair.",
+"If one's up, the other's down.",
+"But neither of them is up or down.",
+"Not yet.",
+"We know everything there is to know about the two together.",
+"And about each one alone, we know nothing at all.",
+"That's new.",
+"That doesn't exist in ordinary life."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"Put a red glove in one box and a green one in the other.",
+"Send them away.",
+"You open yours, and it's red.",
+"So the other's green, at once.",
+"Is this the same thing?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Einstein thought it must be.",
+"The answers were in there all along, and the theory just can't see them.",
+"That's a perfectly sensible idea.",
+"For thirty years people said, that's a matter of taste.",
+"You can't ever test it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"But you can.",
+"In nineteen sixty-four, John Bell did a sum that you could do at school.",
+"Say each particle carries its answers, plus one or minus one.",
+"Alice has two questions, Bob has two.",
+"Now look at this.",
+"One of the brackets is always nought.",
+"The other's plus or minus two.",
+"So the whole thing's two at most."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So every single pair gives plus two or minus two.",
+"What can the average over a million pairs be?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Two at most.",
+"An average can't be bigger than the biggest number in it.",
+"That's Bell's inequality.",
+"There's no quantum theory in it at all.",
+"If the answers are carried along, like gloves, then it holds.",
+"Full stop."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Quantum theory gives this gold curve.",
+"It says how often the two agree, for every angle between the questions.",
+"The dashed line's a simple glove model.",
+"They touch at the ends and in the middle.",
+"But in between, the gold one's further out.",
+"Not much.",
+"But you can measure it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Alice takes nought and ninety degrees.",
+"Bob takes forty-five and a hundred and thirty-five.",
+"Then all four numbers have the same size, and they add up.",
+"You get two point eight three.",
+"That's more than two.",
+"So now it's not a matter of taste any more.",
+"One of them's wrong.",
+"You only have to measure."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"And then people did it.",
+"In the seventies, in the eighties, and really watertight in twenty fifteen.",
+"What did they find?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"More than two.",
+"Again and again.",
+"So the answers weren't in there before.",
+"Or something's faster than light.",
+"One of the two sensible ideas has to go, and nobody knows for sure which.",
+"Einstein had asked exactly the right question.",
+"He just didn't like the answer."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Your turn.",
+"So could Alice send a message in this way, faster than light?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"No.",
+"Whatever she does, Bob sees heads or tails, half and half.",
+"He notices nothing.",
+"Only when they meet and put their lists side by side do they see the pattern.",
+"And for that, somebody has to travel.",
+"So relativity gets away with it.",
+"Only just."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"You can make secret keys that nobody can steal, because they didn't exist before they were measured.",
+"You can move a state from here to there without knowing it.",
+"And with three hundred entangled qubits, you'd have more numbers than there are atoms in the sky.",
+"That's what those computers are after."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So the world isn't made of small things that know what they are.",
+"At least not in the way we'd like.",
+"We know that for sure, from four numbers and a bit of adding up.",
+"I think that's one of the best things people ever found out.",
+"Tell somebody about it tonight."
+],
+"min": 0,
+"title": false
+}
+]
+}
+]

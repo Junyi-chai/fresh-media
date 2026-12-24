@@ -1,0 +1,167 @@
+[
+{
+"video": "rq-2-1",
+"text": "Your head's older than your feet. Really. Not by much, but you can measure it. Clocks run faster when they're higher up. And that's not a side effect of gravity. That's what gravity is. By the end of this, you'll see why an apple falls.",
+"heard": " Your head's older than your feet, really. Not by much, but you can measure it.  Clocks run faster when they're higher up, and that's not a side effect of gravity.  That's what gravity is. By the end of this, you'll see why an apple falls.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 17.5,
+"extra": 0.15,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "Einstein imagined somebody falling off a roof. While they fall, they don't feel any weight. Let go of a coin, and it floats beside you. And now the other way round. In a rocket that gets faster and faster, you're pressed to the floor. Just like at home. So who can tell the difference?",
+"heard": " Einstein imagines somebody falling off a roof.  While they fall, they don't feel any weight.  Let go of a coin and it floats beside you.  And now the other way round, in a rocket that gets faster and faster,  you're pressed to the floor, just like at home.  So who can tell the difference?",
+"off": 0.0,
+"sure": 0.94,
+"rate": 18.1,
+"extra": 0.37,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "A flash goes across the rocket. From outside, it runs dead straight, and the rocket moves up past it. So from inside, it bends down. But a room at home is just the same. So here, too, light has to fall. In your room it's less than the size of an atom. Near a star, you can see it.",
+"heard": " A flash goes across the rocket. From outside it runs dead straight and the rocket moves up past it, so from inside it bends down.  But a room at home is just the same, so here too light has to fall. In your room it's less than the size of an atom.  Near a star you can see it.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 17.4,
+"extra": 0.04,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "Now send flashes from the floor of the rocket to the top. While they're on their way, the top runs away. So they arrive further apart. The person up there says, your clock's slow. And at home it has to be the same. The higher clock runs faster.",
+"heard": " Now send flashes from the floor of the rocket to the top.  While they're on their way, the top runs away, so they arrive further apart.  The person up there says, your clock's slow, and at home it has to be the same.  The higher clock runs faster.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 17.4,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "Your turn. The satellites that tell your phone where you are gain thirty-eight millionths of a second a day. What if nobody corrected for it? Pause the video and choose your answer.",
+"heard": " Your turn. The satellites that tell your phone where you are gain 38 millionths of a second a day.  What if nobody corrected for it? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 17.4,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "After one day your map would be eleven kilometres off. They're fast, so they lose a bit. But they're high up, so they gain even more. Somebody had to set these clocks wrong before the launch, so that they'd be right up there.",
+"heard": " After one day your map would be 11 km off.  They're fast so they lose a bit but they're high up so they gain even more.  Somebody had to set these clocks wrong before the launch so that they'd be right up there.",
+"off": 0.05,
+"sure": 0.96,
+"rate": 18.1,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.05
+},
+{
+"video": "rq-2-1",
+"text": "Your turn. Remember the twins. The straight way has the longest time. So throw a ball up, and catch it again after two seconds. Which way gives its clock the most time? Pause the video and choose your answer.",
+"heard": " Your turn. Remember the twins. The straight way has the longest time.  So throw a ball up and catch it again after two seconds.  Which way gives its clock the most time?  Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 15.9,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "Up a bit, and back. High up, clocks are faster, so it's good to go up. But if you race, your clock gets slow. So there's a best way in between. Work it out, and it's a parabola. The ball doesn't get pulled. It just takes the way on which it gets oldest.",
+"heard": " Up a bit and back, high up, clocks are faster, so it's good to go up, but if you race, your clock gets slow.  So there's a best way in between, work it out, and it's a parabola.  The ball doesn't get pulled, it just takes the way on which it gets oldest.",
+"off": 0.0,
+"sure": 0.9,
+"rate": 17.6,
+"extra": 0.43,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "Try all the parabolas. The letter a says how high you throw. The gain from being high goes up with a. The loss from being fast goes with a squared. The best one's in the middle. And that's exactly how things fall. Four hundred years old, and now from nothing but clocks.",
+"heard": " Try all the parabolas, the letter A says how high you throw.  The gain from being high goes up with a, the loss from being fast goes with a squared.  The best ones in the middle. And that's exactly how things fall.  400 years old and now from nothing but clocks.",
+"off": 0.0,
+"sure": 0.92,
+"rate": 17.2,
+"extra": 0.44,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "How slowly does a clock run near a star? Here's the curve. Far away, full speed. Closer in, slower and slower.",
+"heard": " How slowly does a clock run near a star? Here's the curve. Far away, full speed. Closer in, slower and slower.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 13.8,
+"extra": 0.1,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "And at one distance it goes down to nought. For the Earth that'd be nine millimetres from the centre. But what if something's really that small?",
+"heard": " And at one distance it goes down to nought, for the Earth that be 9 millimeters from the center.  But what if something's really that small?",
+"off": 0.04,
+"sure": 0.9,
+"rate": 18.7,
+"extra": 0.11,
+"goes": 4,
+"bad": 0.04
+},
+{
+"video": "rq-2-1",
+"text": "Your turn. In the space station everything floats. So there's no gravity up there. Right? Pause the video and choose your answer.",
+"heard": " Your turn. In the space station everything floats, so there's no gravity up there.  Right? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 15.8,
+"extra": 0.34,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "Wrong. It's still about ninety per cent. They float because they're falling. All the time, round the Earth, and always past it. They're the ones with the straight way. You, on your chair, are the one who's being pushed.",
+"heard": " Wrong! It's still about 90 percent. They float because they're falling, all the time, round  the earth and always past it. They're the ones with the straight way. You on your chair  are the one who's being pushed.",
+"off": 0.0,
+"sure": 0.91,
+"rate": 18.3,
+"extra": 0.1,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "If you can make gravity vanish by falling, is there anything left? Yes. In a very big falling room, two balls drift together, because each falls towards the middle of the Earth. You can't get rid of that. That's the curvature of spacetime. It pulls the sea up twice a day.",
+"heard": " If you can make gravity vanish by falling, is there anything left?  Yes.  In a very big falling room, two balls drift together because each falls towards the middle  of the Earth.  You can't get rid of that.  That's the curvature of space-time.  It pulls the sea up twice a day.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 17.7,
+"extra": 0.35,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "rq-2-1",
+"text": "So matter tells spacetime how to bend. And spacetime tells matter how to move. An apple falls because down here time runs a bit more slowly than up there. That's all. And next time, we'll go where time nearly stands still.",
+"heard": " So matter tells space-time how to bend, and space-time tells matter how to move.  And apple falls because down here, time runs a bit more slowly than up there.  That's all.  And next time, we'll go where time nearly stands still.",
+"off": 0.01,
+"sure": 0.94,
+"rate": 16.5,
+"extra": 0.48,
+"goes": 1,
+"bad": 0.01
+}
+]

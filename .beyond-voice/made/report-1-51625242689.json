@@ -1,0 +1,156 @@
+[
+{
+"video": "c2-3-7",
+"text": "You can balance a ruler on one finger, and you don't even think about it. Now try a hammer. The balance point is much nearer the heavy end. Where exactly? That's a question for an integral.",
+"heard": " You can balance a ruler on one finger and you don't even think about it.  Now try a hammer, the balance point is much nearer the heavy end.  Where exactly? That's a question for an integral.",
+"off": 0.0,
+"sure": 0.83,
+"rate": 17.2,
+"extra": 0.05,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "Start with three weights on a line. Take each position, times its weight, add them up, and divide by the total weight. Here it's two point four. It's an average, but the heavier ones get a bigger vote.",
+"heard": " Start with three weights on a line, take each position, times its weight,  add them up and divide by the total weight.  Here it's 2.4. It's an average but the heavier ones get a bigger vote.",
+"off": 0.0,
+"sure": 0.9,
+"rate": 16.9,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "Now a rod that's thicker at one end. Its density is one plus x. So the area under this line is its mass, four kilograms. There's more of it on the right, so it should balance to the right of the middle.",
+"heard": " Now a rod that's thicker at one end, its density is 1 plus x, so the area under this line is its mass,  4 kilograms, there's more of it on the right, so it should balance to the right of the middle.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 16.8,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "So instead of adding, integrate. Position times density on top, density on the bottom. Fourteen thirds, over four. That's seven sixths. The middle was at one, so it is a bit to the right.",
+"heard": " So instead of adding, integrate, position times density on top, density on the bottom,  14 thirds over 4, that's 7 sixths, the middle was at 1 so it is a bit to the right.",
+"off": 0.0,
+"sure": 0.86,
+"rate": 14.8,
+"extra": 0.15,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "For a flat shape, cut it into thin upright strips. Each strip balances at its own middle, halfway up. So take each strip's area times that height. Add them, divide by the whole area, and you've got how high the balance point is.",
+"heard": " For a flat shape, cut it into thin upright strips.  Each strip balances at its own middle, halfway up.  So take each strip's area times that height.  Add them, divide by the whole area,  and you've got how high the balance point is.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 15.6,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "Here's the region under root x. It's taller on the right, so the balance point should be over that way. It's at two point four, out of four. Not dramatic, but it does lean.",
+"heard": " Here's the region under root x. It's taller on the right so the balance point should be over that way.  It's at 2.4 out of 4, not dramatic but it does lean.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 17.4,
+"extra": 0.16,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "Your turn. Find the x coordinate of the balance point of the region under y equals x, from nought to three. Pause the video and work it out.",
+"heard": " Your turn. Find the x coordinate of the balance point of the region under y equals x from 0 to 3.  Pause the video and work it out.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 15.3,
+"extra": 0.14,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "It's two. The moment is the integral of x squared, which is nine. The area is nine over two. A triangle balances a third of the way from its tall side.",
+"heard": " It's 2. The moment is the integral of x squared, which is 9. The area is 9 over 2.  A triangle balances a third of the way from its tall side.",
+"off": 0.0,
+"sure": 0.84,
+"rate": 16.0,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "This is the leaf between the line and the parabola. Its balance point is at a half, two fifths. For some thin shapes, the balance point isn't even inside. For this one it just is.",
+"heard": " This is the leaf between the line and the parabola. Its balance point is at a half, two-fifths.  For some thin shapes, the balance point isn't even inside. For this one, it just is.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 16.6,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "The area is a sixth. One moment is a twelfth, so that gives a half. The other's a fifteenth, and that gives two fifths. Two integrals, and then two divisions.",
+"heard": " The area is a sixth, one moment is a twelfth, so that gives a half, the others a fifteenth,  and that gives two fifths, two integrals and then two divisions.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 16.9,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "For half a disc, one of them's free. It's symmetrical, so it balances on the middle line. How high? A bit under half way, about nought point four two of the radius. There's more of it near the bottom.",
+"heard": " For half a disk, one of them is free. It's symmetrical so it balances on the middle line.  How high? A bit under halfway, about 0.42 of the radius. There's more of it near the bottom.",
+"off": 0.01,
+"sure": 0.94,
+"rate": 17.8,
+"extra": 0.23,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "c2-3-7",
+"text": "Here's a beautiful shortcut from about seventeen hundred years ago. Spin a shape round an axis. The volume is its area, times the distance that its balance point travels. So for a ring doughnut, it's pi r squared, times two pi big R. Done.",
+"heard": " Here's a beautiful shortcut from about 1700 years ago.  Spin a shape round an axis.  The volume is its area times the distance that its balance point travels.  So for a ring donut, it's pi R squared times 2 pi big R. Done.",
+"off": 0.02,
+"sure": 0.75,
+"rate": 16.0,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.02
+},
+{
+"video": "c2-3-7",
+"text": "You can run it backwards too. Spin a half disc, and you get a ball. We know the ball's volume, and we know the half disc's area. So we can solve for the balance point. Four R over three pi, with no integral at all.",
+"heard": " You can run it backwards too. Spin a half disc and you get a ball.  We know the ball's volume and we know the half disc's area so we can solve for the balance point.  4r over 3pi with no integral at all.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 17.0,
+"extra": 0.19,
+"goes": 2,
+"bad": 0.0
+},
+{
+"video": "c2-3-7",
+"text": "Position times weight, added up, over total weight. For a flat shape, use the middle of each strip. Look for symmetry, because it saves you half the work. And if something's being spun, think of Pappus.",
+"heard": " Position times weight added up over total weight.  For a flat shape, use the middle of each strip.  Look for symmetry because it saves you half the work.  And if something is being spun, think of Pappas.",
+"off": 0.01,
+"sure": 0.95,
+"rate": 16.2,
+"extra": 0.45,
+"goes": 1,
+"bad": 0.01
+}
+]

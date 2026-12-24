@@ -1,0 +1,178 @@
+[
+{
+"video": "cx-4-3",
+"text": "For quadratic equations, there's a formula. You had to learn it. For degree three, there's one too. It's long. For degree four, it fills a page. And for degree five? There isn't one. Not, nobody's found it. There can't be one. And you're about to see why.",
+"heard": " For quadratic equations there's a formula. You had to learn it. For degree 3 there's 1, 2. It's long. For degree 4 it fills a page.  And for degree 5 there isn't one. Nobody's found it. There can't be one. And you're about to see why.",
+"off": 0.02,
+"sure": 0.95,
+"rate": 16.7,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.02
+},
+{
+"video": "cx-4-3",
+"text": "Take z squared equals c. Two solutions. Now let c go for a walk. Slowly, once round nought, and back to where it was. Watch the solutions on the right. They move along. Now c's back home. The equation's exactly the same as before. But the two solutions have changed places.",
+"heard": " Take z squared equals c.  Two solutions.  Now let c go for a walk.  Slowly once round naught and back to where it was.  Watch the solutions on the right.  They move along, now c is back home.  The equation is exactly the same as before,  but the two solutions have changed places.",
+"off": 0.01,
+"sure": 0.87,
+"rate": 16.0,
+"extra": 0.34,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "cx-4-3",
+"text": "Your turn. So could there be a formula for the two solutions that doesn't have a root sign in it? Pause the video and choose your answer.",
+"heard": " Your turn. So could there be a formula for the two solutions that doesn't have a root sign in it?  Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 17.9,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "No. With plus and minus and times and divided by, the same c always gives you the same number. When c comes home, the formula comes home. But the solutions don't. So no such formula can follow them. We've just proved that you need roots. By going for a walk.",
+"heard": " No! With plus and minus and times and divided by, the same C always gives you the same number.  When C comes home, the formula comes home, but the solutions don't, so no such formula can follow them.  We've just proved that you need roots by going for a walk.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 17.1,
+"extra": 0.12,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "Your turn. And a cube root? If c goes once round nought, how far does the cube root go? Pause the video and choose your answer.",
+"heard": " Your turn, and a cube root.  If C goes once round naught, how far does the cube root go?  Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.76,
+"rate": 16.0,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "A third of the way. A root divides the angle. That's why roots can swap things. So roots are good at this game. If we want to beat a formula with roots in it, we need a sneakier walk.",
+"heard": " A third of the way, a root divides the angle.  That's why roots can swap things.  So roots are good at this game.  If we want to beat a formula with roots in it,  we need a sneakier walk.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 17.0,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "Here it is. Take two walks. Do the first, then the second. Then the first one backwards, and the second one backwards. What does any root do? It turns by something, then by something else, then back, and back. So it's home again. Always. With this walk, no simple root notices anything.",
+"heard": " Here it is. Take two walks, do the first, then the second, then the first one backwards, and the second one backwards.  What does any route do? It turns by something, then by something else, then back and back.  So it's home again. Always, with this walk, no simple route notices anything.",
+"off": 0.02,
+"sure": 0.96,
+"rate": 16.7,
+"extra": 0.41,
+"goes": 5,
+"bad": 0.02
+},
+{
+"video": "cx-4-3",
+"text": "Now degree five. Do the sneaky walk. Two walks, and then both of them backwards. Watch the solutions. Two swap. Then another two. And then back, but the order's got mixed up. And at the end, c's at home, every simple root's at home. But three of the solutions aren't. They've moved on, in a ring.",
+"heard": " Now, degree 5.  Do the sneaky walk, two walks and then both of them backwards.  Watch the solutions, two swap, then another two, and then back, but the order's got mixed  up and at the end, sees at home, every simple route's at home, but three of the solutions  aren't, they've moved on in a ring.",
+"off": 0.02,
+"sure": 0.89,
+"rate": 17.4,
+"extra": 0.4,
+"goes": 1,
+"bad": 0.02
+},
+{
+"video": "cx-4-3",
+"text": "Your turn. For turns about a point, the order doesn't matter. For swapping things, it does. So what does that mean? Pause the video and choose your answer.",
+"heard": " Your turn. For turns about a point, the order doesn't matter. For swapping things, it does.  So what does that mean? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 15.4,
+"extra": 0.5,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "A formula with simple roots can't keep up. It's at home, and they aren't. That's true for degree three as well. And that's why the formula there has roots inside of roots. It needs a second layer. So let's be even sneakier.",
+"heard": " A formula with simple roots can't keep up.  It's at home, and they aren't, that's true for degree 3 as well.  And that's why the formula there has roots inside of roots, it needs a second layer.  So let's be even sneakier.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 17.7,
+"extra": 0.12,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "Make a sneaky walk out of sneaky walks. That fools two layers of roots. Out of those, another one. That fools three. But for two, three or four solutions, this runs dry after a while. At some point nothing moves any more. That's when the formula wins.",
+"heard": " Make a sneaky walk out of sneaky walks that fools two layers of roots.  Out of those, another one that fools three.  But for two, three or four solutions, this runs dry after a while.  At some point, nothing moves anymore.  That's when the formula wins.",
+"off": 0.0,
+"sure": 0.84,
+"rate": 16.4,
+"extra": 0.44,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "And the depth tells you how many layers it needs.",
+"heard": " and the depth tells you how many layers it needs.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 19.7,
+"extra": 0.15,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "Now five. Take a ring of three. And another ring of three, that shares just one with the first. For that, you need five things. Do the sneaky trick with them. And what do you get? A ring of three. The same kind of thing again. So you can go on, and on. It never runs dry.",
+"heard": " Now 5, take a ring of 3 and another ring of 3 that shares just one with the first.  For that you need 5 things, do the sneaky trick with them and what do you get?  A ring of 3, the same kind of thing again, so you can go on and on it never runs dry.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 17.8,
+"extra": 0.49,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "Your turn. Somebody comes along with a formula for degree five. It has seven layers of roots inside of roots. What do you say? Pause the video and choose your answer.",
+"heard": " Your turn. Somebody comes along with a formula for degree 5. It has seven layers of roots inside of roots.  What do you say pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 16.8,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "You go for a walk that's seven layers deep. Everything in their formula comes home. The solutions don't. So it's wrong. You don't even have to read it. And if they come back with a hundred layers, you go a hundred layers deep.",
+"heard": " You go for a walk that's seven layers deep, everything in their formula comes home.  The solutions don't, so it's wrong, you don't even have to read it,  and if they come back with a hundred layers, you go a hundred layers deep.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 18.4,
+"extra": 0.18,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "cx-4-3",
+"text": "The solutions are there, all five of them. You can calculate them as exactly as you like. Only, you can't write them down with roots. Abel proved it when he was twenty-one. Galois found out the reason behind it, and died in a duel at twenty. And you've just understood it. Not bad for one film.",
+"heard": " The solutions are there. All five of them. You can calculate them as exactly as you like.  Only you can't write them down with roots. Abel proved it when he was 21.  Galois found out the reason behind it and died in a duel at 20.  And you've just understood it. Not bad for one film.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 17.9,
+"extra": 0.2,
+"goes": 1,
+"bad": 0.0
+}
+]
