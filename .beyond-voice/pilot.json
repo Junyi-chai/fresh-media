@@ -1,60 +1,69 @@
 [
 {
-"id": "c1-4-10",
+"id": "c2-3-7",
 "kind": "video",
-"sig": "c44b69da",
-"json": "beyond/audio/films/c1-4-10.json",
-"mp3": "beyond/audio/films2/c1-4-10.mp3",
+"sig": "89f3fb24",
+"json": "beyond/audio/films/c2-3-7.json",
+"mp3": "beyond/audio/films2/c2-3-7.mp3",
 "scenes": [
 {
 "say": [
-"Zero times infinity.",
-"Is it zero, because anything times zero is zero?",
-"Or infinity, because anything times infinity is huge?",
-"It could be either, or anything between.",
-"Here's how to settle it each time."
+"You can balance a ruler on one finger, and you don't even think about it.",
+"Now try a hammer.",
+"The balance point is much nearer the heavy end.",
+"Where exactly?",
+"That's a question for an integral."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"There are five of these besides the fractions.",
-"Zero times infinity.",
-"Infinity minus infinity.",
-"And three with powers, one to the infinity, zero to the zero, and infinity to the zero.",
-"When you see one, don't guess."
+"Start with three weights on a line.",
+"Take each position, times its weight, add them up, and divide by the total weight.",
+"Here it's two point four.",
+"It's an average, but the heavier ones get a bigger vote."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Here's x log x near zero. x is trying to pull it down to zero.",
-"The log is trying to drag it off to minus infinity.",
-"On the graph, it dips, then comes back up, and x wins.",
-"But how do you prove it?"
+"Now a rod that's thicker at one end.",
+"Its density is one plus x.",
+"So the area under this line is its mass, four kilograms.",
+"There's more of it on the right, so it should balance to the right of the middle."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Move the x underneath, as one over x.",
-"Now it's infinity over infinity, and we have a rule for that.",
-"Differentiate the top and bottom, tidy up, and you're left with minus x.",
-"That goes to zero."
+"So instead of adding, integrate.",
+"Position times density on top, density on the bottom.",
+"Fourteen thirds, over four.",
+"That's seven sixths.",
+"The middle was at one, so it is a bit to the right."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"With a power, take logs, because that brings the power down.",
-"This one becomes a fraction that heads for three.",
-"But that's the log of the answer.",
-"So the answer is e cubed.",
-"Don't forget to go back."
+"For a flat shape, cut it into thin upright strips.",
+"Each strip balances at its own middle, halfway up.",
+"So take each strip's area times that height.",
+"Add them, divide by the whole area, and you've got how high the balance point is."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Here's the region under root x.",
+"It's taller on the right, so the balance point should be over that way.",
+"It's at two point four, out of four.",
+"Not dramatic, but it does lean."
 ],
 "min": 0,
 "title": false
@@ -62,7 +71,7 @@
 {
 "say": [
 "Your turn.",
-"Find the limit, as x goes to infinity, of one plus two over x, all to the power x.",
+"Find the x coordinate of the balance point of the region under y equals x, from nought to three.",
 "Pause the video and work it out."
 ],
 "min": 7,
@@ -70,248 +79,73 @@
 },
 {
 "say": [
-"It's e squared.",
-"Take logs, and you get x times log of one plus two over x, which goes to two.",
-"Then undo the log."
+"It's two.",
+"The moment is the integral of x squared, which is nine.",
+"The area is nine over two.",
+"A triangle balances a third of the way from its tall side."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"People expect this one to be one.",
-"The bracket is heading for one, after all.",
-"But the power is growing at the same time, and the two pull against each other.",
-"They settle at e, about two point seven one eight."
+"This is the leaf between the line and the parabola.",
+"Its balance point is at a half, two fifths.",
+"For some thin shapes, the balance point isn't even inside.",
+"For this one it just is."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Two things blowing up, one taken from the other.",
-"Put them over the same bottom.",
-"Then split it into limits you already know.",
-"A sixth, times two, times one.",
-"So the answer is a third."
+"The area is a sixth.",
+"One moment is a twelfth, so that gives a half.",
+"The other's a fifteenth, and that gives two fifths.",
+"Two integrals, and then two divisions."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Which grows faster, x cubed or e to the x?",
-"If you only looked between two and four, you'd say x cubed, and by a lot.",
-"But a bit after four and a half, the exponential goes past for good.",
-"It always will, whatever the power."
+"For half a disc, one of them's free.",
+"It's symmetrical, so it balances on the middle line.",
+"How high?",
+"A bit under half way, about nought point four two of the radius.",
+"There's more of it near the bottom."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Now log x against root x.",
-"They both get as big as you like.",
-"But the log is so slow.",
-"At a hundred, the root is ten and the log is under five.",
-"And the gap keeps growing.",
-"Any positive power beats a log in the end."
+"Here's a beautiful shortcut from about seventeen hundred years ago.",
+"Spin a shape round an axis.",
+"The volume is its area, times the distance that its balance point travels.",
+"So for a ring doughnut, it's pi r squared, times two pi big R.",
+"Done."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"So here's the order, slowest first.",
-"Logs, powers, exponentials, then x to the x.",
-"If you know that, you can answer a lot of these at a glance.",
-"And if you took logs to get there, remember to undo them at the end."
-],
-"min": 0,
-"title": false
-}
-]
-},
-{
-"id": "cx-4-2",
-"kind": "video",
-"sig": "b377a26d",
-"json": "beyond/audio/films/cx-4-2.json",
-"mp3": "beyond/audio/films2/cx-4-2.mp3",
-"scenes": [
-{
-"say": [
-"Tiles in a bathroom.",
-"Bricks in a wall.",
-"The Alhambra in Spain.",
-"Your grandmother's curtains.",
-"There must be millions of patterns.",
-"But if you only ask how they repeat, there are seventeen.",
-"Nobody'll ever find another one.",
-"It's proved."
+"You can run it backwards too.",
+"Spin a half disc, and you get a ball.",
+"We know the ball's volume, and we know the half disc's area.",
+"So we can solve for the balance point.",
+"Four R over three pi, with no integral at all."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"What can you do to a sheet of paper without stretching it?",
-"You can shift it.",
-"You can turn it.",
-"You can flip it in a mirror.",
-"And then there's a fourth one that everybody forgets.",
-"Look at your footprints in the snow.",
-"Left, right, left, right.",
-"Each one's the mirror image of the last, one step on.",
-"That's a glide."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"Two mirrors stand at an angle of sixty degrees.",
-"You're reflected in one, and then in the other.",
-"What happens to you?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"You're turned by a hundred and twenty degrees.",
-"Twice the angle between them.",
-"And if you go on like that, you get a pretty flower with six petals.",
-"That's all there is in a kaleidoscope.",
-"Two mirrors and some rubbish."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Now look for the points that you can turn the pattern about.",
-"Half turns, you find everywhere.",
-"Thirds, in the honeycomb.",
-"Quarters, on squared paper.",
-"And sixths.",
-"But never fifths.",
-"No wallpaper in the world lets you turn it by a fifth.",
-"Isn't that odd?",
-"What's wrong with five?"
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Here's the reason, in three lines.",
-"Measure in steps of the pattern.",
-"Then a turn's a little table of whole numbers.",
-"Add up its diagonal, and you get a whole number too.",
-"But for a turn, that sum's twice the cosine of the angle.",
-"And for a fifth of a turn, that's nought point six one eight.",
-"Not whole.",
-"So, no."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"So which of these turns passes the test?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"Sixty degrees.",
-"Twice its cosine's exactly one.",
-"Forty-five doesn't work, so there's no pattern with eighths either.",
-"Only five angles in the whole world pass this test.",
-"And from these few, you can build only seventeen patterns."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"If you see a pattern, ask three questions.",
-"What's the biggest turn?",
-"Are there mirrors?",
-"And are there glides that don't lie on a mirror?",
-"That's enough.",
-"It's like finding out the name of a flower.",
-"Look at these four.",
-"They're all made of the same little figure.",
-"Only the rules are different."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"Go outside, and look at a brick wall.",
-"What's the biggest turn that it allows?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"Half a turn.",
-"After a quarter turn, all the bricks would stand on end.",
-"It has mirrors as well, upright ones and level ones.",
-"And in between, there are points where you can turn, but no mirror runs through them.",
-"So it's called cmm.",
-"Now you can greet it by its name."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"John Conway found a proof that a child can play with.",
-"Every symmetry has a price.",
-"A turn by a sixth costs five sixths.",
-"By a third, two thirds.",
-"By a half, one half.",
-"A mirror costs one.",
-"And every pattern costs exactly two euros.",
-"Not a cent more.",
-"So how many ways are there to spend two euros?",
-"Seventeen."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"In nineteen eighty-two, Dan Shechtman saw a crystal with a fivefold pattern.",
-"Impossible, said everyone.",
-"He was asked to leave his group.",
-"But the theorem only speaks about patterns that repeat.",
-"His never did.",
-"It was ordered, and it never came back to itself.",
-"In twenty eleven, he got the Nobel prize for it."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"From now on, you'll see them everywhere.",
-"On floors, on fences, on the bus.",
-"Ask for the biggest turn, look for the mirrors, and you'll know its name.",
-"There's a lab in the notes where you can paint your own.",
-"Just don't try it with five."
+"Position times weight, added up, over total weight.",
+"For a flat shape, use the middle of each strip.",
+"Look for symmetry, because it saves you half the work.",
+"And if something's being spun, think of Pappus."
 ],
 "min": 0,
 "title": false
@@ -319,890 +153,163 @@
 ]
 },
 {
-"id": "cx-4-3",
-"kind": "video",
-"sig": "09a2a80c",
-"json": "beyond/audio/films/cx-4-3.json",
-"mp3": "beyond/audio/films2/cx-4-3.mp3",
+"id": "riemann-film",
+"kind": "film",
+"sig": "a78jbq",
+"json": "riemann/audio/film.json",
+"mp3": "riemann/audio/film-2.mp3",
 "scenes": [
 {
 "say": [
-"For quadratic equations, there's a formula.",
-"You had to learn it.",
-"For degree three, there's one too.",
-"It's long.",
-"For degree four, it fills a page.",
-"And for degree five?",
-"There isn't one.",
-"Not, nobody's found it.",
-"There can't be one.",
-"And you're about to see why."
+"A prime is a whole number bigger than 1 whose only factors are 1 and itself.",
+"To find them, write out the numbers and cross off every multiple of 2",
+"then every multiple of 3, then of 5, then of 7. Whatever survives is prime.",
+"Below 100, exactly 25 numbers survive.",
+"Now walk along the number line and count. Each prime lifts the count by one step.",
+"This staircase is pi of x, the number of primes up to x. Its steps come at irregular, unpredictable places.",
+"The question behind the Riemann Hypothesis is simple to ask: what shape is this staircase?"
 ],
-"min": 0,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"Take z squared equals c.",
-"Two solutions.",
-"Now let c go for a walk.",
-"Slowly, once round nought, and back to where it was.",
-"Watch the solutions on the right.",
-"They move along.",
-"Now c's back home.",
-"The equation's exactly the same as before.",
-"But the two solutions have changed places."
+"Zoom out, and something surprising happens.",
+"Up to a hundred thousand, the staircase stops looking random and turns into a smooth curve.",
+"As a teenager in the seventeen-nineties, Gauss noticed that near x, about one number in every log x is prime.",
+"That suggests pi of x is about x over log x, the coral curve. It has the right shape, but it lags behind.",
+"Adding up that density, one over log t, gives a far better guess: the logarithmic integral, L i of x, in gold.",
+"At one million, pi of x is 78,498, while L i of x is about 78,627. The error is tiny compared with x.",
+"How big can that error ever get? That is exactly what the Riemann Hypothesis predicts."
 ],
-"min": 0,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"Your turn.",
-"So could there be a formula for the two solutions that doesn't have a root sign in it?",
-"Pause the video and choose your answer."
+"To understand primes, Euler studied sums over all the whole numbers.",
+"Add 1, plus a half, plus a third, plus a quarter, and so on. This harmonic series grows forever, but painfully slowly, like log n.",
+"Square the denominators instead, 1 plus a quarter plus a ninth, and so on, and the total settles down.",
+"In 1734, Euler proved the limit is pi squared over 6, which is 1.6449: a circle constant hiding in the whole numbers.",
+"For any power s, write zeta of s equals 1, plus 1 over 2 to the s, plus 1 over 3 to the s, and so on. This is the zeta function.",
+"It converges whenever s is bigger than 1, and blows up as s comes down to 1."
 ],
-"min": 7,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"No.",
-"With plus and minus and times and divided by, the same c always gives you the same number.",
-"When c comes home, the formula comes home.",
-"But the solutions don't.",
-"So no such formula can follow them.",
-"We've just proved that you need roots.",
-"By going for a walk."
+"Here is zeta of s drawn as bars: the nth bar has height 1 over n to the s.",
+"Multiply by 1 minus 1 over 2 to the s. That takes away every term with an even number: every even bar disappears.",
+"Multiply by 1 minus 1 over 3 to the s: the multiples of 3 that are left disappear too.",
+"Then 5, then 7. Each prime removes exactly the bars whose smallest prime factor it is.",
+"Go through every prime, and only the first bar, 1, survives.",
+"So zeta of s, multiplied by 1 minus p to the minus s for every prime p, is exactly 1.",
+"That is Euler's product: zeta is built from the primes alone. Every fact about zeta is a fact about primes."
 ],
-"min": 0,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"Your turn.",
-"And a cube root?",
-"If c goes once round nought, how far does the cube root go?",
-"Pause the video and choose your answer."
+"Riemann's great leap, in 1859, was to let s be a complex number: s equals sigma plus i t.",
+"Then each term, n to the minus s, is an arrow. Its length is n to the minus sigma, and it turns through an angle of minus t log n.",
+"Chain the arrows tip to tail. With s equal to 2, they all point the same way, and the chain ends at pi squared over 6.",
+"Raise t, and the chain curls into a spiral, but it still homes in on one point: zeta of s, in gold.",
+"Now slide sigma down to 1. The arrows shrink too slowly, and the chain circles the gold point for ever.",
+"Below 1 it spirals outwards. The sum means nothing here, yet the gold point is still there.",
+"That gold point is the value of zeta of s that the sum cannot reach. Where does it come from?"
 ],
-"min": 7,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"A third of the way.",
-"A root divides the angle.",
-"That's why roots can swap things.",
-"So roots are good at this game.",
-"If we want to beat a formula with roots in it, we need a sneakier walk."
+"Colour every point s by the direction zeta of s points in, with rings that show its size. Right of the line sigma equals 1, the sum works.",
+"But zeta is so rigid that there is only one smooth way to continue it. Here it is, across the whole plane.",
+"The bright point at s equals 1 is a pole: there, zeta of s shoots off to infinity.",
+"Every colour meets at minus 2, minus 4, minus 6, and so on: the trivial zeros, where zeta of s is zero.",
+"Between sigma equals 0 and sigma equals 1 lies the critical strip. Let's travel up it.",
+"At height 14.13, all the colours meet again: a zero. Then at 21.02, 25.01, 30.42, and on.",
+"Every one of them sits exactly on the line sigma equals a half."
 ],
-"min": 0,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"Here it is.",
-"Take two walks.",
-"Do the first, then the second.",
-"Then the first one backwards, and the second one backwards.",
-"What does any root do?",
-"It turns by something, then by something else, then back, and back.",
-"So it's home again.",
-"Always.",
-"With this walk, no simple root notices anything."
+"Ride up the line s equals a half plus i t, and watch where zeta of s goes.",
+"The value traces a looping path. Each time it passes through 0, we have found a zero.",
+"The first comes at t equals 14.1347, then 21.022, then 25.0108.",
+"On the right is Hardy's function, Z of t. It is real, and its size equals the size of zeta of a half plus i t, so its sign changes are the zeros.",
+"Each time Z crosses the axis, the path on the left passes through the origin.",
+"Up to height 50 there are ten zeros, and every one is exactly on the line."
 ],
-"min": 0,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"Now degree five.",
-"Do the sneaky walk.",
-"Two walks, and then both of them backwards.",
-"Watch the solutions.",
-"Two swap.",
-"Then another two.",
-"And then back, but the order's got mixed up.",
-"And at the end, c's at home, every simple root's at home.",
-"But three of the solutions aren't.",
-"They've moved on, in a ring."
+"Riemann proved that the zeros in the strip come in mirror images.",
+"Zeta of the conjugate is the conjugate of zeta, so the zeros reflect across the real axis.",
+"His functional equation, xi of s equals xi of 1 minus s, reflects them across the line sigma equals a half as well.",
+"So if a zero ever strayed off the line, say at 0.8 plus 29 i, it would bring three partners: 0.8 minus 29 i, 0.2 plus 29 i, and 0.2 minus 29 i.",
+"The Riemann Hypothesis says this never happens.",
+"Every non-trivial zero of zeta has real part exactly a half."
 ],
-"min": 0,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"Your turn.",
-"For turns about a point, the order doesn't matter.",
-"For swapping things, it does.",
-"So what does that mean?",
-"Pause the video and choose your answer."
+"Why should the primes care where zeta is zero? Because of Riemann's explicit formula.",
+"Count primes with weights: psi of x adds log p for every prime power, p to the k, up to x. Its jumps sit on the primes.",
+"The smooth main term of the formula is simply x. Now add one wave for each zero.",
+"The zero a half plus i gamma gives a wave that wobbles like the cosine of gamma log x, with size about root x over gamma.",
+"One zero, then two, then ten: corners start to appear.",
+"With hundreds of zeros the waves conspire to build the staircase, step by step, exactly at the primes.",
+"The primes are the music; the zeros are its notes."
 ],
-"min": 7,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"A formula with simple roots can't keep up.",
-"It's at home, and they aren't.",
-"That's true for degree three as well.",
-"And that's why the formula there has roots inside of roots.",
-"It needs a second layer.",
-"So let's be even sneakier."
+"A zero with real part beta makes a wave of size about x to the power beta.",
+"On the critical line, beta is a half, so every wave grows no faster than root x.",
+"In gold is the gap between Gauss's guess and the truth, l i of x minus pi of x, for x up to a million, on a log scale.",
+"If R H is true, that gap stays inside the green band, root x log x over 8 pi, for every x from two thousand six hundred and fifty-seven on. That is Schoenfeld, in 1976.",
+"One zero off the line, at 0.8 plus 29 i, would add the coral wave, of size x to the 0.8. It bursts straight out of the band.",
+"So R H says the primes are as regular as they could possibly be: the error is about root x, and no bigger."
 ],
-"min": 0,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"Make a sneaky walk out of sneaky walks.",
-"That fools two layers of roots.",
-"Out of those, another one.",
-"That fools three.",
-"But for two, three or four solutions, this runs dry after a while.",
-"At some point nothing moves any more.",
-"That's when the formula wins.",
-"And the depth tells you how many layers it needs."
+"So what do we actually know?",
+"No zeros to the right of sigma equals 1: Euler's product rules them out.",
+"None on the line sigma equals 1 itself: Hadamard and de la Vallée Poussin, 1896. That proves the Prime Number Theorem.",
+"Hardy, 1914: infinitely many zeros lie on the critical line.",
+"Selberg showed a positive proportion do; Levinson, more than a third; Conrey, more than two-fifths; and since 2020, more than five-twelfths.",
+"Computers have checked the first ten trillion zeros. Every one is on the line.",
+"But 41.7 percent is not 100 percent, and ten trillion is not infinity.",
+"The last step waited until November 2026: a proof by Levent Alpöge, working with Claude, checked line by line by computer."
 ],
-"min": 0,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"Now five.",
-"Take a ring of three.",
-"And another ring of three, that shares just one with the first.",
-"For that, you need five things.",
-"Do the sneaky trick with them.",
-"And what do you get?",
-"A ring of three.",
-"The same kind of thing again.",
-"So you can go on, and on.",
-"It never runs dry."
+"Look at the gaps between neighbouring zeros, scaled so the average gap is 1.",
+"Here are the first thousand zeros, computed on this page as you watch.",
+"If the zeros were scattered at random, tiny gaps would be the most common: the dashed curve.",
+"Instead, the zeros repel each other. Their gaps follow the gold curve",
+"the same curve that describes the energy levels of heavy atomic nuclei, from random matrix theory.",
+"Montgomery and Dyson noticed this over tea in 1972. It hints that the zeros are the energy levels of some hidden system.",
+"If that system were found, and shown to have real energies, R H would follow. That is the Hilbert Polya dream."
 ],
-"min": 0,
-"title": false
+"hold": 0
 },
 {
 "say": [
-"Your turn.",
-"Somebody comes along with a formula for degree five.",
-"It has seven layers of roots inside of roots.",
-"What do you say?",
-"Pause the video and choose your answer."
+"In 1859, Riemann wrote that it is very probable that all the zeros lie on the line.",
+"He added that he had set the search for a proof aside.",
+"In 1900 Hilbert put it on his list of the great problems for the new century.",
+"In 2000 the Clay Mathematics Institute offered a million dollars for a proof.",
+"On the 20th of November 2026, Levent Alpöge announced a proof, found working with the AI Claude, and checked by the Lean proof assistant.",
+"Mathematicians are now reading it, to understand why it is true. Below, every step you have just seen is explained."
 ],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"You go for a walk that's seven layers deep.",
-"Everything in their formula comes home.",
-"The solutions don't.",
-"So it's wrong.",
-"You don't even have to read it.",
-"And if they come back with a hundred layers, you go a hundred layers deep."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"The solutions are there, all five of them.",
-"You can calculate them as exactly as you like.",
-"Only, you can't write them down with roots.",
-"Abel proved it when he was twenty-one.",
-"Galois found out the reason behind it, and died in a duel at twenty.",
-"And you've just understood it.",
-"Not bad for one film."
-],
-"min": 0,
-"title": false
-}
-]
-},
-{
-"id": "la-2-1",
-"kind": "video",
-"sig": "1d9d30ce",
-"json": "beyond/audio/films/la-2-1.json",
-"mp3": "beyond/audio/films2/la-2-1.mp3",
-"scenes": [
-{
-"say": [
-"Four numbers in a box.",
-"That's how most people meet a matrix, and honestly, it looks like the most boring thing in mathematics.",
-"But watch what happens when you let those four numbers loose on the plane."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Start with an ordinary grid.",
-"The green arrow is one step to the right, and the rose arrow is one step up.",
-"Every point is just some amount of green plus some amount of rose.",
-"This gold one is three greens and two roses."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Here's the trick.",
-"Pick up the green arrow and drop it somewhere new.",
-"Then do the same with the rose one.",
-"Now ask the whole grid to follow, so that three greens and two roses is still three greens and two roses.",
-"The gold arrow has no choice.",
-"It has to land right there."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Write the two landing places side by side, as columns, and you have built a matrix.",
-"Multiplying it by a vector means exactly what we just did.",
-"Take three of the first column and two of the second.",
-"Three minus two is one, and three plus four is seven."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"So here is the only sentence you need to remember.",
-"The columns of a matrix tell you where the two basic arrows land.",
-"Look at this one.",
-"The first column says that green stays put.",
-"The second says that rose leans over to the right.",
-"That is a shear."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"Which matrix turns the plane by ninety degrees, anticlockwise?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"It's the second one.",
-"The arrow that pointed right swings up, so the first column is zero, one.",
-"The arrow that pointed up swings to the left, so the second column is minus one, zero."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"The same question works for every angle.",
-"Turn the green arrow and its tip is at cosine, sine.",
-"The rose arrow is a quarter turn ahead, so it lands at minus sine, cosine.",
-"Nobody has to memorise the rotation matrix.",
-"You just ask where the arrows go."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Not every movement is a matrix.",
-"The grid lines have to stay straight, parallel and evenly spaced, and the origin has to stay where it is.",
-"If you bend the grid, or slide the whole thing sideways, no matrix can do that."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Some matrices do something drastic.",
-"Here both columns point along the same line.",
-"So the green arrow and the rose arrow end up on top of each other, and the whole plane is squashed flat.",
-"Once that happens you can't undo it.",
-"Remember this one, because it comes back in every topic."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"A matrix sends one, zero to two, one.",
-"It sends one, one to one, three.",
-"Where does it send zero, one?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"Up is the same as one, one take away one, zero.",
-"The map respects that, so take the two landing places away as well.",
-"One minus two is minus one, and three minus one is two."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Okay, let's put it all together.",
-"A matrix is a movement.",
-"Its columns are where the basic arrows land.",
-"And multiplying by a vector means following the same recipe with the new arrows.",
-"Next time you see four numbers in a box, try to see the grid move."
-],
-"min": 0,
-"title": false
-}
-]
-},
-{
-"id": "ps-2-2",
-"kind": "video",
-"sig": "1ade4e99",
-"json": "beyond/audio/films/ps-2-2.json",
-"mp3": "beyond/audio/films2/ps-2-2.mp3",
-"scenes": [
-{
-"say": [
-"Seven to the power two thousand and twenty-six.",
-"That number has more than a thousand seven hundred digits.",
-"And I'll tell you the last one in ten seconds.",
-"You will too, in about five minutes."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"You only need the last digit to work out the next one.",
-"Start with seven.",
-"Seven sevens are forty-nine, so nine.",
-"Then three.",
-"Then one.",
-"And one times seven is seven, so you're back where you started.",
-"It goes round for ever, in fours."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"So what's the last digit of seven to the power two thousand and twenty-six?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"Nine.",
-"Two thousand and twenty-six leaves two when you divide by four.",
-"So go to the second place in the circle.",
-"You've just said something true about a number that nobody will ever write by hand."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Now remainders when you divide by seven.",
-"Start at one, and keep multiplying by three.",
-"Three.",
-"Then nine, which leaves two.",
-"Six.",
-"Four.",
-"Five.",
-"And back to one.",
-"You visited everybody except nought, and it took six steps."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Is that luck?",
-"No.",
-"Take any prime p, and any number that p doesn't divide.",
-"Raise it to the power p minus one, and you're always back at one.",
-"Pierre de Fermat wrote that in a letter, in sixteen forty."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Take the numbers one to six, and multiply each of them by three.",
-"Look at the remainders.",
-"They're the same six numbers, in another order.",
-"So both rows have the same product.",
-"But the lower one has six extra threes in it.",
-"So six threes multiplied must count as one."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"What does five to the power two thousand and twenty-six leave, when you divide by thirteen?",
-"Every twelve fives count as one.",
-"So throw them away.",
-"Ten fives are left.",
-"And five squared is twenty-five, which is minus one.",
-"The answer is minus one, so twelve."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"What's the remainder when two to the power a hundred is divided by eleven?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"One.",
-"Eleven is prime, so two to the tenth counts as one.",
-"And a hundred is ten of those tens.",
-"One to the power ten is still one."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"What if you don't divide by a prime?",
-"Then count the numbers that share no factor with yours.",
-"Euler showed that this number does the same job.",
-"For a hundred it's forty.",
-"So for odd numbers that don't end in five, the last two digits come round again after forty steps.",
-"Sometimes even sooner."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Here's a puzzle from an old Chinese book.",
-"In rows of three, two soldiers are left over.",
-"In rows of five, three.",
-"In rows of seven, two.",
-"How many are there?",
-"Threes and sevens both leave two, so jump in steps of twenty-one from two.",
-"You land on twenty-three, and that leaves three by five."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"And what's it good for?",
-"Take two huge primes, and tell everybody their product.",
-"Anyone can lock a message with one power.",
-"To unlock it, you need another power, and to find that, you must know the two primes.",
-"Nobody can work them out.",
-"For three hundred years this was pure play.",
-"Now it guards your money."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"One last check.",
-"You're working modulo a prime p.",
-"What may you do with the exponent?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"Reduce it modulo p minus one.",
-"The base goes modulo p.",
-"The exponent goes modulo the length of the circle.",
-"Mixing those two up is the most common mistake in this whole topic."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"So when you see a monster of a power, don't be afraid of it.",
-"Find out how long the circle is.",
-"Divide the exponent by that, and keep the remainder.",
-"Then you've got a small power, and you can do that one in your head."
-],
-"min": 0,
-"title": false
-}
-]
-},
-{
-"id": "ps-4-2",
-"kind": "video",
-"sig": "bb8ca6c3",
-"json": "beyond/audio/films/ps-4-2.json",
-"mp3": "beyond/audio/films2/ps-4-2.mp3",
-"scenes": [
-{
-"say": [
-"How high is that tree?",
-"Nobody's going to climb it.",
-"You hold up a stick, compare two shadows, and you know.",
-"Two triangles with the same shape, and one of them you can measure.",
-"That's all we need today."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Two triangles are similar if they've got the same angles.",
-"Then all lengths are multiplied by the same number.",
-"Here it's two.",
-"And the area?",
-"It's not twice as big.",
-"The small one fits in four times.",
-"Lengths by two, area by four."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Take a right-angled triangle, and drop the height on the long side.",
-"Look at the angles.",
-"The two small triangles have the same angles as the big one.",
-"So all three have the same shape.",
-"And two lovely formulas fall out, without any work."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"The height cuts the long side into four and nine.",
-"How long is it?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"Six.",
-"The square of the height is four times nine.",
-"That's the geometric mean of the two pieces.",
-"And in case you've seen the lecture on inequalities, it's the very same picture."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Here's a trick that looks like nothing.",
-"Put a point D on the side B C, and join it to A.",
-"The two triangles have the same height.",
-"So their areas are in the same ratio as the pieces of the side.",
-"Slide D along.",
-"You can now turn a question about lengths into a question about areas."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Suppose that line cuts the angle at A in half.",
-"Then D is equally far from both sides.",
-"So work out the two areas again, this time with those sides as the base.",
-"The distance cancels.",
-"The side B C is divided in the same ratio as the two other sides."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"A B is six, A C is nine, B C is ten, and A D cuts the angle in half.",
-"How long is B D?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"Four.",
-"The ratio is six to nine, so two to three.",
-"Two fifths of ten is four.",
-"It isn't the middle, unless the two sides are equal."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Draw a line from each corner to the opposite side.",
-"Usually the three make a little triangle.",
-"But sometimes they all go through one point.",
-"When?",
-"Multiply the three ratios as you walk round the triangle.",
-"They meet in one point exactly when you get one.",
-"That's Ceva's theorem."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Now watch how much you get for that.",
-"The medians cut each side in half, so all the ratios are one.",
-"They meet.",
-"The bisectors divide the sides like the neighbours, and everything cancels.",
-"They meet.",
-"The heights do as well.",
-"Three theorems, each in one line."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"And here's how Archimedes would do it.",
-"D cuts B C as one to two, and E is the middle of C A.",
-"Hang two weights at B, one at C, and one at A.",
-"Then B and C balance at D.",
-"A and C balance at E.",
-"So the whole thing balances at P, where the lines cross.",
-"Three at D, against one at A."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"A triangle has the sides thirteen, fourteen and fifteen, and its area is eighty-four.",
-"What's the radius of the circle inside?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"Four.",
-"Join the centre to the corners.",
-"You get three triangles, and all of them have the radius as their height.",
-"So the area is the radius times half of the way round.",
-"Eighty-four over twenty-one."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"So look for equal angles, and write the corners in matching order.",
-"Then the ratios write themselves.",
-"If that doesn't help, compare areas that share a height.",
-"And if you're asked whether three lines meet in one point, walk round the triangle and multiply."
-],
-"min": 0,
-"title": false
-}
-]
-},
-{
-"id": "rq-2-1",
-"kind": "video",
-"sig": "53f9432b",
-"json": "beyond/audio/films/rq-2-1.json",
-"mp3": "beyond/audio/films2/rq-2-1.mp3",
-"scenes": [
-{
-"say": [
-"Your head's older than your feet.",
-"Really.",
-"Not by much, but you can measure it.",
-"Clocks run faster when they're higher up.",
-"And that's not a side effect of gravity.",
-"That's what gravity is.",
-"By the end of this, you'll see why an apple falls."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Einstein imagined somebody falling off a roof.",
-"While they fall, they don't feel any weight.",
-"Let go of a coin, and it floats beside you.",
-"And now the other way round.",
-"In a rocket that gets faster and faster, you're pressed to the floor.",
-"Just like at home.",
-"So who can tell the difference?"
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"A flash goes across the rocket.",
-"From outside, it runs dead straight, and the rocket moves up past it.",
-"So from inside, it bends down.",
-"But a room at home is just the same.",
-"So here, too, light has to fall.",
-"In your room it's less than the size of an atom.",
-"Near a star, you can see it."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Now send flashes from the floor of the rocket to the top.",
-"While they're on their way, the top runs away.",
-"So they arrive further apart.",
-"The person up there says, your clock's slow.",
-"And at home it has to be the same.",
-"The higher clock runs faster."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"The satellites that tell your phone where you are gain thirty-eight millionths of a second a day.",
-"What if nobody corrected for it?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"After one day your map would be eleven kilometres off.",
-"They're fast, so they lose a bit.",
-"But they're high up, so they gain even more.",
-"Somebody had to set these clocks wrong before the launch, so that they'd be right up there."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"Remember the twins.",
-"The straight way has the longest time.",
-"So throw a ball up, and catch it again after two seconds.",
-"Which way gives its clock the most time?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"Up a bit, and back.",
-"High up, clocks are faster, so it's good to go up.",
-"But if you race, your clock gets slow.",
-"So there's a best way in between.",
-"Work it out, and it's a parabola.",
-"The ball doesn't get pulled.",
-"It just takes the way on which it gets oldest."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Try all the parabolas.",
-"The letter a says how high you throw.",
-"The gain from being high goes up with a.",
-"The loss from being fast goes with a squared.",
-"The best one's in the middle.",
-"And that's exactly how things fall.",
-"Four hundred years old, and now from nothing but clocks."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"How slowly does a clock run near a star?",
-"Here's the curve.",
-"Far away, full speed.",
-"Closer in, slower and slower.",
-"And at one distance it goes down to nought.",
-"For the Earth that'd be nine millimetres from the centre.",
-"But what if something's really that small?"
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Your turn.",
-"In the space station everything floats.",
-"So there's no gravity up there.",
-"Right?",
-"Pause the video and choose your answer."
-],
-"min": 7,
-"title": false
-},
-{
-"say": [
-"Wrong.",
-"It's still about ninety per cent.",
-"They float because they're falling.",
-"All the time, round the Earth, and always past it.",
-"They're the ones with the straight way.",
-"You, on your chair, are the one who's being pushed."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"If you can make gravity vanish by falling, is there anything left?",
-"Yes.",
-"In a very big falling room, two balls drift together, because each falls towards the middle of the Earth.",
-"You can't get rid of that.",
-"That's the curvature of spacetime.",
-"It pulls the sea up twice a day."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"So matter tells spacetime how to bend.",
-"And spacetime tells matter how to move.",
-"An apple falls because down here time runs a bit more slowly than up there.",
-"That's all.",
-"And next time, we'll go where time nearly stands still."
-],
-"min": 0,
-"title": false
+"hold": 0
 }
 ]
 }
