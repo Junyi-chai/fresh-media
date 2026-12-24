@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      matrix: { share: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] }
+      matrix: { share: [0, 1, 2, 3, 4, 5] }
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false, sparse-checkout: .beyond-voice }
@@ -48,6 +48,6 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { path: /tmp/got, merge-multiple: true }
       - run: |
-          cp -r /tmp/got/mp3/. .; rm -rf .beyond-voice/made; mkdir -p .beyond-voice/made; cp -r /tmp/got/json /tmp/got/report-*.json .beyond-voice/made/
+          cp -r /tmp/got/mp3/. .; rm -rf .beyond-voice/made2; mkdir -p .beyond-voice/made2; cp -r /tmp/got/json /tmp/got/report-*.json .beyond-voice/made2/
           git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add --sparse beyond riemann .beyond-voice/made && git commit -qm 'Beyond: narration' && git pull -q --rebase && git push origin HEAD:claude/project-thread-nya30t
+          git add --sparse beyond .beyond-voice/made2 && git commit -qm 'Beyond: narration' && git pull -q --rebase && git push origin HEAD:claude/project-thread-nya30t
