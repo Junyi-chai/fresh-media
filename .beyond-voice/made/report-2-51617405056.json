@@ -1,0 +1,189 @@
+[
+{
+"video": "ps-2-2",
+"text": "Seven to the power two thousand and twenty-six. That number has more than a thousand seven hundred digits. And I'll tell you the last one in ten seconds. You will too, in about five minutes.",
+"heard": " 7 to the power 2026, that number has more than a thousand seven hundred digits and I'll  tell you the last one in 10 seconds you will too in about 5 minutes.",
+"off": 0.08,
+"sure": 0.96,
+"rate": 18.3,
+"extra": 0.16,
+"goes": 5,
+"bad": 0.08
+},
+{
+"video": "ps-2-2",
+"text": "You only need the last digit to work out the next one. Start with seven. Seven sevens are forty-nine, so nine. Then three. Then one. And one times seven is seven, so you're back where you started. It goes round for ever, in fours.",
+"heard": " You only need the last digit to work out the next one.  Start with 7.  7 7's are 49, so 9, then 3, then 1, and 1 times 7 is 7, so you're back where you started.  It goes round forever, in 4's.",
+"off": 0.01,
+"sure": 0.89,
+"rate": 15.8,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "ps-2-2",
+"text": "Your turn. So what's the last digit of seven to the power two thousand and twenty-six? Pause the video and choose your answer.",
+"heard": " Your turn. So what's the last digit of 7 to the power 2026?  Pause the video and choose your answer.",
+"off": 0.11,
+"sure": 0.93,
+"rate": 16.5,
+"extra": 0.02,
+"goes": 5,
+"bad": 0.11
+},
+{
+"video": "ps-2-2",
+"text": "Nine. Two thousand and twenty-six leaves two when you divide by four. So go to the second place in the circle. You've just said something true about a number that nobody will ever write by hand.",
+"heard": " 9. 2026 leaves 2 when you divide by 4, so go to the second place in the circle.  You've just said something true about a number that nobody will ever write by hand.",
+"off": 0.07,
+"sure": 0.94,
+"rate": 17.3,
+"extra": 0.13,
+"goes": 5,
+"bad": 0.07
+},
+{
+"video": "ps-2-2",
+"text": "Now remainders when you divide by seven. Start at one, and keep multiplying by three. Three. Then nine, which leaves two. Six. Four. Five. And back to one. You visited everybody except nought, and it took six steps.",
+"heard": " Now remainders when you divide by 7, start at 1 and keep multiplying by 3, 3, then 9 which leaves 2, 6, 4, 5 and back to 1.  You visited everybody except naught and it took 6 steps.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 15.0,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-2-2",
+"text": "Is that luck? No. Take any prime p, and any number that p doesn't divide. Raise it to the power p minus one, and you're always back at one. Pierre de Fermat wrote that in a letter, in sixteen forty.",
+"heard": " Is that luck? No. Take any prime p and any number that p doesn't divide,  raise it to the power p-1 and you're always back at 1.  Pierre de Fermat wrote that in a letter in 1640",
+"off": 0.0,
+"sure": 0.96,
+"rate": 16.1,
+"extra": 0.34,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-2-2",
+"text": "Take the numbers one to six, and multiply each of them by three. Look at the remainders. They're the same six numbers, in another order. So both rows have the same product. But the lower one has six extra threes in it. So six threes multiplied must count as one.",
+"heard": " Take the numbers 1 to 6 and multiply each of them by 3.  Look at the remainders, they're the same 6 numbers in another order,  so both rows have the same product, but the lower one has 6 extra 3s in it,  so 6 3s multiplied must count as 1.",
+"off": 0.0,
+"sure": 0.85,
+"rate": 17.0,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-2-2",
+"text": "What does five to the power two thousand and twenty-six leave, when you divide by thirteen? Every twelve fives count as one. So throw them away. Ten fives are left. And five squared is twenty-five, which is minus one. The answer is minus one, so twelve.",
+"heard": " What does 5 to the power 2026 leave when you divide by 13?  Every 12 fives count as 1, so throw them away.  10 fives are left and 5 squared is 25, which is minus 1.  The answer is minus 1, so 12.",
+"off": 0.06,
+"sure": 0.94,
+"rate": 16.6,
+"extra": 0.1,
+"goes": 1,
+"bad": 0.06
+},
+{
+"video": "ps-2-2",
+"text": "Your turn. What's the remainder when two to the power a hundred is divided by eleven? Pause the video and choose your answer.",
+"heard": " Your turn. What's the remainder when 2 to the power 100 is divided by 11?  Pause the video and choose your answer.",
+"off": 0.03,
+"sure": 0.95,
+"rate": 17.2,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.03
+},
+{
+"video": "ps-2-2",
+"text": "One. Eleven is prime, so two to the tenth counts as one. And a hundred is ten of those tens. One to the power ten is still one.",
+"heard": " 1, 11 is prime, so 2 to the tenth counts as 1, and a hundred is ten of those tens, 1  to the power 10 is still 1.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 14.5,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-2-2",
+"text": "What if you don't divide by a prime? Then count the numbers that share no factor with yours. Euler showed that this number does the same job. For a hundred it's forty. So for odd numbers that don't end in five, the last two digits come round again after forty steps. Sometimes even sooner.",
+"heard": " What if you don't divide by a prime, then count the numbers that share no factor with yours?  Euler showed that this number does the same job.  For 100, it's 40.  So for odd numbers that don't end in 5, the last two digits come round again after 40 steps, sometimes even sooner.",
+"off": 0.01,
+"sure": 0.93,
+"rate": 17.1,
+"extra": 0.19,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "ps-2-2",
+"text": "Here's a puzzle from an old Chinese book. In rows of three, two soldiers are left over. In rows of five, three. In rows of seven, two. How many are there? Threes and sevens both leave two, so jump in steps of twenty-one from two. You land on twenty-three, and that leaves three by five.",
+"heard": " Here's a puzzle from an old Chinese book.  In rows of three, two soldiers are left over.  In rows of five, three.  In rows of seven, two.  How many are there?  Threes and sevens both leave two,  so jump in steps of 21 from two.  You land on 23 and that leaves three by five.",
+"off": 0.0,
+"sure": 0.89,
+"rate": 15.8,
+"extra": 0.12,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-2-2",
+"text": "And what's it good for? Take two huge primes, and tell everybody their product. Anyone can lock a message with one power. To unlock it, you need another power, and to find that, you must know the two primes. Nobody can work them out. For three hundred years this was pure play.",
+"heard": " And what's it good for?  Take two huge primes and tell everybody their product.  Anyone can lock a message with one power.  To unlock it, you need another power and to find that, you must know the two primes.  Nobody can work them out.  For 300 years, this was pure play.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 17.0,
+"extra": 0.39,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-2-2",
+"text": "Now it guards your money.",
+"heard": " Now it guards your money.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 18.9,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-2-2",
+"text": "Your turn. One last check. You're working modulo a prime p. What may you do with the exponent? Pause the video and choose your answer.",
+"heard": " Your turn. One last check. Your working modulo a prime p.  What may you do with the exponent? Pause the video and choose your answer.",
+"off": 0.01,
+"sure": 0.91,
+"rate": 15.9,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "ps-2-2",
+"text": "Reduce it modulo p minus one. The base goes modulo p. The exponent goes modulo the length of the circle. Mixing those two up is the most common mistake in this whole topic.",
+"heard": " Reduce it modulo p-1, the base goes modulo p, the exponent goes modulo the length of the circle,  mixing those two up is the most common mistake in this whole topic.",
+"off": 0.0,
+"sure": 0.9,
+"rate": 16.2,
+"extra": 0.31,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "ps-2-2",
+"text": "So when you see a monster of a power, don't be afraid of it. Find out how long the circle is. Divide the exponent by that, and keep the remainder. Then you've got a small power, and you can do that one in your head.",
+"heard": " So when you see a monster of a power, don't be afraid of it.  Find out how long the circle is, divide the exponent by that, and keep the remainder.  Then you've got a small power and you can do that one in your head.",
+"off": 0.0,
+"sure": 0.99,
+"rate": 17.9,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.0
+}
+]

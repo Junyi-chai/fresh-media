@@ -1,0 +1,145 @@
+[
+{
+"video": "la-2-1",
+"text": "Four numbers in a box. That's how most people meet a matrix, and honestly, it looks like the most boring thing in mathematics. But watch what happens when you let those four numbers loose on the plane.",
+"heard": " Four numbers in a box. That's how most people meet a matrix.  And honestly, it looks like the most boring thing in mathematics.  But watch what happens when you let those four numbers loose on the plane.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 17.8,
+"extra": 0.21,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "Start with an ordinary grid. The green arrow is one step to the right, and the rose arrow is one step up. Every point is just some amount of green plus some amount of rose. This gold one is three greens and two roses.",
+"heard": " Start with an ordinary grid. The green arrow is one step to the right and the rose arrow is one step up.  Every point is just some amount of green plus some amount of rose. This gold one is three greens and two roses.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 15.8,
+"extra": 0.44,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "Here's the trick. Pick up the green arrow and drop it somewhere new. Then do the same with the rose one. Now ask the whole grid to follow, so that three greens and two roses is still three greens and two roses. The gold arrow has no choice. It has to land right there.",
+"heard": " Here's the trick. Pick up the green arrow and drop it somewhere new.  Then do the same with the rose one.  Now ask the whole grid to follow so that three greens and two roses is still three greens and two roses.  The gold arrow has no choice. It has to land right there.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 16.5,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "Write the two landing places side by side, as columns, and you have built a matrix. Multiplying it by a vector means exactly what we just did. Take three of the first column and two of the second. Three minus two is one, and three plus four is seven.",
+"heard": " Write the two landing places side by side as columns and you have built a matrix.  Multiplying it by a vector means exactly what we just did.  Take three of the first column and two of the second.  Three minus two is one and three plus four is seven.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 16.2,
+"extra": 0.43,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "So here is the only sentence you need to remember. The columns of a matrix tell you where the two basic arrows land. Look at this one. The first column says that green stays put. The second says that rose leans over to the right. That is a shear.",
+"heard": " So here is the only sentence you need to remember.  The columns of a matrix tell you where the two basic arrows land.  Look at this one.  The first column says that green stays put.  The second says that rose leans over to the right.  That is a shear.",
+"off": 0.0,
+"sure": 0.9,
+"rate": 17.3,
+"extra": 0.13,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "Your turn. Which matrix turns the plane by ninety degrees, anticlockwise? Pause the video and choose your answer.",
+"heard": " Your turn. Which matrix turns the plane by 90 degrees?  Anti-clockwise. Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 15.3,
+"extra": 0.37,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "It's the second one. The arrow that pointed right swings up, so the first column is zero, one. The arrow that pointed up swings to the left, so the second column is minus one, zero.",
+"heard": " It's the second one. The arrow that pointed right swings up, so the first column is zero one.  The arrow that pointed up swings to the left, so the second column is minus one zero.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 16.6,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "The same question works for every angle. Turn the green arrow and its tip is at cosine, sine. The rose arrow is a quarter turn ahead, so it lands at minus sine, cosine. Nobody has to memorise the rotation matrix. You just ask where the arrows go.",
+"heard": " The same question works for every angle.  Turn the green arrow and its tip is at cosine.  Sine.  The rose arrow is a quarter turn ahead so it lands at minus sine cosine.  Nobody has to memorize the rotation matrix.  You just ask where the arrows go.",
+"off": 0.01,
+"sure": 0.93,
+"rate": 16.4,
+"extra": 0.16,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "la-2-1",
+"text": "Not every movement is a matrix. The grid lines have to stay straight, parallel and evenly spaced, and the origin has to stay where it is. If you bend the grid, or slide the whole thing sideways, no matrix can do that.",
+"heard": " Not every movement is a matrix. The grid lines have to stay straight, parallel and evenly spaced  and the origin has to stay where it is. If you bend the grid or slide the whole thing sideways,  no matrix can do that.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 16.1,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "Some matrices do something drastic. Here both columns point along the same line. So the green arrow and the rose arrow end up on top of each other, and the whole plane is squashed flat. Once that happens you can't undo it. Remember this one, because it comes back in every topic.",
+"heard": " Some matrices do something drastic.  Here both columns point along the same line.  So the green arrow and the rose arrow end up on top of each other  and the whole plane is squashed flat.  Once that happens, you can't undo it.  Remember this one because it comes back in every topic.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 16.7,
+"extra": 0.43,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "Your turn. A matrix sends one, zero to two, one. It sends one, one to one, three. Where does it send zero, one? Pause the video and choose your answer.",
+"heard": " Your turn. A matrix sends 1, 0 to 2, 1. It sends 1, 1 to 1, 3.  Where does it send 0, 1? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.92,
+"rate": 12.9,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "Up is the same as one, one take away one, zero. The map respects that, so take the two landing places away as well. One minus two is minus one, and three minus one is two.",
+"heard": " Up is the same as 1, 1 take away 1, 0.  The map respects that, so take the two landing places away as well.  1-2 is minus 1 and 3-1 is 2.",
+"off": 0.0,
+"sure": 0.81,
+"rate": 15.0,
+"extra": 0.06,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-2-1",
+"text": "Okay, let's put it all together. A matrix is a movement. Its columns are where the basic arrows land. And multiplying by a vector means following the same recipe with the new arrows. Next time you see four numbers in a box, try to see the grid move.",
+"heard": " Okay, let's put it all together.  A matrix is a movement.  Its columns are where the basic arrows land,  and multiplying by a vector means following the same recipe with the new arrows.  Next time you see four numbers in a box, try to see the grid move.",
+"off": 0.0,
+"sure": 0.91,
+"rate": 16.0,
+"extra": 0.23,
+"goes": 1,
+"bad": 0.0
+}
+]
