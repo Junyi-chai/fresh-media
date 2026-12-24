@@ -14,8 +14,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include: [{t: a-}, {t: b-, q: dit}, {t: c-, q: all}, {t: d-, q: all, s: 6}, {t: e-, s: 6}]
-    env: { TAG: '${{ matrix.t }}', QUANT: '${{ matrix.q }}', STEPS: '${{ matrix.s }}', VOICES: UK_George, MODES: para }
+        include: [{t: f-, v: US_Emma, x: trial}, {t: g-, v: UK_Charlotte, x: trial}, {t: h-, v: UK_George, x: names}, {t: i-, v: US_Emma, x: names}]
+    env: { TAG: '${{ matrix.t }}', QUANT: dit, VOICES: '${{ matrix.v }}', MODES: para }
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false, sparse-checkout: .beyond-voice }
@@ -31,12 +31,15 @@ jobs:
           /tmp/v/bin/huggingface-cli download inclusionAI/Ming-3.0-tts-0.5b --local-dir /tmp/model > /dev/null
           lscpu | grep -E 'Model name|^CPU\(s\)'
       - name: Speak
-        run: /tmp/v/bin/python .beyond-voice/trial.py /tmp/ming /tmp/model .beyond-voice/trial.json /tmp/out 2>&1 | grep -v 'it/s\|| INFO' 
+        run: /tmp/v/bin/python .beyond-voice/trial.py /tmp/ming /tmp/model .beyond-voice/${{ matrix.x }}.json /tmp/out 2>&1 | grep -v 'it/s\|| INFO' 
       - name: Measure
         run: |
           python -m venv /tmp/m && /tmp/m/bin/pip -q install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           /tmp/m/bin/pip -q install librosa faster-whisper jiwer soundfile
-          /tmp/m/bin/python .beyond-voice/measure.py .beyond-voice/trial.json /tmp/out
+          /tmp/m/bin/python .beyond-voice/measure.py .beyond-voice/${{ matrix.x }}.json /tmp/out
+      - name: Get ffmpeg
+        if: always()
+        run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
       - name: Keep the sound
         if: always()
         run: |
