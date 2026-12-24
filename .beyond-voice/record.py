@@ -46,6 +46,9 @@ def take(say, video):
         bad = e + max(0, .55 - min(sure)) + (1 if extra > .9 or not 7 < rate < 26 else 0)
         if best is None or bad < best[0]: best = (bad, a, t, dict(video=video, text=text, heard=h, off=round(e, 2), sure=round(min(sure), 2), rate=round(rate, 1), extra=round(extra, 2), goes=go + 1))
         if bad <= max(.06, 2.5 / len(''.join(want))): break
+    if best is None or (len(say) > 1 and best[3]['sure'] < .65):      # still skipping words: speak it in two halves
+        h = (len(say) + 1) // 2
+        if len(say) > 1: return take(say[:h], video) + take(say[h:], video)
     bad, a, t, r = best; r['goes'] = go + 1; r['bad'] = round(bad, 2); REPORT.append(r)
     cuts = [0]
     for (_, e), (s, _) in zip(t, t[1:]):           # cut where it is quietest between two sentences
