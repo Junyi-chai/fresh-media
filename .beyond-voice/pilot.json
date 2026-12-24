@@ -1,69 +1,61 @@
 [
 {
-"id": "c2-3-7",
+"id": "la-6-3",
 "kind": "video",
-"sig": "89f3fb24",
-"json": "beyond/audio/films/c2-3-7.json",
-"mp3": "beyond/audio/films2/c2-3-7.mp3",
+"sig": "0aedecfe",
+"json": "beyond/audio/films/la-6-3.json",
+"mp3": "beyond/audio/films2/la-6-3.mp3",
 "scenes": [
 {
 "say": [
-"You can balance a ruler on one finger, and you don't even think about it.",
-"Now try a hammer.",
-"The balance point is much nearer the heavy end.",
-"Where exactly?",
-"That's a question for an integral."
+"In nineteen ninety-eight, two students had an idea for ranking every page on the web.",
+"Imagine somebody clicking links at random, for ever.",
+"Which pages do they visit most?",
+"That question is an eigenvector, and it became Google."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Start with three weights on a line.",
-"Take each position, times its weight, add them up, and divide by the total weight.",
-"Here it's two point four.",
-"It's an average, but the heavier ones get a bigger vote."
+"Let's start small.",
+"After a sunny day, it's sunny again eight times out of ten.",
+"After a rainy day, there's a forty per cent chance of sun.",
+"Start with rain, and follow the chances from day to day.",
+"Watch them settle."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Now a rod that's thicker at one end.",
-"Its density is one plus x.",
-"So the area under this line is its mass, four kilograms.",
-"There's more of it on the right, so it should balance to the right of the middle."
+"Write the chances into a matrix.",
+"The first column says what can follow a sunny day, and the second says what can follow rain.",
+"Each column adds up to one, because something has to happen.",
+"Then tomorrow is the matrix times today."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"So instead of adding, integrate.",
-"Position times density on top, density on the bottom.",
-"Fourteen thirds, over four.",
-"That's seven sixths.",
-"The middle was at one, so it is a bit to the right."
+"Start with certain rain.",
+"After one day the chance of sun is nought point four.",
+"Then nought point five six, and then nought point six two four.",
+"The steps get smaller each time.",
+"So it's heading somewhere.",
+"But where?"
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"For a flat shape, cut it into thin upright strips.",
-"Each strip balances at its own middle, halfway up.",
-"So take each strip's area times that height.",
-"Add them, divide by the whole area, and you've got how high the balance point is."
-],
-"min": 0,
-"title": false
-},
-{
-"say": [
-"Here's the region under root x.",
-"It's taller on the right, so the balance point should be over that way.",
-"It's at two point four, out of four.",
-"Not dramatic, but it does lean."
+"It stops at a vector that the matrix doesn't change any more.",
+"You know what that is.",
+"It's an eigenvector with eigenvalue one.",
+"Solve it, and make the entries add up to one.",
+"Two thirds sun, and one third rain."
 ],
 "min": 0,
 "title": false
@@ -71,81 +63,93 @@
 {
 "say": [
 "Your turn.",
-"Find the x coordinate of the balance point of the region under y equals x, from nought to three.",
-"Pause the video and work it out."
+"The matrix is nought point nine, nought point three, nought point one, nought point seven.",
+"What does it settle to?",
+"Pause the video and choose your answer."
 ],
 "min": 7,
 "title": false
 },
 {
 "say": [
-"It's two.",
-"The moment is the integral of x squared, which is nine.",
-"The area is nine over two.",
-"A triangle balances a third of the way from its tall side."
+"Three quarters and one quarter.",
+"What leaves the first has to equal what comes in.",
+"So nought point one of the first equals nought point three of the second.",
+"The first is three times as big."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"This is the leaf between the line and the parabola.",
-"Its balance point is at a half, two fifths.",
-"For some thin shapes, the balance point isn't even inside.",
-"For this one it just is."
+"Does it matter that we started with rain?",
+"No.",
+"The start only appears in the part with the second eigenvalue.",
+"Here that's nought point four.",
+"After five days it has shrunk to one hundredth.",
+"The weather has forgotten what day it began on."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"The area is a sixth.",
-"One moment is a twelfth, so that gives a half.",
-"The other's a fifteenth, and that gives two fifths.",
-"Two integrals, and then two divisions."
+"Is it always like that?",
+"Not quite.",
+"If the chain just swaps two places, it goes back and forth for ever.",
+"If it falls into two separate parts, the start does matter.",
+"But if some power of the matrix has only positive entries, it always settles."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"For half a disc, one of them's free.",
-"It's symmetrical, so it balances on the middle line.",
-"How high?",
-"A bit under half way, about nought point four two of the radius.",
-"There's more of it near the bottom."
+"Now let every web page be a circle, and every link an arrow.",
+"A bored surfer clicks a random link, again and again.",
+"The bigger the circle, the more time they spend there.",
+"A page is important if important pages link to it."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Here's a beautiful shortcut from about seventeen hundred years ago.",
-"Spin a shape round an axis.",
-"The volume is its area, times the distance that its balance point travels.",
-"So for a ring doughnut, it's pi r squared, times two pi big R.",
-"Done."
+"There's one problem.",
+"The surfer could get stuck in a corner of the web.",
+"So, fifteen per cent of the time, they get bored and jump to any page at all.",
+"Now all the entries are positive, and it's certain to settle.",
+"Each click multiplies the error by nought point eight five at most."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"You can run it backwards too.",
-"Spin a half disc, and you get a ball.",
-"We know the ball's volume, and we know the half disc's area.",
-"So we can solve for the balance point.",
-"Four R over three pi, with no integral at all."
+"Your turn.",
+"The second eigenvalue is a half.",
+"About how many steps until its part is below one thousandth?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"About ten.",
+"A half to the tenth power is one over a thousand and twenty-four.",
+"The smaller the second eigenvalue, the faster the start is forgotten."
 ],
 "min": 0,
 "title": false
 },
 {
 "say": [
-"Position times weight, added up, over total weight.",
-"For a flat shape, use the middle of each strip.",
-"Look for symmetry, because it saves you half the work.",
-"And if something's being spun, think of Pappus."
+"So let's put it all together.",
+"Chances flow round, and in the end they settle on an eigenvector.",
+"It works for weather, for board games, and for billions of web pages.",
+"One for the comments.",
+"Which square on a Monopoly board do people land on most?"
 ],
 "min": 0,
 "title": false
@@ -153,163 +157,516 @@
 ]
 },
 {
-"id": "riemann-film",
-"kind": "film",
-"sig": "a78jbq",
-"json": "riemann/audio/film.json",
-"mp3": "riemann/audio/film-2.mp3",
+"id": "ofm-17-1",
+"kind": "video",
+"sig": "e60fa7ed",
+"json": "beyond/audio/vl/ofm-17-1.json",
+"mp3": "beyond/audio/vl2/ofm-17-1.mp3",
 "scenes": [
 {
 "say": [
-"A prime is a whole number bigger than 1 whose only factors are 1 and itself.",
-"To find them, write out the numbers and cross off every multiple of 2",
-"then every multiple of 3, then of 5, then of 7. Whatever survives is prime.",
-"Below 100, exactly 25 numbers survive.",
-"Now walk along the number line and count. Each prime lifts the count by one step.",
-"This staircase is pi of x, the number of primes up to x. Its steps come at irregular, unpredictable places.",
-"The question behind the Riemann Hypothesis is simple to ask: what shape is this staircase?"
+"Chapter 1.",
+"A force that never speeds anything up."
 ],
-"hold": 0
+"min": 0,
+"title": true
 },
 {
 "say": [
-"Zoom out, and something surprising happens.",
-"Up to a hundred thousand, the staircase stops looking random and turns into a smooth curve.",
-"As a teenager in the seventeen-nineties, Gauss noticed that near x, about one number in every log x is prime.",
-"That suggests pi of x is about x over log x, the coral curve. It has the right shape, but it lags behind.",
-"Adding up that density, one over log t, gives a far better guess: the logarithmic integral, L i of x, in gold.",
-"At one million, pi of x is 78,498, while L i of x is about 78,627. The error is tiny compared with x.",
-"How big can that error ever get? That is exactly what the Riemann Hypothesis predicts."
+"A magnetic field points into the screen.",
+"In go two protons, one slow and one fast.",
+"Watch.",
+"The fast one circles wide, the slow one tight.",
+"Yet they finish every lap together.",
+"In one tesla, every proton takes sixty five point six nanoseconds a lap, at any speed."
 ],
-"hold": 0
+"min": 0,
+"title": false
 },
 {
 "say": [
-"To understand primes, Euler studied sums over all the whole numbers.",
-"Add 1, plus a half, plus a third, plus a quarter, and so on. This harmonic series grows forever, but painfully slowly, like log n.",
-"Square the denominators instead, 1 plus a quarter plus a ninth, and so on, and the total settles down.",
-"In 1734, Euler proved the limit is pi squared over 6, which is 1.6449: a circle constant hiding in the whole numbers.",
-"For any power s, write zeta of s equals 1, plus 1 over 2 to the s, plus 1 over 3 to the s, and so on. This is the zeta function.",
-"It converges whenever s is bigger than 1, and blows up as s comes down to 1."
+"One rule explains this, and today you'll use it everywhere: charges, wires, coils, circles, crossed fields, and two Olympiad problems."
 ],
-"hold": 0
+"min": 0,
+"title": false
 },
 {
 "say": [
-"Here is zeta of s drawn as bars: the nth bar has height 1 over n to the s.",
-"Multiply by 1 minus 1 over 2 to the s. That takes away every term with an even number: every even bar disappears.",
-"Multiply by 1 minus 1 over 3 to the s: the multiples of 3 that are left disappear too.",
-"Then 5, then 7. Each prime removes exactly the bars whose smallest prime factor it is.",
-"Go through every prime, and only the first bar, 1, survives.",
-"So zeta of s, multiplied by 1 minus p to the minus s for every prime p, is exactly 1.",
-"That is Euler's product: zeta is built from the primes alone. Every fact about zeta is a fact about primes."
+"Chapter 2.",
+"The force on a moving charge."
 ],
-"hold": 0
+"min": 0,
+"title": true
 },
 {
 "say": [
-"Riemann's great leap, in 1859, was to let s be a complex number: s equals sigma plus i t.",
-"Then each term, n to the minus s, is an arrow. Its length is n to the minus sigma, and it turns through an angle of minus t log n.",
-"Chain the arrows tip to tail. With s equal to 2, they all point the same way, and the chain ends at pi squared over 6.",
-"Raise t, and the chain curls into a spiral, but it still homes in on one point: zeta of s, in gold.",
-"Now slide sigma down to 1. The arrows shrink too slowly, and the chain circles the gold point for ever.",
-"Below 1 it spirals outwards. The sum means nothing here, yet the gold point is still there.",
-"That gold point is the value of zeta of s that the sum cannot reach. Where does it come from?"
+"Here are charges in a field pointing into the screen.",
+"First, a charge at rest.",
+"It feels no magnetic force.",
+"Now a positive charge moving right.",
+"It's pushed up, at right angles to its velocity.",
+"An electron moving the same way.",
+"Its force is reversed: down."
 ],
-"hold": 0
+"min": 0,
+"title": false
 },
 {
 "say": [
-"Colour every point s by the direction zeta of s points in, with rings that show its size. Right of the line sigma equals 1, the sum works.",
-"But zeta is so rigid that there is only one smooth way to continue it. Here it is, across the whole plane.",
-"The bright point at s equals 1 is a pole: there, zeta of s shoots off to infinity.",
-"Every colour meets at minus 2, minus 4, minus 6, and so on: the trivial zeros, where zeta of s is zero.",
-"Between sigma equals 0 and sigma equals 1 lies the critical strip. Let's travel up it.",
-"At height 14.13, all the colours meet again: a zero. Then at 21.02, 25.01, 30.42, and on.",
-"Every one of them sits exactly on the line sigma equals a half."
+"So we define B by this force.",
+"A charge q with velocity v feels q v cross B, of size q v B sine theta.",
+"The unit is the tesla, a newton per amp per metre.",
+"For the direction, curl your right-hand fingers from v to B: your thumb gives the force, reversed for negative charges.",
+"It is always at right angles to v, so it does no work."
 ],
-"hold": 0
+"min": 0,
+"title": false
 },
 {
 "say": [
-"Ride up the line s equals a half plus i t, and watch where zeta of s goes.",
-"The value traces a looping path. Each time it passes through 0, we have found a zero.",
-"The first comes at t equals 14.1347, then 21.022, then 25.0108.",
-"On the right is Hardy's function, Z of t. It is real, and its size equals the size of zeta of a half plus i t, so its sign changes are the zeros.",
-"Each time Z crosses the axis, the path on the left passes through the origin.",
-"Up to height 50 there are ten zeros, and every one is exactly on the line."
+"Question 1.",
+"An electron moves due east through a field pointing straight down.",
+"Which way is the force on it?",
+"Pause the video and choose your answer."
 ],
-"hold": 0
+"min": 7,
+"title": false
 },
 {
 "say": [
-"Riemann proved that the zeros in the strip come in mirror images.",
-"Zeta of the conjugate is the conjugate of zeta, so the zeros reflect across the real axis.",
-"His functional equation, xi of s equals xi of 1 minus s, reflects them across the line sigma equals a half as well.",
-"So if a zero ever strayed off the line, say at 0.8 plus 29 i, it would bring three partners: 0.8 minus 29 i, 0.2 plus 29 i, and 0.2 minus 29 i.",
-"The Riemann Hypothesis says this never happens.",
-"Every non-trivial zero of zeta has real part exactly a half."
+"South.",
+"East cross down is north, for a positive charge, and the electron reverses it.",
+"North forgets the sign.",
+"Up and west are impossible: the force is perpendicular to both B and v."
 ],
-"hold": 0
+"min": 0,
+"title": false
 },
 {
 "say": [
-"Why should the primes care where zeta is zero? Because of Riemann's explicit formula.",
-"Count primes with weights: psi of x adds log p for every prime power, p to the k, up to x. Its jumps sit on the primes.",
-"The smooth main term of the formula is simply x. Now add one wave for each zero.",
-"The zero a half plus i gamma gives a wave that wobbles like the cosine of gamma log x, with size about root x over gamma.",
-"One zero, then two, then ten: corners start to appear.",
-"With hundreds of zeros the waves conspire to build the staircase, step by step, exactly at the primes.",
-"The primes are the music; the zeros are its notes."
+"Chapter 3.",
+"The force on a current."
 ],
-"hold": 0
+"min": 0,
+"title": true
 },
 {
 "say": [
-"A zero with real part beta makes a wave of size about x to the power beta.",
-"On the critical line, beta is a half, so every wave grows no faster than root x.",
-"In gold is the gap between Gauss's guess and the truth, l i of x minus pi of x, for x up to a million, on a log scale.",
-"If R H is true, that gap stays inside the green band, root x log x over 8 pi, for every x from two thousand six hundred and fifty-seven on. That is Schoenfeld, in 1976.",
-"One zero off the line, at 0.8 plus 29 i, would add the coral wave, of size x to the 0.8. It bursts straight out of the band.",
-"So R H says the primes are as regular as they could possibly be: the error is about root x, and no bigger."
+"A current is many moving charges.",
+"Take a length L of wire, cross section A, with n carriers per cubic metre, each of charge q, drifting at v.",
+"Put it in a field into the screen.",
+"Each carrier is pushed up, and pushes the metal.",
+"So the wire feels a force."
 ],
-"hold": 0
+"min": 0,
+"title": false
 },
 {
 "say": [
-"So what do we actually know?",
-"No zeros to the right of sigma equals 1: Euler's product rules them out.",
-"None on the line sigma equals 1 itself: Hadamard and de la Vallée Poussin, 1896. That proves the Prime Number Theorem.",
-"Hardy, 1914: infinitely many zeros lie on the critical line.",
-"Selberg showed a positive proportion do; Levinson, more than a third; Conrey, more than two-fifths; and since 2020, more than five-twelfths.",
-"Computers have checked the first ten trillion zeros. Every one is on the line.",
-"But 41.7 percent is not 100 percent, and ten trillion is not infinity.",
-"The last step waited until November 2026: a proof by Levent Alpöge, working with Claude, checked line by line by computer."
+"Add them up.",
+"There are n A L carriers, each feeling q v cross B.",
+"Since I equals n A q v, the total is I L cross B, of size B I L sine theta.",
+"Fleming's left-hand rule agrees."
 ],
-"hold": 0
+"min": 0,
+"title": false
 },
 {
 "say": [
-"Look at the gaps between neighbouring zeros, scaled so the average gap is 1.",
-"Here are the first thousand zeros, computed on this page as you watch.",
-"If the zeros were scattered at random, tiny gaps would be the most common: the dashed curve.",
-"Instead, the zeros repel each other. Their gaps follow the gold curve",
-"the same curve that describes the energy levels of heavy atomic nuclei, from random matrix theory.",
-"Montgomery and Dyson noticed this over tea in 1972. It hints that the zeros are the energy levels of some hidden system.",
-"If that system were found, and shown to have real energies, R H would follow. That is the Hilbert Polya dream."
+"Worked example 1.",
+"A rod, zero point two five metres long, of mass fifteen grams, lies across a horizontal field of zero point four zero tesla, into the page.",
+"What current holds it up, and which way?",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
 ],
-"hold": 0
+"min": 8,
+"title": false
 },
 {
 "say": [
-"In 1859, Riemann wrote that it is very probable that all the zeros lie on the line.",
-"He added that he had set the search for a proof aside.",
-"In 1900 Hilbert put it on his list of the great problems for the new century.",
-"In 2000 the Clay Mathematics Institute offered a million dollars for a proof.",
-"On the 20th of November 2026, Levent Alpöge announced a proof, found working with the AI Claude, and checked by the Lean proof assistant.",
-"Mathematicians are now reading it, to understand why it is true. Below, every step you have just seen is explained."
+"The magnetic force must point up and balance the weight, so B I L equals m g."
 ],
-"hold": 0
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So I equals m g over B L, with the mass in kilograms: one point four seven amps."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"I L cross B must point up.",
+"Fingers right, curl them into the page, thumb up.",
+"So the current flows to the right."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 2.",
+"A semicircle of wire, radius five centimetres, carries three amps across a field of zero point two tesla.",
+"What is the force on it?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Zero point zero six zero newtons.",
+"In a uniform field, a curved wire feels the same force as the straight wire joining its ends, two R.",
+"Pi R forgets that the forces fan out.",
+"Zero is for a closed loop."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 4.",
+"Torque on a coil."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Now a coil, seen end on along its axle.",
+"Current comes out on the left, and goes in on the right.",
+"Out, crossed with B, gives a force up.",
+"In gives a force down.",
+"They cancel, but aren't in line.",
+"They are b sine theta apart: a couple.",
+"It turns until its normal lines up with B."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Each long side feels N B I a, and the short sides give no torque.",
+"Times the separation, b sine theta, that is N B I A sine theta, or m cross B, with m equal to N I A.",
+"A meter's radial field keeps sine theta at one, so deflection is proportional to current."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The trap: taking theta between B and the plane of the coil.",
+"That's wrong.",
+"Theta is measured from the normal, so a plane at twenty five degrees means theta is sixty five."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 3.",
+"A sixty turn coil, three by five centimetres, carries zero point two five amps in zero point two tesla, its plane at twenty five degrees to B.",
+"Find the torque.",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Four point one times ten to the minus three newton metres.",
+"N I A is zero point zero two two five, and the normal is at sixty five degrees.",
+"A falls into the angle trap, C is the maximum, and D forgets the turns."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 5.",
+"Circles in a field."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"A positive charge crosses a field into the screen.",
+"The force is always at right angles to v, and constant in size, so it steers the charge round a circle.",
+"At the bottom it moves right, and the force points up, to the centre: anticlockwise."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The magnetic force is the centripetal force, so r equals m v over q B.",
+"The period, two pi r over v, loses its v: two pi m over q B.",
+"That solves our puzzle!",
+"The angular frequency, q B over m, is the cyclotron frequency."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Worked example 2.",
+"An electron, accelerated from rest through three hundred volts, enters a field of one point five millitesla at right angles.",
+"Find its radius and period.",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"The voltage gives the kinetic energy, a half m v squared equals e V.",
+"So v is one point zero three times ten to the seven metres per second."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The radius is m v over e B, with B in tesla: three point nine centimetres."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"The period, two pi m over e B, is two point four times ten to the minus eight seconds, whatever the voltage."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 4.",
+"A proton and a deuteron, same charge, twice the mass, have equal kinetic energies in one field.",
+"Find the deuteron's radius over the proton's.",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"Root two.",
+"The radius is momentum over q B, and momentum is root two m K, so r goes as root m.",
+"Two is for equal speeds, one for equal momenta."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 6.",
+"Crossed fields."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Now add plates making E down the page, with B into it.",
+"A positive charge moving right feels q E down.",
+"It also feels q v B up.",
+"At one speed they balance, and it flies straight through the slit.",
+"Faster charges bend up.",
+"Slower ones bend down."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"So q E equals q v B, and v equals E over B.",
+"There's no charge or mass in it, so any charge of that speed gets through."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Exam tip: write the balance in words.",
+"The electric force is equal and opposite to the magnetic force, so there is no resultant force.",
+"That sentence earns a mark."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Question 5.",
+"A velocity selector passes protons straight through.",
+"Electrons at the same speed are fired in.",
+"What happens to them?",
+"Pause the video and choose your answer."
+],
+"min": 7,
+"title": false
+},
+{
+"say": [
+"They pass straight through.",
+"Both forces reverse for a negative charge, so they still balance.",
+"B and C reverse only one force, and D forgets the electric field."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"A metal strip carries current to the right, in a field into the page.",
+"Its electrons drift left, and are pushed up.",
+"They pile up on top, leaving the bottom positive.",
+"Their field grows until it balances the magnetic force.",
+"The steady voltage across the strip is the Hall voltage."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"At balance, q E H equals q v B, so V H equals v B w.",
+"The current is n q v w t.",
+"Substitute, and the width cancels: V H equals B I over n q t, with t along B.",
+"Semiconductors, with few carriers, make the best probes."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Chapter 7.",
+"Olympiad corner and exam practice."
+],
+"min": 0,
+"title": true
+},
+{
+"say": [
+"Now an Olympiad classic.",
+"A positive charge starts from rest, with E up the page and B out of it.",
+"E starts it upwards.",
+"B bends it right, and back down.",
+"It stops, and repeats.",
+"The path is a cycloid, like a point on a rolling wheel."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Why?",
+"In a frame moving at E over B, along E cross B, u cross B cancels E.",
+"So the charge just circles, with radius m E over q B squared.",
+"Carry that circle along at its own speed, and you have a rolling wheel.",
+"It rises to two R, at a top speed of two E over B."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Worked example 3.",
+"A proton at three times ten to the six metres per second enters a strip of field, four centimetres wide and zero point six tesla, at right angles.",
+"Find its deflection, and the slowest speed that crosses.",
+"Pause the video and try it yourself first.",
+"Then we will solve it together."
+],
+"min": 8,
+"title": false
+},
+{
+"say": [
+"In the strip it moves on a circle of radius m v over e B: five point two two centimetres."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"That's more than the width, so it crosses.",
+"A smaller circle would turn back."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"It enters at right angles, so the centre lies on the entry edge.",
+"The radius, and so the velocity, turns through phi, with sine phi equal to d over r.",
+"So phi is fifty point zero degrees."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"It just crosses when r equals d.",
+"Then v equals e B d over m: two point three zero times ten to the six metres per second."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Exam-style question, 8 marks.",
+"Singly charged ions pass a selector where E is five times ten to the four volts per metre and B one is zero point one tesla.",
+"Then they enter a field B two of zero point four tesla.",
+"Part a, 4 marks.",
+"Explain why only one speed passes undeflected, and calculate it.",
+"Part b, 2 marks.",
+"Find the radius for a lithium six ion, of mass six u, in B two.",
+"Part c, 2 marks.",
+"How far apart do lithium six and lithium seven ions land?",
+"Pause the video and write full answers, as you would in the exam."
+],
+"min": 14,
+"title": false
+},
+{
+"say": [
+"Part a.",
+"One mark for opposite forces, and the method mark for q E equals q v B one.",
+"The answer mark for five times ten to the five metres per second, and one for saying other speeds are deflected."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Part b.",
+"Method: q v B two equals m v squared over r.",
+"Answer: seven point seven eight centimetres."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"Part c.",
+"Each lands a diameter from the slit, so the gap is twice the difference in radii: two point five nine centimetres.",
+"Radii alone would halve it."
+],
+"min": 0,
+"title": false
+},
+{
+"say": [
+"OK, let's put it all together.",
+"The force q v cross B does no work, and reverses for negative charges.",
+"Wires feel I L cross B, and coils N B I A sine theta.",
+"Circles have radius m v over q B, at a period that ignores speed.",
+"Crossed fields give the selector, the Hall voltage and the cycloid."
+],
+"min": 0,
+"title": false
 }
 ]
 }
