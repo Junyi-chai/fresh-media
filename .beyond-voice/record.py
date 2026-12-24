@@ -21,7 +21,8 @@ MINE = shares[ME][1]
 V, W = Voice(sys.argv[2], VOICE), WhisperModel('small.en', device='cpu', compute_type='int8')
 LETTERS = {'ex': 'x', 'why': 'y', 'tea': 't', 'tee': 't', 'see': 'c', 'sea': 'c', 'are': 'r', 'you': 'u', 'be': 'b', 'bee': 'b', 'pie': 'pi', 'to': 'two', 'too': 'two', 'for': 'four', 'won': 'one', 'sine': 'sin', 'sign': 'sin', 'co': 'cos', 'ok': 'okay', 'nought': 'zero', 'naught': 'zero'}
 def plain(s):         # words to compare, however Whisper happens to write them (2x, dy, L'Hôpital)
-    s = re.sub(r'(\d)([a-z])', r'\1 \2', s.lower()).replace('=', ' equals ').replace('+', ' plus ').replace('%', ' percent ').replace('-', ' ').replace('π', ' pi ').replace('²', ' squared ').replace('√', ' root ').replace('/', ' over ')
+    s = re.sub(r'\b([a-z0-9]|[a-z]\d|\d[a-z]|\d\d)-(?=[a-z0-9]{1,2}\b)', r'\1 minus ', s.lower())
+    s = re.sub(r'(\d)([a-z])', r'\1 \2', s).replace('=', ' equals ').replace('+', ' plus ').replace('%', ' percent ').replace('-', ' ').replace('π', ' pi ').replace('²', ' squared ').replace('√', ' root ').replace('/', ' over ')
     return [LETTERS.get(w, w) for w in re.findall('[a-z]+', ' '.join(letters(s)).lower().replace("'", ''))]
 def heard(a):
     sf.write('/tmp/take.wav', a, RATE); return ' '.join(s.text for s in W.transcribe('/tmp/take.wav', language='en', beam_size=1, condition_on_previous_text=False)[0])
