@@ -15,4 +15,4 @@ for f in sorted(glob.glob(OUT + '/*.wav')):
     R.append({'f': n, 'mos': round(float(mos(torch.from_numpy(a)[None], 16000)), 2), 'wer': round(wer(' '.join(norm(text)), ' '.join(norm(heard)) or 'x'), 3),
               'pitch': round(float(np.std(12 * np.log2(p / np.median(p)))), 2), 'heard': heard})
     print(R[-1], flush=True)
-json.dump(R, open(OUT + '/measure.json', 'w'), indent=0)
+json.dump(R, open(OUT + f"/{os.environ.get('TAG', '')}measure.json", 'w'), indent=0)
