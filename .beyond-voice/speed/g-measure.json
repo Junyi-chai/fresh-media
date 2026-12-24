@@ -1,0 +1,30 @@
+[
+{
+"f": "g-UK_Charlotte-para-c1-1-3",
+"mos": 3.76,
+"wer": 0.059,
+"pitch": 8.16,
+"heard": " Watch the point, go round a circle of radius 1.  If it has walked a distance t, then its position is cos t across and sin t up.  The full walk is 2 pi, so a full turn is 2 pi radians.  A radian is just distance walked on this circle."
+},
+{
+"f": "g-UK_Charlotte-para-c3-4-3",
+"mos": 4.18,
+"wer": 0.054,
+"pitch": 4.57,
+"heard": " Here's a quarter of a ring. With x and y, it'd be horrible. In polar, the distance  goes from 1 to 2, and the angle goes through a right angle, so it's as simple as a rectangle."
+},
+{
+"f": "g-UK_Charlotte-para-ofm-21-1",
+"mos": 3.7,
+"wer": 0.0,
+"pitch": 7.03,
+"heard": " There are two kinds. In one, you wobble across the way that it's going. That's a string,  or light. In the other you wobble along it, like a slinky being shoved. That's sound.  And only the first kind can be polarised."
+},
+{
+"f": "g-UK_Charlotte-para-ps-3-3",
+"mos": 4.0,
+"wer": 0.0,
+"pitch": 6.66,
+"heard": " What matters about the city? Not the houses, not the distances. Only four pieces of land and seven bridges. Draw dots and lines. Now count at each dot how many lines end there. Five, three, three and three."
+}
+]

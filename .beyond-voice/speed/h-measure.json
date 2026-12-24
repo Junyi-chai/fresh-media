@@ -1,0 +1,23 @@
+[
+{
+"f": "h-UK_George-para-maths",
+"mos": 3.13,
+"wer": 0.238,
+"pitch": 4.08,
+"heard": " The integral of e to the minus x squared dx from 0 to infinity is half the square root of pi,  so dy by dx is 2x plus c, sin squared theta plus cos squared theta is 1,  and ln of ab is lna plus ln b, omega is 2 pi f, and epsilon naught is tiny."
+},
+{
+"f": "h-UK_George-para-real",
+"mos": 3.45,
+"wer": 0.029,
+"pitch": 2.9,
+"heard": " Leonhard Euler and Carl Friedrich Gauss both loved this one.  Bernhard Riemann studied at G\u00f6ttingen, under Gauss, and in Berlin, under Dirichlet, Jacoby, Legendre and Eisenstein knew him.  L'H\u00f4pital's rule came from Bernoulli."
+},
+{
+"f": "h-UK_George-para-respelled",
+"mos": 3.13,
+"wer": 0.364,
+"pitch": 2.68,
+"heard": " Leonhard Euler and Carl Friedrich Gauss both loved this one.  Bernhard Riemann studied at G\u00f6ttingen under Gauss, and in Berlin, under Dirichlet, Jacobi,  Lechandru, and Eisenstein knew him.  Lopital's rule came from Bernoulli."
+}
+]
