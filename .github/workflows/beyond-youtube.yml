@@ -43,8 +43,12 @@ jobs:
     permissions: { contents: write, actions: read }
     env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ needs.list.outputs.release }}', GH_REPO: '${{ github.repository }}' }
     steps:
-      - uses: actions/download-artifact@v4
-        with: { path: /tmp/got, merge-multiple: true, pattern: 'youtube-*' }
+      # one film at a time: a hundred films would not fit on this machine's disk together
       - run: |
           gh release view "$TAG" > /dev/null 2>&1 || gh release create "$TAG" --title "Fresh Beyond films for YouTube ($TAG)" --notes "The 3D films of Fresh Beyond (gisfresh.me), wide and upright, with subtitles and thumbnails." --latest=false
-          find /tmp/got -type f \( -name '*.mp4' -o -name '*.srt' -o -name '*.jpg' \) -print0 | xargs -0 -n 8 gh release upload "$TAG" --clobber
+          gh api --paginate "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '.artifacts[] | select(.name | startswith("youtube-")) | .name' | sort -u > /tmp/names; wc -l < /tmp/names; bad=0
+          while read -r n; do
+            rm -rf /tmp/got; ok=0
+            for i in 1 2 3; do if gh run download "$GITHUB_RUN_ID" -n "$n" -D /tmp/got < /dev/null && find /tmp/got -type f \( -name '*.mp4' -o -name '*.srt' -o -name '*.jpg' \) -print0 | xargs -0 gh release upload "$TAG" --clobber; then ok=1; break; fi; rm -rf /tmp/got; sleep 20; done
+            [ $ok = 1 ] || { echo "not uploaded: $n"; bad=1; }
+          done < /tmp/names; exit $bad
