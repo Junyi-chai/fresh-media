@@ -9,10 +9,11 @@ import json, os, re, subprocess, sys, time
 import numpy as np, soundfile as sf
 from faster_whisper import WhisperModel
 from jiwer import cer
-from voice import Voice, RATE, words, letters
+if os.environ.get('ENGINE') == 'qwen': from voice_qwen import Voice, RATE, words, letters
+else: from voice import Voice, RATE, words, letters
 VOICE, PLAN, OUT, ME, N = os.environ['VOICE'], json.load(open(sys.argv[3])), sys.argv[4], int(sys.argv[5]), int(sys.argv[6])
 LIMIT, GOES, MAX_GAP = 300, 5, .85
-KIND = {'video': dict(lead=.30, gap=.34, tail=.55, title=.85), 'film': dict(lead=.6, gap=.55, tail=.9, line=2.6), 'intro': dict(lead=.6, gap=.85, tail=1.4, line=2.6)}
+KIND = {'video': dict(lead=.30, gap=.34, tail=.55, title=.85), 'cine': dict(lead=.2, gap=.2, tail=.35, title=.85, max=.6), 'film': dict(lead=.6, gap=.55, tail=.9, line=2.6), 'intro': dict(lead=.6, gap=.85, tail=1.4, line=2.6)}
 size = lambda v: sum(len(s) for c in v['scenes'] for s in c['say'])
 shares = [[0, []] for _ in range(N)]
 for v in sorted(PLAN, key=size, reverse=True):
@@ -68,7 +69,7 @@ def scene(c, k, video):
     for g in groups:
         for a, gap in take(g, video):
             clips.append((at, a)); end = at + len(a) / RATE; spans.append([round(at, 3), round(end, 3)])
-            at = max(end + min(MAX_GAP, max(k['gap'], gap)), spans[-1][0] + k.get('line', 0))
+            at = max(end + min(k.get('max', MAX_GAP), max(k['gap'], gap)), spans[-1][0] + k.get('line', 0))
     end = spans[-1][1] if spans else .3
     n = max(1.2, end + (max(k['tail'], c['min']) if c.get('min') else k['title'] if c.get('title') else k['tail'] + c.get('hold', 0)))
     buf = np.zeros(round(n * RATE), 'float32')
@@ -84,8 +85,8 @@ print(f'share {ME + 1} of {N}: {len(MINE)} videos, {sum(map(size, MINE))} letter
 def record(v):
     t0, k = time.time(), KIND[v['kind']]; made = [scene(c, k, v['id']) for c in v['scenes']]; track = np.concatenate([b for b, _ in made])
     mp3 = f"{OUT}/mp3/{v['mp3']}"; os.makedirs(os.path.dirname(mp3), exist_ok=True); save(track, mp3)
-    d, s = [round(len(b) / RATE, 3) for b, _ in made], [x for _, x in made]; name = f'Ming-3.0-tts {VOICE}'
-    j = {'sig': v['sig'], 'voice': name, 'd': d, 's': s} if v['kind'] == 'video' else {'v': 1, 'voice': name, 'sig': v['sig'], 'd': d, 'c': [[p[0] for p in x] for x in s]}
+    d, s = [round(len(b) / RATE, 3) for b, _ in made], [x for _, x in made]; name = VOICE if os.environ.get('ENGINE') else f'Ming-3.0-tts {VOICE}'
+    j = {'sig': v['sig'], 'voice': name, 'd': d, 's': s} if v['kind'] in ('video', 'cine') else {'v': 1, 'voice': name, 'sig': v['sig'], 'd': d, 'c': [[p[0] for p in x] for x in s]}
     f = f"{OUT}/json/{v['json']}"; os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'w').write(json.dumps(j, separators=(',', ':')) + '\n')
     json.dump(REPORT, open(f'{OUT}/report-{ME}.json', 'w'), indent=0)
     print(f"{v['id']}: {len(track) / RATE / 60:.1f} min in {time.time() - t0:.0f} s", flush=True)

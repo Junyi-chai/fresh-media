@@ -1,0 +1,65 @@
+# One short passage read by several free voices, for Linze to choose from. The jobs that run the voices cannot write to the repository;
+# the last job, which runs none of that code, commits the clips to this branch.
+name: Beyond voice audition
+on:
+  push:
+    branches: [claude/project-thread-nya30t]
+    paths: ['.beyond-voice/audition/say.py']
+permissions:
+  contents: read
+jobs:
+  say:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { m: voxcpm, pip: 'torch==2.6.0 torchaudio==2.6.0 torchcodec==0.2.1 voxcpm' }
+          - { m: orpheus, pip: 'torch==2.6.0 snac llama-cpp-python huggingface_hub' }
+          - { m: pocket, pip: 'tokenizers==0.22.1 pocket-tts' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: .beyond-voice/audition }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox > /dev/null
+          python -m venv /tmp/v; ix='--extra-index-url https://download.pytorch.org/whl/cpu'
+          IFS=' ' read -ra want <<< "${{ matrix.pip }}"
+          /tmp/v/bin/pip -q install $ix soundfile "${want[@]}"
+      - run: |
+          mkdir -p /tmp/out; set -o pipefail; timeout 95m /tmp/v/bin/python .beyond-voice/audition/say.py ${{ matrix.m }} /tmp/out 2>&1 | grep -v 'it/s\|s/it'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'say-${{ matrix.m }}', path: /tmp/out, retention-days: 7 }
+  measure:
+    needs: say
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: .beyond-voice/audition }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/in, pattern: 'say-*' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null; export RUN=${{ github.run_id }}; pip -q install faster-whisper librosa jiwer
+          python .beyond-voice/audition/measure.py /tmp/in /tmp/clips
+      - uses: actions/upload-artifact@v4
+        with: { name: clips, path: /tmp/clips, retention-days: 7 }
+  save:
+    needs: measure
+    if: always() && needs.measure.result == 'success'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .beyond-voice/audition, filter: 'blob:none' }
+      - uses: actions/download-artifact@v4
+        with: { name: clips, path: /tmp/clips }
+      - run: |
+          mkdir -p .beyond-voice/audition/clips; cp /tmp/clips/*.mp3 /tmp/clips/measures-*.json .beyond-voice/audition/clips/
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse .beyond-voice/audition/clips; git commit -qm 'Beyond voice audition: clips'; git pull -q --rebase; git push origin HEAD:claude/project-thread-nya30t
