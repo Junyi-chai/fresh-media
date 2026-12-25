@@ -1,0 +1,134 @@
+[
+ {
+  "id": "fo-1-2",
+  "kind": "cine",
+  "sig": "ef1cdd95",
+  "json": "beyond/audio/cine/fo-1-2.json",
+  "mp3": "beyond/audio/cine/fo-1-2.mp3",
+  "scenes": [
+   {
+    "say": [
+     "Sixty arrows are about to draw a cat, and none of them knows it.",
+     "Each one sits on the tip of the last.",
+     "Each one turns at its own steady speed, and never changes it.",
+     "That's all they do.",
+     "Now look."
+    ],
+    "min": 0,
+    "title": false
+   },
+   {
+    "say": [
+     "Start with one arrow.",
+     "It never speeds up, and it never slows down.",
+     "Pull it along through time, and it makes a corkscrew."
+    ],
+    "min": 0,
+    "title": false
+   },
+   {
+    "say": [
+     "Light it from the front, and its shadow on the wall is a wave.",
+     "Light it from above, and the floor gets a wave too, a quarter of a turn behind.",
+     "A turning arrow is two waves in one."
+    ],
+    "min": 0,
+    "title": false
+   },
+   {
+    "say": [
+     "Your turn.",
+     "Two arrows of the same length turn at the same speed, in opposite directions.",
+     "One sits on the tip of the other.",
+     "What does the last tip draw?",
+     "Pause the video and choose your answer."
+    ],
+    "min": 7,
+    "title": false
+   },
+   {
+    "say": [
+     "A straight line.",
+     "Whatever one does up and down, the other undoes.",
+     "Only the sideways part is left, swinging to and fro like a wave.",
+     "So a plain cosine is just two arrows."
+    ],
+    "min": 0,
+    "title": false
+   },
+   {
+    "say": [
+     "Now let the arrows have any length, and any whole number of turns a lap.",
+     "Here's three.",
+     "Here's six.",
+     "Already it looks like something."
+    ],
+    "min": 0,
+    "title": false
+   },
+   {
+    "say": [
+     "This works for any closed line you can draw without lifting your pen.",
+     "Your name.",
+     "Your dog.",
+     "You only need enough arrows.",
+     "Go on, add some."
+    ],
+    "min": 0,
+    "title": false
+   },
+   {
+    "say": [
+     "But how do you find the arrows?",
+     "Say you want number three, the one that turns three times a lap.",
+     "Put them all on a table, and turn the table backwards, three times a lap.",
+     "Now number three stands still.",
+     "The others still go round, so over a whole lap they cancel out.",
+     "What's left is number three."
+    ],
+    "min": 0,
+    "title": false
+   },
+   {
+    "say": [
+     "This is how a song fits on your phone.",
+     "An MP3 uses a close cousin of this trick.",
+     "Keep the big arrows.",
+     "Throw the tiny ones away.",
+     "Most of the time, your ears can't tell."
+    ],
+    "min": 0,
+    "title": false
+   },
+   {
+    "say": [
+     "Eighteen hundred years ago, Ptolemy had the same idea.",
+     "Planets run on circles, he said, and the circles run on circles.",
+     "And it worked.",
+     "Mars even stops, and goes backwards, as it really does in the sky."
+    ],
+    "min": 0,
+    "title": false
+   },
+   {
+    "say": [
+     "But with enough circles, he could've explained a planet that flies in the shape of a cat.",
+     "An idea that fits anything at all explains nothing.",
+     "Newton had one law, and no cats."
+    ],
+    "min": 0,
+    "title": false
+   },
+   {
+    "say": [
+     "So any shape that closes, and any sound that repeats, is a sum of steady turning arrows.",
+     "All you need for each one is how long it is, and where it starts.",
+     "And one for the comments.",
+     "If you had a thousand arrows, what would you draw?"
+    ],
+    "min": 0,
+    "title": false
+   }
+  ]
+ }
+]

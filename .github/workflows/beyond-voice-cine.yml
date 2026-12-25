@@ -1,0 +1,44 @@
+# Records the 3D films of Fresh Beyond (.beyond-voice/cine.json) in the made-up voice Linze chose. Runs only on this branch.
+# The jobs that download and run the voice cannot write to the repository. Beyond voice save commits a finished run.
+name: Beyond voice, 3D films
+on:
+  push:
+    branches: [claude/project-thread-nya30t]
+    paths: ['.beyond-voice/cine.json']
+permissions:
+  contents: read
+jobs:
+  share:
+    runs-on: ubuntu-latest
+    outputs: { shares: '${{ steps.n.outputs.shares }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: .beyond-voice }
+      - id: n
+        run: echo "shares=$(python3 -c 'import json; print(json.dumps(list(range(min(18, len(json.load(open(".beyond-voice/cine.json")))))))) ')" >> "$GITHUB_OUTPUT"
+  record:
+    needs: share
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: { share: '${{ fromJSON(needs.share.outputs.shares) }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: .beyond-voice }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Set up the voice
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox > /dev/null
+          python -m venv /tmp/v
+          /tmp/v/bin/pip -q install --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper jiwer inflect soundfile
+          /tmp/v/bin/python -c "from huggingface_hub import snapshot_download as d; d('Qwen/Qwen3-TTS-12Hz-1.7B-Base', local_dir='/tmp/model')" > /dev/null
+      - name: Record
+        env: { VOICE: 'Qwen3-TTS, a made-up voice', ENGINE: qwen, TEMPO: '1.08' }
+        run: |
+          mkdir -p /tmp/out; set -o pipefail
+          /tmp/v/bin/python .beyond-voice/record.py - /tmp/model .beyond-voice/cine.json /tmp/out ${{ matrix.share }} ${{ strategy.job-total }} 2>&1 | grep -v 'it/s\|s/it\|| INFO\|Setting .pad_token_id'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'share-${{ matrix.share }}', path: /tmp/out, retention-days: 14 }
