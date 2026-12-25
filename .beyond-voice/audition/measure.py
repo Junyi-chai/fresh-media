@@ -14,4 +14,4 @@ for f in sorted(glob.glob(I + '/**/*.wav', recursive=True)):
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,loudnorm=I=-17:TP=-1.5', '-ar', '44100', '-ac', '1', '-b:a', '112k', f'{O}/{n}.mp3'], check=True)
         print(n, {k: v for k, v in out[n].items() if k != 'said'}, flush=True)
     except Exception as e: print('FAILED', n, repr(e)[:200], flush=True)
-json.dump(out, open(O + '/measures.json', 'w'), indent=1)
+json.dump(out, open(O + f"/measures-{os.environ.get('RUN', '0')}.json", 'w'), indent=1)

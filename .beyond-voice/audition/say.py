@@ -1,4 +1,4 @@
-# One passage read by one free voice model: python say.py <model> <out dir>. Only voices that come with a model, or that it makes up from a description: nobody is copied.
+# One passage read by one free voice model: python say.py <model> <out dir>. Only voices that come with a model, or that it makes up from a description: nobody is copied. The models to run are in the workflow.
 import sys, os, re, json
 import numpy as np, soundfile as sf
 M, OUT = sys.argv[1:3]; os.makedirs(OUT, exist_ok=True)
