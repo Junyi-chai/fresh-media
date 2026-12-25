@@ -1,5 +1,6 @@
-# Makes the YouTube files of the 3D films listed in .beyond-voice/youtube.json ({ "ref": a branch or commit of Fresh, "ids": [...] }),
-# with their recordings from this repository. Each film is an artifact of the run: wide, upright, subtitles and thumbnail.
+# Makes the YouTube files of the 3D films listed in .beyond-voice/youtube.json ({ "ref": a branch or commit of Fresh, "release": a name, "ids": [...] }),
+# with their recordings from this repository, and puts them in that GitHub release as public downloads (Linze's choice, 25 December 2026):
+# <id>.mp4 (wide), <id>-short.mp4 (upright), <id>.srt and <id>.jpg. A release holds up to 1,000 files, so 250 films.
 name: Beyond, YouTube files
 on:
   push:
@@ -10,12 +11,12 @@ permissions:
 jobs:
   list:
     runs-on: ubuntu-latest
-    outputs: { ids: '${{ steps.n.outputs.ids }}', ref: '${{ steps.n.outputs.ref }}' }
+    outputs: { ids: '${{ steps.n.outputs.ids }}', ref: '${{ steps.n.outputs.ref }}', release: '${{ steps.n.outputs.release }}' }
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false, sparse-checkout: .beyond-voice }
       - id: n
-        run: python3 -c 'import json; j = json.load(open(".beyond-voice/youtube.json")); print("ids=" + json.dumps(j["ids"])); print("ref=" + j["ref"])' >> "$GITHUB_OUTPUT"
+        run: python3 -c 'import json; j = json.load(open(".beyond-voice/youtube.json")); print("ids=" + json.dumps(j["ids"])); print("ref=" + j["ref"]); print("release=" + j["release"])' >> "$GITHUB_OUTPUT"
   film:
     needs: list
     runs-on: ubuntu-latest
@@ -34,3 +35,16 @@ jobs:
       - run: cd fresh && node scripts/cine-export.mjs "$ID" /tmp/out --audio "../media/beyond/audio/cine/$ID.mp3"
       - uses: actions/upload-artifact@v4
         with: { name: 'youtube-${{ matrix.id }}', path: /tmp/out, retention-days: 30, compression-level: 0 }
+  # the only job that can write, and it runs none of the films' code
+  release:
+    needs: [list, film]
+    if: always() && needs.list.result == 'success'
+    runs-on: ubuntu-latest
+    permissions: { contents: write, actions: read }
+    env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ needs.list.outputs.release }}', GH_REPO: '${{ github.repository }}' }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/got, merge-multiple: true, pattern: 'youtube-*' }
+      - run: |
+          gh release view "$TAG" > /dev/null 2>&1 || gh release create "$TAG" --title "Fresh Beyond films for YouTube ($TAG)" --notes "The 3D films of Fresh Beyond (gisfresh.me), wide and upright, with subtitles and thumbnails." --latest=false
+          find /tmp/got -type f \( -name '*.mp4' -o -name '*.srt' -o -name '*.jpg' \) -print0 | xargs -0 -n 8 gh release upload "$TAG" --clobber
