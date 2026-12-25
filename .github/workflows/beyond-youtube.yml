@@ -1,0 +1,36 @@
+# Makes the YouTube files of the 3D films listed in .beyond-voice/youtube.json ({ "ref": a branch or commit of Fresh, "ids": [...] }),
+# with their recordings from this repository. Each film is an artifact of the run: wide, upright, subtitles and thumbnail.
+name: Beyond, YouTube files
+on:
+  push:
+    branches: [claude/project-thread-nya30t]
+    paths: ['.beyond-voice/youtube.json']
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs: { ids: '${{ steps.n.outputs.ids }}', ref: '${{ steps.n.outputs.ref }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: .beyond-voice }
+      - id: n
+        run: python3 -c 'import json; j = json.load(open(".beyond-voice/youtube.json")); print("ids=" + json.dumps(j["ids"])); print("ref=" + j["ref"])' >> "$GITHUB_OUTPUT"
+  film:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: { id: '${{ fromJSON(needs.list.outputs.ids) }}' }
+    env: { ID: '${{ matrix.id }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, path: media, sparse-checkout: beyond/audio/cine, filter: 'blob:none' }
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, repository: 206713-dotcom/fresh, ref: '${{ needs.list.outputs.ref }}', path: fresh, filter: 'blob:none', sparse-checkout: "beyond\npractical/vendor\nscripts\n.beyond-narration\n.riemann-narration\nriemann" }
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null && cd fresh && npm i --no-save --silent playwright && npx playwright install --with-deps chromium > /dev/null
+      - run: cd fresh && node scripts/cine-export.mjs "$ID" /tmp/out --audio "../media/beyond/audio/cine/$ID.mp3"
+      - uses: actions/upload-artifact@v4
+        with: { name: 'youtube-${{ matrix.id }}', path: /tmp/out, retention-days: 30, compression-level: 0 }
