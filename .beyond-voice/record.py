@@ -13,7 +13,7 @@ if os.environ.get('ENGINE') == 'qwen': from voice_qwen import Voice, RATE, words
 else: from voice import Voice, RATE, words, letters
 VOICE, PLAN, OUT, ME, N = os.environ['VOICE'], json.load(open(sys.argv[3])), sys.argv[4], int(sys.argv[5]), int(sys.argv[6])
 LIMIT, GOES, MAX_GAP = 300, 5, .85
-KIND = {'video': dict(lead=.30, gap=.34, tail=.55, title=.85), 'cine': dict(lead=.2, gap=.2, tail=.35, title=.85, max=.6), 'film': dict(lead=.6, gap=.55, tail=.9, line=2.6), 'intro': dict(lead=.6, gap=.85, tail=1.4, line=2.6)}
+KIND = {'long': dict(lead=.25, gap=.26, tail=.45, title=.8, max=.7), 'video': dict(lead=.30, gap=.34, tail=.55, title=.85), 'cine': dict(lead=.2, gap=.2, tail=.35, title=.85, max=.6), 'film': dict(lead=.6, gap=.55, tail=.9, line=2.6), 'intro': dict(lead=.6, gap=.85, tail=1.4, line=2.6)}
 size = lambda v: sum(len(s) for c in v['scenes'] for s in c['say'])
 shares = [[0, []] for _ in range(N)]
 for v in sorted(PLAN, key=size, reverse=True):
@@ -86,7 +86,7 @@ def record(v):
     t0, k = time.time(), KIND[v['kind']]; made = [scene(c, k, v['id']) for c in v['scenes']]; track = np.concatenate([b for b, _ in made])
     mp3 = f"{OUT}/mp3/{v['mp3']}"; os.makedirs(os.path.dirname(mp3), exist_ok=True); save(track, mp3)
     d, s = [round(len(b) / RATE, 3) for b, _ in made], [x for _, x in made]; name = VOICE if os.environ.get('ENGINE') else f'Ming-3.0-tts {VOICE}'
-    j = {'sig': v['sig'], 'voice': name, 'd': d, 's': s} if v['kind'] in ('video', 'cine') else {'v': 1, 'voice': name, 'sig': v['sig'], 'd': d, 'c': [[p[0] for p in x] for x in s]}
+    j = {'sig': v['sig'], 'voice': name, 'd': d, 's': s} if v['kind'] in ('video', 'cine', 'long') else {'v': 1, 'voice': name, 'sig': v['sig'], 'd': d, 'c': [[p[0] for p in x] for x in s]}
     f = f"{OUT}/json/{v['json']}"; os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'w').write(json.dumps(j, separators=(',', ':')) + '\n')
     json.dump(REPORT, open(f'{OUT}/report-{ME}.json', 'w'), indent=0)
     print(f"{v['id']}: {len(track) / RATE / 60:.1f} min in {time.time() - t0:.0f} s", flush=True)
