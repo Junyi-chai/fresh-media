@@ -90,6 +90,8 @@ def record(v):
     f = f"{OUT}/json/{v['json']}"; os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'w').write(json.dumps(j, separators=(',', ':')) + '\n')
     json.dump(REPORT, open(f'{OUT}/report-{ME}.json', 'w'), indent=0)
     print(f"{v['id']}: {len(track) / RATE / 60:.1f} min in {time.time() - t0:.0f} s", flush=True)
+made = 0
 for v in MINE:
-    try: record(v)
+    try: record(v); made += 1
     except Exception as e: print(f"{v['id']}: FAILED {e!r}", flush=True)
+if MINE and not made: raise SystemExit('nothing was recorded')
