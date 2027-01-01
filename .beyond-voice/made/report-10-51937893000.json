@@ -1,0 +1,145 @@
+[
+{
+"video": "la-6-2",
+"text": "Nobody's told these poodles there's a road. There are a hundred of them, on a moor, facing every which way. They all jump by the same rule. Five jumps from now, every single one'll be standing on that road.",
+"heard": " Nobody's told these poodles there's a road. There are a hundred of them, on a moor, facing every which way. They all jump by the same rule. Five jumps from now, every single one will be standing on that road.",
+"off": 0.01,
+"sure": 0.97,
+"rate": 19.8,
+"extra": 0.05,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "la-6-2",
+"text": "Here's the rule. This one's two steps east, and one step north. Add them up. Three. That's how far east she goes next. And her old two? That's how far north. So now she's at three and two. And there's nothing in it about a road.",
+"heard": " Here's the rule. This one's two steps east and one step north. Add them up. Three. That's  how far east she goes next. And her old two. That's how far north. So now she's at three  and two and there's nothing in it about a road.",
+"off": 0.0,
+"sure": 0.82,
+"rate": 19.6,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-2",
+"text": "Off they go. One. Two. Three. Each time, they land on the other side of it, and closer. Four. Five. They're spreading out for miles, so we're backing off as fast as they are.",
+"heard": " Off they go. One, two, three. Each time they land on the other side of it and closer.  Four, five. They're spreading out for miles, so we're backing off as fast as they are.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 20.3,
+"extra": 0.04,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-2",
+"text": "So who put the road there? The rule did. If you start on it, you stay on it. Each jump just takes you about one point six times as far out. It's one of the rule's own directions. An eigenvector, if you're being posh.",
+"heard": " So who put the road there? The rule did. If you start on it, you stay on it.  Each jump just takes you about 1.6 times as far out. It's one of the rule's own directions.  An eigenvector if you're being posh.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 18.8,
+"extra": 0.06,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-2",
+"text": "And there's a second one, straight across the first. On this line, a jump throws you over to the other side. But you only get about six tenths as far. So back and forth she goes, and in, and in, and in.",
+"heard": " And there's a second one, straight across the first on this line.  A jump throws you over to the other side, but you only get about six tenths as far.  So back and forth she goes, and in, and in, and in.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 18.2,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-2",
+"text": "Your turn. This is Kevin. He's starting on the purple line, a hundred steps from the road. He jumps ten times. Where does he end up? Pause the video and choose your answer.",
+"heard": " Your turn. This is Kevin. He's starting on the purple line, a hundred steps from the road.  He jumps ten times. Where does he end up? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.84,
+"rate": 18.3,
+"extra": 0.02,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-2",
+"text": "Less than a step from the middle. The purple line's his own direction, so he never leaves it. He just keeps losing about four tenths of what's left. Miles away takes a bit of road, and he hasn't got any in him.",
+"heard": " Less than a step from the middle, the purple lines his own direction so he never leaves it.  He just keeps losing about four tenths of what's left.  Miles away takes a bit of road and he hasn't got any in him.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 22.9,
+"extra": 0.06,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-2",
+"text": "And everybody else is a mixture. A bit of road, and a bit of purple. So split her up, once. Now a hundred jumps isn't a hundred sums. The road bit just grows by about one point six each time. The purple bit's gone. That's what people mean by diagonalising.",
+"heard": " And everybody else is a mixture. A bit of road and a bit of purple. So split her up.  Once, now a hundred jumps isn't a hundred sums. The road bit just grows by about 1.6 each time.  The purple bit's gone. That's what people mean by diagonalized...",
+"off": 0.02,
+"sure": 0.87,
+"rate": 19.6,
+"extra": -0.0,
+"goes": 1,
+"bad": 0.02
+},
+{
+"video": "la-6-2",
+"text": "Have a go yourself. Turn her round to a new start, and here's where her next five jumps take her. It's really hard to miss the road.",
+"heard": " Have a go yourself. Turn her round to a new start. And here's where her next five jumps  take her. It's really hard to miss the road.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 20.5,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-2",
+"text": "You've met this poodle before. Start her at one and nought, and read out how far east she gets. One. One. Two. Three. Five. Eight. Thirteen. It's the Fibonacci numbers. They've been bouncing along this road the whole time.",
+"heard": " You've met this poodle before, start her at 1 and 0 and rate out how far east she gets  1, 1, 2, 3, 5, 8, 13, it's the Fibonacci numbers.  They've been bouncing along this road the whole time.",
+"off": 0.02,
+"sure": 0.87,
+"rate": 23.7,
+"extra": 0.06,
+"goes": 1,
+"bad": 0.02
+},
+{
+"video": "la-6-2",
+"text": "And that means you can skip the queue. Say you want the tenth one. Take the road bit, take off the purple bit, and you get fifty-five. This thing's stuffed with the square root of five. And it's never once come out with half a poodle.",
+"heard": " And that means you can skip the queue. Say you want the tenth one, take the road bit, take off the purple bit, and you get fifty-five.  This thing's stuffed with the square root of five, and it's never once come out with half a poodle.",
+"off": 0.0,
+"sure": 0.87,
+"rate": 22.9,
+"extra": 0.05,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-2",
+"text": "It doesn't always work, mind. Here's a rule that only slides you sideways. It's got one direction of its own, and there isn't a second. So there's nothing to split her into.",
+"heard": " It doesn't always work, Mind. Here's a rule that only slides you sideways. It's got one direction  of its own and there isn't a second, so there's nothing to split her into.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 22.3,
+"extra": 0.03,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-6-2",
+"text": "So if you've got to do something a hundred times over, don't start yet. Look for the directions it leaves alone, and do it all in one go. Now, one for the comments. Where do you always end up, whatever you set out to do?",
+"heard": " So, if you've got to do something a hundred times over, don't start yet.  Look for the directions it leaves alone and do it all in one go.  Now, one for the comments.  Where do you always end up?  Whatever you set out to do?",
+"off": 0.0,
+"sure": 0.97,
+"rate": 19.2,
+"extra": 0.15,
+"goes": 1,
+"bad": 0.0
+}
+]

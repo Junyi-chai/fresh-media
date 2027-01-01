@@ -1,0 +1,167 @@
+[
+{
+"video": "pf-1-3",
+"text": "These three polecats have to get a carpet down the river. There's no end to the places where they could stand. But there's only one where nobody gets eaten.",
+"heard": " These three polecats have to get a carpet down the river.  There's no end to the places where they could stand,  but there's only one where nobody gets eaten.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 24.7,
+"extra": 0.12,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "pf-1-3",
+"text": "Here's how it works. The places are the odd numbers, one after another, for ever. If the number's a prime, it's got a good strong leaf. If it isn't, it hasn't.",
+"heard": " Here's how it works. The places are the odd numbers, one after another, forever. If the  numbers are prime, it's got a good strong leaf. If it isn't, it hasn't.",
+"off": 0.02,
+"sure": 0.96,
+"rate": 19.4,
+"extra": 0.06,
+"goes": 1,
+"bad": 0.02
+},
+{
+"video": "pf-1-3",
+"text": "Twenty-five has a leaf with a hole in it, because it's five fives. And look who's sitting on the multiples of three. Nine, fifteen, twenty-one. They're in every third place, and it's always dinner time.",
+"heard": " 25 has a leaf with a hole in it, because it's five fives.  And look who's sitting on the multiples of three.  9, 15, 21.  They're in every third place.  And it's always dinner time.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 20.4,
+"extra": 0.05,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "pf-1-3",
+"text": "They're holding the carpet, so they can't spread out or bunch up. They need three leaves in a row. You could go looking for those all night, and still have the whole river left.",
+"heard": " They're holding the carpet so they can't spread out or bunch up.  They need three leaves in a row.  You could go looking for those all night and still have the whole river left.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 24.1,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "pf-1-3",
+"text": "But they don't have to try every place. They only have to ask one thing. Where's the crocodile?",
+"heard": " But they don't have to try every place. They only have to ask one thing. Where's the crocodile?",
+"off": 0.0,
+"sure": 0.94,
+"rate": 21.0,
+"extra": 0.02,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "pf-1-3",
+"text": "They come every third place, and three of you are standing in a row. So he's under the first one. Or he's under the middle one. Or he's under the last one. That's three cases, and there isn't a fourth.",
+"heard": " They come every third place and three of you are standing in a row so he's under the first  one or he's under the middle one or he's under the last one.  That's three cases.  And there isn't a fourth.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 23.1,
+"extra": 0.12,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "pf-1-3",
+"text": "That's the trick. Divide any number by three, and you've got nought, one or two left over. So this river goes on for ever, and there are only three kinds of place in it.",
+"heard": " That's the trick. Divide any number by 3 and you've got not one or two left over.  So this river goes on forever and there are only three kinds of place in it.",
+"off": 0.04,
+"sure": 0.93,
+"rate": 19.1,
+"extra": 0.03,
+"goes": 1,
+"bad": 0.04
+},
+{
+"video": "pf-1-3",
+"text": "There's one exception, right at the start. Three is a multiple of three, but it's still a prime. So the crocodile on that leaf is only a baby, and he's asleep. Three, five, seven. That's their one safe place.",
+"heard": " There's one exception right at the start.  Three is a multiple of three, but it's still a prime.  So the crocodile on that leaf is only a baby, and he's asleep.  Three, five, seven. That's their one safe place.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 22.8,
+"extra": 0.12,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "pf-1-3",
+"text": "Try and prove me wrong. Send them anywhere you like, and see who's got the crocodile.",
+"heard": " Try and prove me wrong. Send them anywhere you like and see who's got the crocodile",
+"off": 0.0,
+"sure": 0.97,
+"rate": 21.2,
+"extra": 0.04,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "pf-1-3",
+"text": "Your turn. One of them gives up and goes home. Now there are only two, still two numbers apart. How many safe places are there for a pair? Pause the video and choose your answer.",
+"heard": " Your turn. One of them gives up and goes home. Now there are only two, still two numbers apart.  How many safe places are there for repair? Pause the video and choose your answer.",
+"off": 0.01,
+"sure": 0.96,
+"rate": 18.8,
+"extra": 0.06,
+"goes": 1,
+"bad": 0.01
+},
+{
+"video": "pf-1-3",
+"text": "Nobody knows. Eleven and thirteen are fine. So are a hundred and one and a hundred and three. People keep on finding more, and it looks as if there's always another pair. But nobody has ever proved it.",
+"heard": " Nobody knows. 11 and 13 are fine so are 101 and 103. People keep on finding more and it looks as if there's always another pair but nobody has ever proved it.",
+"off": 0.04,
+"sure": 0.96,
+"rate": 25.4,
+"extra": 0.02,
+"goes": 1,
+"bad": 0.04
+},
+{
+"video": "pf-1-3",
+"text": "It's just as good on monsters. Is this one a square number? Well, a square never leaves two when you divide it by three. This one does. So no, it isn't, and nobody had to look for its root.",
+"heard": " It's just as good on monsters. Is this one a square number?  Well, a square never leaves 2 when you divide it by 3.  This one does, so no it isn't. And nobody had to look for its root.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 19.3,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "pf-1-3",
+"text": "Sometimes you need a lot of cases. In nineteen seventy-six, two mathematicians said that four colours are enough for any map. They'd got it down to nearly two thousand cases, and a computer had checked them all. Plenty of people hated that, because nobody could read the whole proof.",
+"heard": " Sometimes you need a lot of cases. In 1976, two mathematicians said that four  colors are enough for any map. They'd got it down to nearly 2,000 cases and a  computer had checked them all. Plenty of people hated that because nobody could  read the whole proof.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 21.6,
+"extra": 0.06,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "pf-1-3",
+"text": "So later on, another program checked every step.",
+"heard": " So later on, another program checked every step.",
+"off": 0.0,
+"sure": 0.98,
+"rate": 16.5,
+"extra": 0.1,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "pf-1-3",
+"text": "So when there's far too much to check, look for a few boxes. Then make sure there's nothing left outside them. Now, one for the comments. When you and your friends carry a sofa, which end do you always get stuck with?",
+"heard": " So, when there's far too much to check, look for a few boxes, then make sure there's  nothing left outside them.  Now, one for the comments.  When you and your friends carry a sofa, which end do you always get stuck with?",
+"off": 0.0,
+"sure": 0.95,
+"rate": 22.0,
+"extra": 0.01,
+"goes": 1,
+"bad": 0.0
+}
+]
