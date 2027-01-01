@@ -1,0 +1,167 @@
+[
+{
+"video": "la-8-1",
+"text": "Somewhere in this river, two directions are about to turn into one. And this gharial's going to do it with his mouth.",
+"heard": " Somewhere in this river, two directions are about to turn into one, and this  Corioles going to do it with his mouth.",
+"off": 0.05,
+"sure": 0.9,
+"rate": 24.8,
+"extra": 0.1,
+"goes": 1,
+"bad": 0.05
+},
+{
+"video": "la-8-1",
+"text": "A gharial's a crocodile who took the nose too far. The pot on the end means he's a boy. He's got about a hundred teeth, and they're only for fish. Which is awkward, because here come the fish.",
+"heard": " Agar.io is a crocodile who took the nose too far. The pod on the end means he's a boy,  he's got about 100 teeth, and they're only for fish, which is awkward. Because here come the fish.",
+"off": 0.05,
+"sure": 0.88,
+"rate": 24.9,
+"extra": 0.1,
+"goes": 1,
+"bad": 0.05
+},
+{
+"video": "la-8-1",
+"text": "They're not really swimming. The water carries them, and one small matrix tells it where to go. Nearly every fish ends up going round a bend.",
+"heard": " They're not really swimming, the water carries them, and one small matrix tells it where  to go.  Nearly every fish ends up going round a bend.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 22.0,
+"extra": 0.11,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "But look along his top jaw. Those fish go dead straight, out past the end of his nose. Now look along the bottom one. Dead straight again, only these ones are going in. He hasn't noticed yet.",
+"heard": " But look along his top jaw. Those fish go dead straight out past the end of his nose.  Now look along the bottom one. Dead straight again. Only these ones are going in. He hasn't noticed yet.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 18.9,
+"extra": 0.02,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "A straight line like that's called an eigenvector. Get two of them, and you've understood the whole river. Every fish is a bit of this line and a bit of that one.",
+"heard": " A straight line like that's called an eigenvector.  Get two of them and you've understood the whole river.  Every fish is a bit of this line and a bit of that one.",
+"off": 0.0,
+"sure": 0.94,
+"rate": 24.0,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "So you want two. And now he's getting bored, and he's shutting his mouth. The lines are stuck to his jaws, so they come along.",
+"heard": " So you want two? And now he's getting bored and he's shutting his mouth.  The lines are stuck to his jaws so they come along.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 20.7,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "Shut. Two lines have come down on top of each other, and there's one left. You can look for the other one all day. It isn't hiding. There just isn't one. And that's the weird part.",
+"heard": " Shut.  Two lines have come down on top of each other and there's one left.  You can look for the other one all day.  It isn't hiding.  There just isn't one.  And that's the weird part.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 19.8,
+"extra": 0.09,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "So what does the water do now? Above him, everything goes forwards. Below him, everything goes backwards. And the further away you are, the quicker it goes.",
+"heard": " So what does the water do now? Above him, everything goes forwards, below him,  everything goes backwards, and the further away you are the quicker it goes.",
+"off": 0.0,
+"sure": 0.96,
+"rate": 22.2,
+"extra": 0.16,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "Your turn. These fish are in a straight column, and his mouth stays shut. After a very long time, how is the column lying? Pause the video and choose your answer.",
+"heard": " Your turn. These fish are in a straight column and his mouth stays shut after a very long  time. How is the column lying? Pause the video and choose your answer.",
+"off": 0.0,
+"sure": 0.97,
+"rate": 20.5,
+"extra": 0.08,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "Nearly flat, but never quite. The top fish keeps getting further ahead, so the column leans over more and more. But it's still as high up as it was at the start. So it never quite lies down.",
+"heard": " Nearly flat, but never quite, the top fish keeps getting further ahead, so the column  leans over more and more but it's still as high up as it was at the start, so it never  quite lies down.",
+"off": 0.0,
+"sure": 0.93,
+"rate": 22.6,
+"extra": 0.04,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "And look how it goes. One tick, one length ahead. Two ticks, two lengths. Three ticks, three. With two lines, every tick multiplied something. Now something's only counting. Write that down, and you get a t, all by itself.",
+"heard": " And look how it goes. One tick, one length ahead, two ticks, two lengths, three ticks,  three with two lines, every tick multiplied something, now something's only counting.  Write that down, and you get a T all by itself.",
+"off": 0.0,
+"sure": 0.83,
+"rate": 16.7,
+"extra": 0.16,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "Your go. Open his mouth a crack, and see how soon you get the second line back.",
+"heard": " Your go open his mouth a crack and see how soon you get the second line back",
+"off": 0.0,
+"sure": 0.95,
+"rate": 19.3,
+"extra": 0.04,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "So what do you do with a fish that hasn't got a line? You write down where it gets pushed. The top one's pushed along his jaws. A fish on his jaws doesn't get pushed at all. That's called a Jordan chain.",
+"heard": " So what do you do with a fish that hasn't got a line?  You write down where it gets pushed.  The top ones pushed along his jaws.  A fish on his jaws doesn't get pushed at all.  That's called a Jordan chain.",
+"off": 0.0,
+"sure": 0.88,
+"rate": 21.5,
+"extra": 0.1,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "A bigger matrix can lose more of its lines, and then the chains get longer. But it's never worse than that. Allow complex numbers, and every matrix is straight lines with chains hooked on. It's named after Camille Jordan, whose book came out in eighteen seventy.",
+"heard": " A bigger matrix can lose more of its lines, and then the chains get longer, but it's  never worse than that.  Allow complex numbers and every matrix is straight lines with chains hooked on.  It's named after Camille Jordan, whose book came out in 1870.",
+"off": 0.0,
+"sure": 0.95,
+"rate": 21.5,
+"extra": 0.07,
+"goes": 1,
+"bad": 0.0
+},
+{
+"video": "la-8-1",
+"text": "So if a plain t turns up in your answer, and nobody put it there, two directions have become one. Oh. He's opened his mouth again. That's the second line, and it goes straight in. Now, one for the comments. What did you have two of, until they turned out to be the same thing?",
+"heard": " So if a plain tea turns up in your answer and nobody put it there, two directions have  become one, oh he's opened his mouth again, that's the second line, and it goes straight  in.  Now, one for the comments?  What did you have two of until they turned out to be the same thing?",
+"off": 0.0,
+"sure": 0.97,
+"rate": 22.6,
+"extra": 0.05,
+"goes": 1,
+"bad": 0.0
+}
+]
