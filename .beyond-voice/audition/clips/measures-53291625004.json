@@ -1,0 +1,254 @@
+{
+ "csm.0.1": {
+  "s": 29.6,
+  "wer": 0.1,
+  "hz": 135,
+  "move": 11.4,
+  "pauses": 7,
+  "longest": 8.0,
+  "said": "OK, so grab a basketball and just stick a tennis ball  on top of it.  The basketball does like a normal boring bounce,  but the tennis ball, it goes flying way over your head.  In the perfect version, it goes nine times higher  than where you dropped it.  Nine, and you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "csm.1.1": {
+  "s": 30.5,
+  "wer": 0.257,
+  "hz": 129,
+  "move": 10.1,
+  "pauses": 8,
+  "longest": 8.13,
+  "said": "OK, so grab a basketball and just stick a tennis ball  on top of it.  And then the basketball does like a normal, boring bounce.  But the tennis ball, it goes flying way over your head.  In this perfect version, it goes nine times higher  than where you dropped it.  Nine, and you didn't."
+ },
+ "csm.2.1": {
+  "s": 28.9,
+  "wer": 0.471,
+  "hz": 149,
+  "move": 18.3,
+  "pauses": 10,
+  "longest": 7.84,
+  "said": "OK, so grab a basketball and just stick a tennis ball.  The basketball does like a normal boring bounce,  but the tennis ball, it goes flying way over your head.  In the perfect version, it goes nine times."
+ },
+ "csm.3.1": {
+  "s": 39.4,
+  "wer": 0.157,
+  "hz": 106,
+  "move": 13.2,
+  "pauses": 14,
+  "longest": 7.65,
+  "said": "Okay, so, grab a basketball  and just stick a tennis ball on top of it.  And then,  let go of both.  The basketball does like a normal boring bounce,  but the tennis ball,  you're fucking flying way over your head.  In the perfect version, it goes nine times higher  than where you dropped it, nine.  You didn't plug anything in, so."
+ },
+ "dia.11.1": {
+  "s": 22.8,
+  "wer": 0.0,
+  "hz": 171,
+  "move": 24.9,
+  "pauses": 10,
+  "longest": 1.22,
+  "said": "Okay, so grab a basketball and just stick a tennis ball  on top of it and then let go of both.  The basketball does like a normal boring bounce,  but the tennis ball, it goes flying way over your head.  In the perfect version, it goes nine times higher  than where you dropped it, nine!  And you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "dia.42.1": {
+  "s": 19.7,
+  "wer": 0.0,
+  "hz": 152,
+  "move": 14.2,
+  "pauses": 7,
+  "longest": 0.74,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it and then let go  of both.  The basketball does like a normal boring bounce, but the tennis ball, it goes flying  way over your head.  In the perfect version, it goes nine times higher than where you dropped it.  Nine!  And you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "low.relaxed.1": {
+  "s": 19.7,
+  "wer": 0.0,
+  "hz": 99,
+  "move": 15.7,
+  "pauses": 7,
+  "longest": 0.29,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it, and then let go  of both.  The basketball does like a normal boring bounce, but the tennis ball, it goes flying  way over your head.  In the perfect version, it goes nine times higher than where you dropped it.  Nine.  And you didn't plug anything in.  So hang on.  Where's all that energy coming from?"
+ },
+ "low.relaxed.2": {
+  "s": 17.9,
+  "wer": 0.0,
+  "hz": 103,
+  "move": 12.5,
+  "pauses": 3,
+  "longest": 0.45,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it and then let go  of both.  The basketball does like a normal boring bounce, but the tennis ball, it goes flying  way over your head.  In the perfect version, it goes nine times higher than where you dropped it.  Nine and you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "orpheus.leah.1": {
+  "s": 28.8,
+  "wer": 0.0,
+  "hz": 218,
+  "move": 17.8,
+  "pauses": 15,
+  "longest": 1.12,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it, and then let go  of both.  The basketball does like a normal boring bounce, but the tennis ball, it goes flying  way over your head.  In the perfect version, it goes nine times higher than where you dropped it, NINE.  And you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "orpheus.leah.2": {
+  "s": 29.6,
+  "wer": 0.0,
+  "hz": 232,
+  "move": 12.5,
+  "pauses": 14,
+  "longest": 0.9,
+  "said": "Okay, so grab a basketball and just stick a tennis ball  on top of it, and then let go of both.  The basketball does like a normal boring bounce,  but the tennis ball, it goes flying way over your head.  In the perfect version, it goes nine times higher  than where you dropped it, nine!  And you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "orpheus.leo.1": {
+  "s": 23.5,
+  "wer": 0.014,
+  "hz": 132,
+  "move": 17.6,
+  "pauses": 15,
+  "longest": 1.09,
+  "said": "OK, so grab a basketball and just stick a tennis ball on top of it and then let go of both.  The basketball does like a normal boring bounce, but the tennis ball, it goes flying way over your head.  In the perfect version, it goes nine times higher than where you dropped it. Nine!  And you didn't plug anything in. So hang on. Where's all that energy coming from?"
+ },
+ "orpheus.leo.2": {
+  "s": 24.4,
+  "wer": 0.014,
+  "hz": 126,
+  "move": 17.0,
+  "pauses": 16,
+  "longest": 0.74,
+  "said": "OK, so grab a basketball and just stick a tennis ball on top of it and then let go of both.  The basketball does like a normal boring bounce, but the tennis ball, it goes flying way over your head.  In the perfect version, it goes nine times higher than where you dropped it.  Nine! And you didn't plug anything in.  So, hang on, where's all that energy coming from?"
+ },
+ "orpheus.tara.1": {
+  "s": 35.5,
+  "wer": 0.0,
+  "hz": 180,
+  "move": 13.6,
+  "pauses": 16,
+  "longest": 3.07,
+  "said": "Okay so grab a basketball and just stick a tennis ball on top of it and then let go of both.  The basketball does like a normal boring bounce but the tennis ball it goes flying  way over your head.  In the perfect version it goes nine times higher than where you dropped it. Nine!  And you didn't plug anything in. So hang on, where's all that energy coming from?"
+ },
+ "orpheus.tara.2": {
+  "s": 31.8,
+  "wer": 0.0,
+  "hz": 187,
+  "move": 15.6,
+  "pauses": 13,
+  "longest": 1.86,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it and then let go of both.  The basketball does like a normal boring bounce, but the tennis ball? It goes flying  way over your head. In the perfect version it goes nine times higher than where you dropped it.  Nine! And you didn't plug anything in. So hang on, where's all that energy coming from?"
+ },
+ "orpheus.zac.1": {
+  "s": 31.5,
+  "wer": 0.0,
+  "hz": 124,
+  "move": 19.9,
+  "pauses": 16,
+  "longest": 1.95,
+  "said": "Okay, so grab a basketball  and just stick a tennis ball on top of it.  And then let go of both.  The basketball does like a normal boring bounce,  but the tennis ball, it goes flying way over your head.  In the perfect version,  it goes nine times higher than where you dropped it.  Nine!  And you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "orpheus.zac.2": {
+  "s": 28.5,
+  "wer": 0.014,
+  "hz": 122,
+  "move": 17.7,
+  "pauses": 13,
+  "longest": 1.44,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it, and then let go of both.  The basketball does, like, a normal boring bounce, but the tennis ball? It goes flying.  Way over your head. In the perfect version that goes nine times higher than where you  dropped it. Nine! And you didn't plug anything in. So, hang on, where's all that energy coming from?"
+ },
+ "qwendesign.london.1": {
+  "s": 25.2,
+  "wer": 0.029,
+  "hz": 253,
+  "move": 20.2,
+  "pauses": 10,
+  "longest": 0.54,
+  "said": "OK, so grab a basketball and just stick a tennis ball  on top of it, and then let go both.  The basketball does like a normal boring bounce.  But the tennis ball, it goes flying way over your head.  In the perfect version, it goes nine times higher  than where you dropped it.  Nine!  And you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "qwendesign.london.2": {
+  "s": 27.3,
+  "wer": 0.0,
+  "hz": 225,
+  "move": 16.0,
+  "pauses": 16,
+  "longest": 0.58,
+  "said": "Okay, so grab a basketball,  and just stick a tennis ball on top of it.  And then let go of both.  The basketball does like a normal boring bounce,  but the tennis ball, it goes flying way over your head.  In the perfect version,  it goes nine times higher than where you dropped it.  Nine!  And you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "qwendesign.mate.1": {
+  "s": 31.3,
+  "wer": 0.029,
+  "hz": 150,
+  "move": 16.2,
+  "pauses": 14,
+  "longest": 0.96,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it.  And then let go of both.  The basketball does like a normal boring bounce, but the tennis ball?  It goes flying way over your head.  In the perfect version, it goes nine times higher than where you dropped it.  Nine!  And you didn't plug anything in.  So hang on.  Where is all that energy coming from?"
+ },
+ "qwendesign.mate.2": {
+  "s": 34.1,
+  "wer": 0.0,
+  "hz": 224,
+  "move": 20.6,
+  "pauses": 13,
+  "longest": 0.8,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it, and then let go of both.  The basketball does like a normal boring bounce, but the tennis ball?  It goes flying way over your head. In the perfect version, it goes nine times higher  than where you dropped it. Nine. And you didn't plug anything in. So hang on,  where's all that energy coming from?"
+ },
+ "qwendesign.sis.1": {
+  "s": 29.1,
+  "wer": 0.0,
+  "hz": 282,
+  "move": 11.8,
+  "pauses": 12,
+  "longest": 0.77,
+  "said": "Okay, so grab a basketball  and just stick a tennis ball on top of it  and then let go of both.  The basketball does like a normal boring bounce,  but the tennis ball, it goes flying way over your head.  In the perfect version,  it goes nine times higher than where you dropped it.  Nine!  And you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "qwendesign.sis.2": {
+  "s": 25.1,
+  "wer": 0.0,
+  "hz": 271,
+  "move": 12.4,
+  "pauses": 15,
+  "longest": 1.02,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it.  And then let go of both.  The basketball does like a normal boring bounce.  But the tennis ball, it goes flying way over your head.  In the perfect version, it goes nine times higher than where you dropped it.  Nine!  And you didn't plug anything in!  So hang on, where's all that energy coming from?"
+ },
+ "qwendesign.tutor.1": {
+  "s": 29.8,
+  "wer": 0.0,
+  "hz": 172,
+  "move": 17.2,
+  "pauses": 12,
+  "longest": 0.67,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it, and then let go  of both.  The basketball does like a normal boring bounce, but the tennis ball?  It goes flying way over your head.  In the perfect version, it goes nine times higher than where you dropped it.  Nine!  And you didn't plug anything in.  So, hang on, where's all that energy coming from?"
+ },
+ "qwendesign.tutor.2": {
+  "s": 23.8,
+  "wer": 0.0,
+  "hz": 195,
+  "move": 17.3,
+  "pauses": 7,
+  "longest": 0.67,
+  "said": "Okay, so grab a basketball and just stick a tennis ball  on top of it and then let go of both.  The basketball does like a normal boring bounce,  but the tennis ball, it goes flying way over your head.  In the perfect version, it goes nine times higher  than where you dropped it.  Nine, and you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "qwendesign.yank.1": {
+  "s": 26.0,
+  "wer": 0.0,
+  "hz": 315,
+  "move": 12.5,
+  "pauses": 13,
+  "longest": 0.7,
+  "said": "Okay, so grab a basketball and just stick a tennis ball  on top of it and then let go of both.  The basketball does like a normal boring bounce,  but the tennis ball, it goes flying way over your head.  In the perfect version,  it goes nine times higher than where you dropped it.  Nine, and you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "qwendesign.yank.2": {
+  "s": 29.4,
+  "wer": 0.0,
+  "hz": 343,
+  "move": 12.0,
+  "pauses": 17,
+  "longest": 0.93,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it and then let go of both.  The basketball does like a normal boring bounce, but the tennis ball, it goes flying  way over your head. In the perfect version, it goes nine times higher than where you dropped it.  Nine! And you didn't plug anything in. So hang on, where's all that energy coming from?"
+ },
+ "turbo.own.1": {
+  "s": 23.7,
+  "wer": 0.0,
+  "hz": 236,
+  "move": 13.8,
+  "pauses": 10,
+  "longest": 0.7,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it.  And then let go of both.  The basketball does like a normal boring bounce, but the tennis ball, it goes flying  way over your head.  In the perfect version, it goes nine times higher than where you dropped it.  Nine!  And you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ },
+ "turbo.own.2": {
+  "s": 24.2,
+  "wer": 0.0,
+  "hz": 232,
+  "move": 11.8,
+  "pauses": 10,
+  "longest": 0.8,
+  "said": "Okay, so grab a basketball and just stick a tennis ball on top of it and then let go  of both.  The basketball does like a normal boring bounce, but the tennis ball, it goes flying  way over your head.  In the perfect version, it goes nine times higher than where you dropped it.  Nine!  And you didn't plug anything in.  So hang on, where's all that energy coming from?"
+ }
+}
