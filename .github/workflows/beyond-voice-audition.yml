@@ -3,7 +3,7 @@
 name: Beyond voice audition
 on:
   push:
-    branches: [claude/project-thread-nya30t]
+    branches: [claude/project-thread-od6xp6]
     paths: ['.beyond-voice/audition/say.py']
 permissions:
   contents: read
@@ -15,12 +15,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { m: voxcpm, pip: 'torch==2.6.0 torchaudio==2.6.0 torchcodec==0.2.1 voxcpm' }
+          - { m: qwendesign, pip: 'qwen-tts' }
+          - { m: low, pip: 'qwen-tts' }
           - { m: orpheus, pip: 'torch==2.6.0 snac llama-cpp-python huggingface_hub' }
-          - { m: pocket, pip: 'tokenizers==0.22.1 pocket-tts' }
+          - { m: turbo, pip: 'chatterbox-tts' }
+          - { m: csm, pip: 'torch==2.8.0 torchaudio==2.8.0 transformers==4.57.1 accelerate librosa' }
+          - { m: dia, pip: 'torch==2.8.0 torchaudio==2.8.0 transformers==4.57.1 accelerate librosa' }
     steps:
       - uses: actions/checkout@v4
-        with: { persist-credentials: false, sparse-checkout: .beyond-voice/audition }
+        with: { persist-credentials: false, sparse-checkout: .beyond-voice }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: |
@@ -62,4 +65,4 @@ jobs:
       - run: |
           mkdir -p .beyond-voice/audition/clips; cp /tmp/clips/*.mp3 /tmp/clips/measures-*.json .beyond-voice/audition/clips/
           git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add --sparse .beyond-voice/audition/clips; git commit -qm 'Beyond voice audition: clips'; git pull -q --rebase; git push origin HEAD:claude/project-thread-nya30t
+          git add --sparse .beyond-voice/audition/clips; git commit -qm 'Beyond voice audition: clips'; git pull -q --rebase; git push origin HEAD:claude/project-thread-od6xp6

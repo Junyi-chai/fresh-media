@@ -2,16 +2,16 @@
 import sys, os, re, json
 import numpy as np, soundfile as sf
 M, OUT = sys.argv[1:3]; os.makedirs(OUT, exist_ok=True)
-P = ["Okay, so this is a cat. And nobody drew it. There's no pen, no picture, nothing hiding in the computer.",
-     "It's just a bunch of arrows, stuck end to end, all spinning. That's... kind of ridiculous, right?",
-     "But here's the thing. Give me enough spinning arrows, and I can draw your dog. Your name. Your face, honestly. So how on earth does that work?"]
+P = ["Okay, so, grab a basketball, and just stick a tennis ball on top of it. And then... let go of both.",
+     "The basketball does, like, a normal boring bounce. But the tennis ball? It goes flying. Way over your head.",
+     "In the perfect version it goes nine times higher than where you dropped it. Nine! And you didn't plug anything in. So, hang on, where's all that energy coming from?"]
 T = ' '.join(P)
 WHO = {
-  'brit': "A British man in his late twenties explaining something he loves to a friend across a kitchen table. Relaxed, quick, a bit amused, quiet laugh in the voice, natural pauses and little speed-ups. Recorded close to a good microphone. Not an announcer, not a presenter.",
-  'aussie': "A young Australian woman in her twenties, bright and curious, chatting to a friend, talking fairly fast, playful, her pitch jumping about when something surprises her. Close microphone, casual, never like an advert.",
-  'dry': "A middle-aged Irish man with a soft, slightly gravelly voice and a dry sense of humour, telling a story in a pub. Unhurried but lively, with real pauses. Close microphone, very natural.",
-  'husky': "An American woman in her early thirties with a low, slightly husky voice, making a science video at home for friends. Casual, warm, a bit sarcastic, natural rhythm. Close microphone, not a commercial voice.",
-  'kid': "A nineteen year old student with a light London accent, enthusiastic and a little breathless, explaining a cool trick to a classmate, informal, quick, laughing slightly.",
+  'mate': "A twenty year old guy on a voice call with his best friend, helping him with physics homework. Totally casual, slouched in a chair, mumbling a little, half laughing, uneven pace, words running together, real breaths. Phone-quality closeness, not a presenter, not a narrator, not acting.",
+  'sis': "A twenty-two year old woman explaining homework to her little brother at the kitchen table. Relaxed, teasing, a bit tired, a small laugh now and then, pitch wandering naturally, real breaths and hesitations. Ordinary person, not a presenter, not an advert.",
+  'tutor': "A friendly American man in his thirties thinking aloud while he writes on a board, like a maths tutor recording a quick video in his bedroom. Unpolished, soft, curious, he slows down when he thinks and speeds up when he gets it. Plain everyday voice, not a broadcaster.",
+  'london': "A nineteen year old lad from London sending a voice note to a friend. Quick, cheeky, relaxed, swallowing some consonants, breath audible, amused. Completely informal, nothing like a narrator.",
+  'yank': "A nineteen year old American college student talking to her roommate about something cool she just learnt. Casual, slightly husky, excited in bits, natural vocal fry, little pauses while she thinks. Not performing, not a commercial voice.",
 }
 def put(name, w, sr):
     w = np.asarray(w, dtype=np.float32).squeeze(); sf.write(f'{OUT}/{M}.{name}.wav', w, sr); print(name, round(len(w) / sr, 1), 's', flush=True)
@@ -22,7 +22,7 @@ def join(ws, sr, gap=.22):
 def tries(names, f):
     import torch
     for n in names:
-        for seed in (1, 2, 3):
+        for seed in ((1,) if M in ('dia', 'csm') else (1, 2)):
             try: torch.manual_seed(seed); np.random.seed(seed); put(f'{n}.{seed}', *f(n, seed))
             except Exception as e: print('FAILED', n, seed, repr(e)[:300], flush=True)
 
@@ -37,10 +37,36 @@ elif M == 'voxcpm':
     from voxcpm import VoxCPM
     m = VoxCPM.from_pretrained('openbmb/VoxCPM2', load_denoiser=False, optimize=False, device='cpu')
     tries(list(WHO), lambda n, s: (m.generate(text=f'({WHO[n]}){T}', cfg_value=2.0, inference_timesteps=10), m.tts_model.sample_rate))
+elif M == 'low':   # the voice Linze chose for the 3D films, and the same voice reading loosely
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import torch
+    from qwen_tts import Qwen3TTSModel; src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'voice_qwen.py'), encoding='utf8').read(); R = re.search(r'REF = "(.*?)"\n', src)[1]
+    os.system(f"ffmpeg -nostdin -loglevel error -y -i {os.path.dirname(os.path.abspath(__file__))}/../voice-a.mp3 -ac 1 -ar 24000 /tmp/ref.wav")
+    m = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base', device_map='cpu', dtype=torch.float32)
+    def f(n, s):
+        w, sr = m.generate_voice_clone(text=T, language='English', ref_audio='/tmp/ref.wav', ref_text=R); return w[0], sr
+    tries(['relaxed'], f)
+elif M == 'csm':   # Sesame's conversation model, in two of its own made-up speakers
+    import torch; from transformers import AutoProcessor, CsmForConditionalGeneration
+    I = 'unsloth/csm-1b'; pr = AutoProcessor.from_pretrained(I); m = CsmForConditionalGeneration.from_pretrained(I, torch_dtype=torch.float32)
+    def f(n, s):
+        conv, ws = [], []
+        for x in P:   # each sentence hears the ones before it, so the speaker stays the same
+            c = conv + [{'role': n, 'content': [{'type': 'text', 'text': x}]}]
+            i = pr.apply_chat_template(c, tokenize=True, return_dict=True); o = m.generate(**i, output_audio=True, max_new_tokens=200, do_sample=True, temperature=.8, depth_decoder_temperature=.8)
+            a = np.asarray(o[0].float().cpu().numpy(), np.float32).squeeze(); ws.append(a); conv.append({'role': n, 'content': [{'type': 'text', 'text': x}, {'type': 'audio', 'path': a}]})
+        return join(ws, 24000), 24000
+    tries(['0', '1', '2', '3'], f)
+elif M == 'dia':
+    import torch; from transformers import AutoProcessor, DiaForConditionalGeneration
+    I = 'nari-labs/Dia-1.6B-0626'; pr = AutoProcessor.from_pretrained(I); m = DiaForConditionalGeneration.from_pretrained(I, torch_dtype=torch.float32)
+    def f(n, s):
+        torch.manual_seed(int(n)); i = pr(text=['[S1] ' + P[0] + ' ' + P[1] + ' (laughs) ' + P[2]], padding=True, return_tensors='pt')
+        o = pr.batch_decode(m.generate(**i, max_new_tokens=2600, guidance_scale=3.0, temperature=1.6, top_p=.9, top_k=45)); return o[0].float().cpu().numpy(), 44100
+    tries(['11', '42'], f)
 elif M in ('chatterbox', 'turbo'):
     if M == 'turbo':
         from chatterbox.tts_turbo import ChatterboxTurboTTS as C; m = C.from_pretrained(device='cpu')
-        t = [P[0], P[1].replace("That's...", "[chuckle] That's..."), P[2]]
+        t = [P[0], P[1], P[2].replace("Nine!", "Nine! [chuckle]")]
         tries(['own'], lambda n, s: (join([m.generate(x).numpy() for x in t], m.sr), m.sr))
     else:
         from chatterbox.tts import ChatterboxTTS as C; m = C.from_pretrained(device='cpu')
@@ -60,8 +86,8 @@ elif M == 'orpheus':
             if any(z < 0 or z > 4095 for z in q): continue
             a += [q[0]]; b += [q[1], q[4]]; c += [q[2], q[3], q[5], q[6]]
         with torch.inference_mode(): return sn.decode([torch.tensor([z]) for z in (a, b, c)]).numpy().squeeze()
-    t = [P[0], P[1].replace("That's...", "That's... <chuckle>"), P[2]]
-    tries(['leo', 'tara', 'dan', 'zoe', 'zac', 'leah'], lambda n, s: (join([one(n, x, s) for x in t], 24000), 24000))
+    t = [P[0], P[1], P[2].replace("Nine!", "Nine! <chuckle>")]
+    tries(['leo', 'tara', 'zac', 'leah'], lambda n, s: (join([one(n, x, s) for x in t], 24000), 24000))
 elif M == 'pocket':
     from pocket_tts import TTSModel
     m = TTSModel.load_model()
